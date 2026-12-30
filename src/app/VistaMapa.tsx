@@ -19,6 +19,18 @@ function rotulo(titulo: string): string {
   return corto.length > 22 ? corto.split(' ')[0] : corto;
 }
 
+/** Si alguna ficha del año cae fuera de Eurasia, el mapa se abre con el mundo entero. */
+function encuadreInicial(eventos: Evento[], año: number): Encuadre {
+  const v = ENCUADRES.eurasia;
+  const fuera = eventos.some(
+    (e) =>
+      e.esFicha &&
+      e.fecha.año === año &&
+      (e.lon < v.lon0 || e.lon > v.lon1 || e.lat < v.lat0 || e.lat > v.lat1),
+  );
+  return fuera ? 'mundo' : 'eurasia';
+}
+
 interface Props {
   año: number;
   eventos: Evento[];
@@ -26,7 +38,7 @@ interface Props {
 }
 
 export function VistaMapa({ año, eventos, entidades }: Props) {
-  const [encuadre, setEncuadre] = useState<Encuadre>('eurasia');
+  const [encuadre, setEncuadre] = useState<Encuadre>(() => encuadreInicial(eventos, año));
   const lienzo = useRef<HTMLCanvasElement>(null);
   const marco = useRef<HTMLDivElement>(null);
 
@@ -80,18 +92,26 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
       }
       ctx.font = '600 11px "IBM Plex Sans Condensed", sans-serif';
       for (const e of destacadas) {
-        const px = x(e.lon);
-        const py = y(e.lat);
         ctx.fillStyle = color('--marca');
         ctx.beginPath();
-        ctx.arc(px, py, 6, 0, Math.PI * 2);
+        ctx.arc(x(e.lon), y(e.lat), 6, 0, Math.PI * 2);
         ctx.fill();
         ctx.strokeStyle = color('--superficie');
         ctx.lineWidth = 2;
         ctx.stroke();
+      }
+
+      // Rótulos: si dos fichas caen casi en el mismo sitio, el segundo baja una línea.
+      const colocados: { x: number; y: number; w: number }[] = [];
+      ctx.fillStyle = color('--tinta');
+      for (const e of destacadas) {
         const texto = rotulo(e.titulo);
-        ctx.fillStyle = color('--tinta');
-        ctx.fillText(texto, Math.min(px + 9, ancho - ctx.measureText(texto).width - 2), Math.max(py - 8, 11));
+        const w = ctx.measureText(texto).width;
+        const rx = Math.min(x(e.lon) + 9, ancho - w - 2);
+        let ry = Math.max(y(e.lat) - 8, 11);
+        while (colocados.some((c) => Math.abs(c.y - ry) < 12 && rx < c.x + c.w + 4 && c.x < rx + w + 4)) ry += 12;
+        colocados.push({ x: rx, y: ry, w });
+        ctx.fillText(texto, rx, ry);
       }
     };
 

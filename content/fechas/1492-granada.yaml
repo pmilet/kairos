@@ -1,0 +1,59 @@
+id: 1492-granada
+titulo: Granada se entrega a los Reyes Católicos
+fecha: { año: 1492, mes: 1, dia: 2, precision: dia }
+notaFecha: >-
+  El 2 de enero es la entrega de la ciudad. Las capitulaciones que la
+  pactaban se habían firmado el 25 de noviembre de 1491.
+lugar: { nombre: Granada, lat: 37.176, lon: -3.588 }
+region: Iberia
+quePaso: >-
+  Boabdil, último emir nazarí, entrega la ciudad a Isabel y Fernando al
+  cabo de una guerra de diez años. Las capitulaciones garantizaban a los
+  musulmanes su religión, sus leyes y la posibilidad de emigrar.
+porQueEsFecha: >-
+  Se ha contado como el final de la Reconquista y el cierre de ocho siglos.
+  Pero la palabra «Reconquista» no se generaliza hasta el siglo XIX: los
+  cronistas anteriores hablaban de pérdida y restauración de España. El
+  final tampoco fue limpio: las garantías de 1491 duraron hasta 1499, cuando
+  empezaron las conversiones forzosas. La escena que hoy se recuerda la fijó
+  Francisco Pradilla en un cuadro de 1882.
+lecturas:
+  - tipo: fuente
+    autor: Reyes Católicos y Boabdil
+    obra: Capitulaciones de Granada
+    ref: 25 de noviembre de 1491
+    tesis: >-
+      Pactan la entrega a cambio de respetar la religión, las leyes y los
+      bienes de los vencidos, y su libertad de emigrar.
+  - tipo: historiografía
+    autor: Martín F. Ríos Saloma
+    obra: La Reconquista. Una construcción historiográfica (siglos XVI-XIX)
+    ref: UNAM y Marcial Pons, 2011
+    tesis: >-
+      «Reconquista» es una categoría historiográfica tardía. El término se
+      difunde desde mediados del siglo XIX, ligado a la construcción de la
+      identidad nacional; antes se hablaba de restauración.
+    url: https://historicas.unam.mx/publicaciones/publicadigital/libros/reconquista/historiografica.html
+  - tipo: historiografía
+    autor: Isabelle Poutrin
+    obra: "Los derechos de los vencidos: las capitulaciones de Granada (1491)"
+    ref: Sharq al-Andalus 19 (2008-2010)
+    tesis: >-
+      Estudia las capitulaciones como estatuto jurídico de los vencidos y
+      recoge el juicio de otros historiadores: las conversiones de 1499 las
+      contravenían.
+    url: https://core.ac.uk/download/32325094.pdf
+relaciones:
+  - tipo: causa
+    id: 1482-alhama
+    nota: Con la toma de Alhama empieza la guerra que termina aquí.
+  - tipo: causa
+    id: 1491-capitulaciones
+  - tipo: consecuencia
+    id: 1499-albaicin
+    nota: Ocho años después las garantías pactadas dejan de cumplirse.
+  - tipo: consecuencia
+    id: 1502-pragmatica
+  - tipo: contexto
+    id: 1492-expulsion
+    nota: El edicto se firma en la misma ciudad tres meses después.

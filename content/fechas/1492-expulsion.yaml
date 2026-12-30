@@ -1,0 +1,47 @@
+id: 1492-expulsion
+titulo: Edicto de expulsión de los judíos
+fecha: { año: 1492, mes: 3, dia: 31, precision: dia }
+notaFecha: >-
+  Fecha de la firma en Granada. En muchas ciudades no se hizo público hasta
+  varias semanas después.
+lugar: { nombre: Granada (firma del edicto), lat: 37.177, lon: -3.59 }
+region: Iberia
+quePaso: >-
+  Isabel y Fernando ordenan a los judíos de Castilla y Aragón bautizarse o
+  abandonar sus reinos. Muchos se convierten para quedarse. Los que salen
+  van a Portugal, el norte de África, Italia y el Imperio otomano.
+porQueEsFecha: >-
+  Es la fecha fundacional de la diáspora sefardí. Casi todo lo demás se
+  discute: cuántos salieron (las estimaciones modernas van de 40.000 a
+  200.000), cuántos volvieron ya bautizados y si los reyes buscaban la
+  expulsión o empujar a la conversión, en un clima de inquietud por los
+  conversos. La fecha sigue activa cinco siglos después: en 2015 España
+  aprobó una ley de nacionalidad para los descendientes de los expulsados.
+lecturas:
+  - tipo: fuente
+    autor: Cronista judío italiano
+    obra: Relato de la expulsión (1495)
+    ref: Jewish History Sourcebook, Universidad de Fordham
+    tesis: >-
+      Escrito tres años después, da como cifra más aceptada la de 50.000
+      familias expulsadas y cuenta el destino de los exiliados.
+    url: https://sourcebooks.web.fordham.edu/jewish/1492-jews-spain1.asp
+  - tipo: historiografía
+    autor: Henry Kamen
+    obra: Estimación recogida en «Jews, Expulsion of (Spain; Portugal)»
+    ref: Encyclopedia.com
+    tesis: >-
+      Rebaja las cifras tradicionales: calcula que en Castilla no había más
+      de 70.000 judíos.
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jews-expulsion-spain-portugal
+relaciones:
+  - tipo: causa
+    id: 1478-inquisicion
+    nota: La Inquisición nace para vigilar a los conversos; el edicto invoca el mismo temor.
+  - tipo: contexto
+    id: 1492-granada
+  - tipo: consecuencia
+    id: 1492-bayezid
+  - tipo: consecuencia
+    id: 1497-portugal
+    nota: Muchos expulsados habían cruzado a Portugal; cinco años después se les impone el bautismo.

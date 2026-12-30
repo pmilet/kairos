@@ -14,4 +14,10 @@ export const COLOR_REGION: Record<string, string> = {
   Tíbet: '#7D8A2E',
   'Asia del Sur': '#C46A1E',
   Mesoamérica: '#2C9BB0',
+  Iberia: '#B5562B',
+  'Europa oriental': '#6C7FB8',
+  África: '#8C6D1F',
+  Caribe: '#1B8FA3',
+  Andes: '#5E7F3A',
+  'América del Sur': '#3F8F6B',
 };

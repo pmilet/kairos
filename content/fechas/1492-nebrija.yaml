@@ -1,0 +1,50 @@
+id: 1492-nebrija
+titulo: Nebrija imprime la Gramática de la lengua castellana
+fecha: { año: 1492, mes: 8, dia: 18, precision: dia }
+notaFecha: Fecha tradicional de la impresión en Salamanca.
+lugar: { nombre: Salamanca, lat: 40.965, lon: -5.664 }
+region: Iberia
+quePaso: >-
+  Antonio de Nebrija imprime en Salamanca la primera gramática del
+  castellano y la dedica a la reina Isabel. En el prólogo escribe que la
+  lengua siempre fue compañera del imperio.
+porQueEsFecha: >-
+  Leída desde después, la frase del prólogo parece anunciar el imperio
+  americano, y el libro quedó como tercer emblema de 1492 junto a Granada y
+  Colón. En su momento no anunciaba nada: Colón llevaba quince días en el
+  mar y nadie sabía qué iba a encontrar. La obra se imprimió una sola vez
+  en vida del autor y no volvió a editarse hasta el siglo XVIII. El
+  instrumento lingüístico real de la expansión fue su gramática latina.
+lecturas:
+  - tipo: fuente
+    autor: Antonio de Nebrija
+    obra: Prólogo de la Gramática de la lengua castellana
+    ref: Salamanca, 1492
+    tesis: >-
+      Presenta lengua y poder como compañeros: empiezan, crecen y caen
+      juntos. Por eso conviene fijar el castellano ahora.
+  - tipo: historiografía
+    autor: Hans-Josef Niederehe
+    obra: La «Gramática de la lengua castellana» (1492) de Antonio de Nebrija
+    ref: Estudios de Lingüística del Español 16 (2002)
+    tesis: >-
+      Mientras la gramática latina de Nebrija se reeditaba sin parar, la
+      castellana salió una sola vez en vida del autor y no se reimprimió
+      hasta el siglo XVIII. Tampoco fue la primera gramática de una lengua
+      europea moderna, como suele decirse.
+    url: https://ddd.uab.cat/pub/elies/elies_a2002v16/elies_a2002v16a13/elies_a2002v16a13.html
+  - tipo: historiografía
+    autor: Javier Espino Martín
+    obra: "De Europa a América: el latín de Nebrija, «compañero del imperio»"
+    ref: Nova Tellus 41/2 (2023)
+    tesis: >-
+      La gramática castellana como emblema del imperio es en buena medida
+      un mito. La que viajó de verdad fue la latina, las Introductiones
+      Latinae, modelo de las gramáticas de las lenguas americanas.
+    url: https://revistas-filologicas.unam.mx/nouatellus/index.php/nt/article/download/1077/1769/2253
+relaciones:
+  - tipo: contexto
+    id: 1492-granada
+  - tipo: contexto
+    id: 1492-guanahani
+    nota: Cuando el libro sale de la imprenta, Colón aún no ha llegado a ninguna parte.

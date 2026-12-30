@@ -80,7 +80,7 @@ export function App() {
         {pestaña === 'sincronia' && (
           <VistaSincronia año={año} ventana={ventana} eventos={eventos} alCambiarVentana={setVentana} alIr={irA} />
         )}
-        {pestaña === 'mapa' && <VistaMapa año={año} eventos={eventos} entidades={entidades} />}
+        {pestaña === 'mapa' && <VistaMapa key={año} año={año} eventos={eventos} entidades={entidades} />}
       </section>
 
       <footer className="pie">
