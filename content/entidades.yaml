@@ -1,0 +1,17 @@
+# Entidades políticas con su vigencia. Años astronómicos, ambos extremos incluidos.
+# Sin geometría por ahora: el mapa del piloto sitúa puntos, no fronteras.
+- { nombre: Reino franco merovingio, desde: 481, hasta: 751 }
+- { nombre: Reino franco carolingio, desde: 751, hasta: 843 }
+- { nombre: Reino lombardo, desde: 568, hasta: 774 }
+- { nombre: Exarcado de Rávena, desde: 584, hasta: 751 }
+- { nombre: Imperio bizantino, desde: 330, hasta: 1453 }
+- { nombre: Califato omeya, desde: 661, hasta: 750 }
+- { nombre: Califato abasí, desde: 750, hasta: 1258 }
+- { nombre: Emirato de Córdoba, desde: 756, hasta: 929 }
+- { nombre: Reino de Asturias, desde: 718, hasta: 925 }
+- { nombre: Imperio tibetano, desde: 618, hasta: 842 }
+- { nombre: China Tang, desde: 618, hasta: 907 }
+- { nombre: Nanzhao, desde: 738, hasta: 902 }
+- { nombre: "Japón, periodo Nara", desde: 710, hasta: 794 }
+- { nombre: Silla unificada, desde: 668, hasta: 935 }
+- { nombre: Rashtrakutas, desde: 753, hasta: 982 }
