@@ -49,6 +49,13 @@ describe('entidadesVigentes', () => {
     ]);
   });
 
+  it('una entidad sin fecha de fin sigue vigente', () => {
+    const conAbierta = { ...atlas, entidades: [...atlas.entidades, { nombre: 'Quinta República francesa', desde: 1958 }] };
+    expect(entidadesVigentes(conAbierta, 1968).map((e) => e.nombre)).toContain('Quinta República francesa');
+    expect(entidadesVigentes(conAbierta, 2026).map((e) => e.nombre)).toContain('Quinta República francesa');
+    expect(entidadesVigentes(conAbierta, 1957).map((e) => e.nombre)).not.toContain('Quinta República francesa');
+  });
+
   it('excluye las que ya terminaron o aún no existen', () => {
     const nombres = entidadesVigentes(atlas, 751).map((e) => e.nombre);
     expect(nombres).not.toContain('Califato omeya');

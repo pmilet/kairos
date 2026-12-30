@@ -1,0 +1,51 @@
+id: 1968-mayo-frances
+titulo: Mayo del 68 en Francia
+rotulo: Mayo del 68
+fecha: { año: 1968, mes: 5, precision: mes }
+notaFecha: >-
+  No es un día, sino un mes: del desalojo de la Sorbona (3 de mayo) a la
+  huelga general (desde el 13) y la manifestación gaullista del 30.
+lugar: { nombre: París, lat: 48.85, lon: 2.34 }
+region: Europa
+quePaso: >-
+  Una protesta estudiantil en París deriva en la mayor huelga de la historia
+  de Francia: millones de trabajadores paran el país durante semanas. De
+  Gaulle disuelve la Asamblea y gana con holgura las elecciones de junio.
+porQueEsFecha: >-
+  Pocas fechas se confunden tanto con su recuerdo: se ha dicho que es una
+  interpretación en busca de un acontecimiento. La imagen que quedó es la de
+  una revuelta juvenil y cultural; la huelga obrera, que fue lo que paralizó
+  el país, salió del cuadro. En las encuestas, los franceses la sitúan como
+  el hecho más importante desde la Segunda Guerra Mundial, y cada
+  aniversario reabre la disputa sobre qué fue.
+lecturas:
+  - tipo: historiografía
+    autor: Kristin Ross
+    obra: May '68 and Its Afterlives
+    ref: University of Chicago Press, 2002
+    tesis: >-
+      La memoria oficial convirtió un hecho político en uno cultural y
+      generacional: borró la violencia policial, sacó a los obreros de la
+      imagen y eliminó el antiimperialismo y la huella de Argelia y Vietnam.
+    url: https://press.uchicago.edu/ucp/books/book/chicago/M/bo3644914.html
+  - tipo: historiografía
+    autor: Michelle Zancarini-Fournel
+    obra: Le moment 68. Une histoire contestée
+    ref: Seuil, 2008; entrevista en CNRS News
+    tesis: >-
+      El «momento 68» dejó una huella honda y duradera en la historia
+      reciente y en la memoria colectiva de Francia.
+    url: https://news.cnrs.fr/node/1281
+relaciones:
+  - tipo: contexto
+    id: 1962-argelia
+    nota: La guerra de Argelia es una de las raíces políticas del movimiento.
+  - tipo: contexto
+    id: 1968-dutschke
+    nota: Un mes antes, el movimiento estudiantil alemán.
+  - tipo: consecuencia
+    id: 1969-de-gaulle
+    nota: Un año después De Gaulle pierde un referéndum y dimite.
+  - tipo: contrapunto
+    id: 1968-praga
+    nota: "El 68 del Este: allí la protesta termina bajo los tanques."

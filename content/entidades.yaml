@@ -39,3 +39,27 @@
 - { nombre: Triple Alianza mexica, desde: 1428, hasta: 1521 }
 - { nombre: Tahuantinsuyo (Imperio inca), desde: 1438, hasta: 1533 }
 - { nombre: Imperio safávida, desde: 1501, hasta: 1736 }
+# En torno a 1968. Sin `hasta`, la entidad sigue vigente. Fechas convencionales.
+- { nombre: España franquista, desde: 1939, hasta: 1975 }
+- { nombre: Quinta República francesa, desde: 1958 }
+- { nombre: Reino Unido, desde: 1801 }
+- { nombre: República Federal de Alemania (occidental), desde: 1949, hasta: 1990 }
+- { nombre: República Democrática Alemana, desde: 1949, hasta: 1990 }
+- { nombre: Unión Soviética, desde: 1922, hasta: 1991 }
+- { nombre: Checoslovaquia, desde: 1918, hasta: 1992 }
+- { nombre: República Popular de Polonia, desde: 1947, hasta: 1989 }
+- { nombre: Yugoslavia socialista, desde: 1945, hasta: 1992 }
+- { nombre: Estados Unidos, desde: 1776 }
+- { nombre: México bajo la hegemonía del PRI, desde: 1929, hasta: 2000 }
+- { nombre: Cuba revolucionaria, desde: 1959 }
+- { nombre: Dictadura militar brasileña, desde: 1964, hasta: 1985 }
+- { nombre: República Popular China, desde: 1949 }
+- { nombre: Vietnam del Norte, desde: 1945, hasta: 1976 }
+- { nombre: Vietnam del Sur, desde: 1955, hasta: 1975 }
+- { nombre: India independiente, desde: 1947 }
+- { nombre: Israel, desde: 1948 }
+- { nombre: República Árabe Unida (Egipto), desde: 1958, hasta: 1971 }
+- { nombre: Irak baazista, desde: 1968, hasta: 2003 }
+- { nombre: Nigeria independiente, desde: 1960 }
+- { nombre: Biafra, desde: 1967, hasta: 1970 }
+- { nombre: Guinea Ecuatorial, desde: 1968 }

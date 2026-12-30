@@ -1,5 +1,6 @@
 id: 1492-granada
 titulo: Granada se entrega a los Reyes Católicos
+rotulo: Granada
 fecha: { año: 1492, mes: 1, dia: 2, precision: dia }
 notaFecha: >-
   El 2 de enero es la entrega de la ciudad. Las capitulaciones que la

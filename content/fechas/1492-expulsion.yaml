@@ -1,5 +1,6 @@
 id: 1492-expulsion
 titulo: Edicto de expulsión de los judíos
+rotulo: Expulsión
 fecha: { año: 1492, mes: 3, dia: 31, precision: dia }
 notaFecha: >-
   Fecha de la firma en Granada. En muchas ciudades no se hizo público hasta

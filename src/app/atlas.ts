@@ -20,4 +20,6 @@ export const COLOR_REGION: Record<Region, string> = {
   Caribe: '#1B8FA3',
   Andes: '#5E7F3A',
   'América del Sur': '#3F8F6B',
+  'Sudeste asiático': '#A8479A',
+  'América del Norte': '#4F6FA8',
 };

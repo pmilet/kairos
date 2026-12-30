@@ -65,7 +65,9 @@ export const REGIONES = [
   'Asia del Sur',
   'Tíbet',
   'China',
+  'Sudeste asiático',
   'Japón',
+  'América del Norte',
   'Mesoamérica',
   'Caribe',
   'Andes',
@@ -77,6 +79,8 @@ const region = z.enum(REGIONES);
 export const esquemaFicha = z.strictObject({
   id: slug,
   titulo: z.string().min(1),
+  /** Nombre corto para rotular la ficha en el mapa. Si falta, se deriva del título. */
+  rotulo: z.string().min(1).max(18).optional(),
   fecha: esquemaFecha,
   notaFecha: z.string().min(1).optional(),
   lugar: z.strictObject({ nombre: z.string().min(1), lat, lon }),
@@ -100,7 +104,8 @@ export const esquemaEventoContexto = z.strictObject({
 export const esquemaEntidad = z.strictObject({
   nombre: z.string().min(1),
   desde: año,
-  hasta: año,
+  /** Sin `hasta`, la entidad sigue vigente hoy. */
+  hasta: año.optional(),
 });
 
 export const esquemaTramo = z.strictObject({

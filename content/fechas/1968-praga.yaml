@@ -1,0 +1,60 @@
+id: 1968-praga
+titulo: Los tanques del Pacto de Varsovia entran en Praga
+rotulo: Praga
+fecha: { año: 1968, mes: 8, dia: 21, precision: dia }
+notaFecha: La invasión empieza la noche del 20 al 21 de agosto.
+lugar: { nombre: Praga, lat: 50.08, lon: 14.43 }
+region: Europa oriental
+quePaso: >-
+  Tropas de la Unión Soviética, Polonia, Hungría y Bulgaria ocupan
+  Checoslovaquia para acabar con las reformas de Alexander Dubček, la
+  Primavera de Praga. Dubček sigue unos meses en el cargo, obligado a
+  deshacer lo hecho, y cae en abril de 1969.
+porQueEsFecha: >-
+  La Primavera de Praga se recuerda por el día en que terminó. Vista de
+  cerca, la frontera es menos nítida: la apertura venía de años antes y la
+  «normalización» posterior se impuso paso a paso, sin que sus protagonistas
+  supieran siempre en qué etapa estaban. Para los checos es además memoria
+  personal: en una encuesta de 1993, seis de cada diez recordaban aquellos
+  días por haberlos vivido.
+lecturas:
+  - tipo: fuente
+    autor: Gobierno soviético
+    obra: Mensaje al primer ministro británico
+    ref: 21 de agosto de 1968; recogido por los historiadores del Foreign Office
+    tesis: >-
+      Presenta la entrada de tropas como «ayuda fraternal» pedida por el
+      propio gobierno checoslovaco ante una amenaza al orden socialista.
+    url: https://history.blog.gov.uk/2018/08/20/soviet-forces-invade-czechoslovakia-20-21-august-1968/
+  - tipo: historiografía
+    autor: Kieran Williams
+    obra: Inching into and out of the «Prague Spring»
+    ref: Wilson Center; autor de The Prague Spring and its Aftermath (Cambridge, 1997)
+    tesis: >-
+      El camino de entrada y de salida fue una sucesión de pequeños avances,
+      pausas y retrocesos. Los periodos que hoy separamos, liberalización y
+      normalización, fueron borrosos para quienes los vivieron.
+    url: https://wilsoncenter.org/blog-post/inching-and-out-the-prague-spring
+  - tipo: historiografía
+    autor: Office of the Historian, Departamento de Estado de EE. UU.
+    obra: Soviet Invasion of Czechoslovakia, 1968
+    tesis: >-
+      Brézhnev antepuso el control del bloque a la distensión. El coste fue
+      menor de lo temido: los acuerdos de control de armas solo se
+      retrasaron unos años.
+    url: https://history.state.gov/milestones/1961-1968/soviet-invasion-czechoslavkia
+relaciones:
+  - tipo: causa
+    id: 1968-dubcek
+  - tipo: contexto
+    id: 1956-hungria
+    nota: El precedente, doce años antes.
+  - tipo: consecuencia
+    id: 1969-palach
+  - tipo: consecuencia
+    id: 1977-carta-77
+  - tipo: consecuencia
+    id: 1989-terciopelo
+    nota: Veintiún años después, en las mismas calles.
+  - tipo: contrapunto
+    id: 1968-mayo-frances

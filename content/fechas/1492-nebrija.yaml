@@ -1,5 +1,6 @@
 id: 1492-nebrija
 titulo: Nebrija imprime la Gramática de la lengua castellana
+rotulo: Nebrija
 fecha: { año: 1492, mes: 8, dia: 18, precision: dia }
 notaFecha: Fecha tradicional de la impresión en Salamanca.
 lugar: { nombre: Salamanca, lat: 40.965, lon: -5.664 }
