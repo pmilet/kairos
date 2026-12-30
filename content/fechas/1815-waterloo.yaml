@@ -1,0 +1,46 @@
+id: 1815-waterloo
+titulo: Batalla de Waterloo
+rotulo: Waterloo
+fecha: { año: 1815, mes: 6, dia: 18, precision: dia }
+lugar: { nombre: Waterloo (actual Bélgica), lat: 50.68, lon: 4.41 }
+region: Europa
+quePaso: >-
+  El ejército aliado de Wellington y los prusianos de Blücher derrotan a
+  Napoleón al sur de Bruselas. Napoleón abdica por segunda vez y es
+  desterrado a Santa Elena. Termina casi un cuarto de siglo de guerra.
+porQueEsFecha: >-
+  Una sola batalla y varias memorias. En Gran Bretaña se celebró desde el
+  primer día como victoria británica, y la parte de holandeses, belgas,
+  hannoverianos y prusianos quedó en la sombra. En Francia se recordó como
+  derrota gloriosa, con la última resistencia de la Guardia; para los
+  holandeses fue un triunfo dinástico. Ni siquiera el nombre es común:
+  Berlín tuvo su plaza de la Belle-Alliance.
+lecturas:
+  - tipo: fuente
+    autor: Lord Castlereagh
+    obra: Intervención en el Parlamento británico
+    ref: 1815; citada por Alan Forrest
+    tesis: >-
+      Presenta Waterloo como la victoria de Wellington sobre Napoleón, un
+      logro sin igual en los anales del país.
+    url: https://blog.oup.com/2015/06/remember-battle-waterloo/
+  - tipo: historiografía
+    autor: Alan Forrest
+    obra: Waterloo
+    ref: Oxford University Press, serie Great Battles, 2015
+    tesis: >-
+      La batalla se recordó de forma muy distinta en cada país. En Gran
+      Bretaña quedó unida a la identidad nacional durante un siglo; en los
+      demás nunca alcanzó ese rango.
+    url: https://www.nam.ac.uk/whats-on/battle-waterloo-national-memory
+relaciones:
+  - tipo: causa
+    id: 1812-rusia
+  - tipo: causa
+    id: 1813-leipzig
+  - tipo: contexto
+    id: 1814-viena
+    nota: El Congreso de Viena sigue reunido mientras se combate.
+  - tipo: consecuencia
+    id: 1830-julio
+    nota: La Restauración que la batalla hizo posible cae quince años después.
