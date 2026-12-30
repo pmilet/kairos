@@ -189,6 +189,7 @@ Si falla una sola, no se genera el JSON y el pull request queda en rojo.
 8. Ninguna entidad empieza después de terminar; los nombres no se repiten.
 9. La región de cada ficha y evento pertenece a la lista cerrada.
 10. Los cortes de los tramos son crecientes y los tramos cubren el tiempo sin huecos ni solapes.
+11. Todo nombre de `mapa` de una entidad existe en alguna foto de fronteras.
 
 El JSON generado está ordenado de forma determinista: el mismo contenido produce siempre el mismo fichero.
 
