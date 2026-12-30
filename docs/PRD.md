@@ -150,6 +150,21 @@ Los cortes atribuidos a Asimov proceden del esquema del libro publicado por un l
 
 La rejilla tramo × región es el plan editorial. El build calcula cuántas fichas y eventos de contexto hay en cada celda, lo imprime y, en GitHub Actions, lo añade al resumen de la ejecución. Las celdas vacías son el trabajo pendiente.
 
+## 5 ter. Fronteras históricas
+
+El mapa dibuja las fronteras de la época como fondo, debajo de los eventos.
+
+- **Fuente**: [historical-basemaps](https://github.com/aourednik/historical-basemaps), GPL-3.0. Son 57 **fotos** del mundo entre 8000 a. C. y 2012, no una serie continua.
+- **Foto más cercana**: para cada año se usa la foto disponible más próxima y el mapa lo dice («Fronteras hacia 800 · es la foto más cercana a 751»). Hay huecos largos: entre 1815 y 1871 no hay ninguna.
+- **Precisión**: cada territorio declara la de su frontera. Las aproximadas se dibujan con línea discontinua. La fuente advierte que su precisión es de escala mundial o continental.
+- **Generación**: `scripts/build-fronteras.mjs` simplifica los ficheros de la fuente y los deja en `public/fronteras/`. Se ejecuta a mano cuando cambia la fuente; el resultado se guarda en el repo junto a `FUENTE.md`, que anota la versión usada.
+- **Carga**: las fotos no van empaquetadas en la app. Cada una se descarga la primera vez que se consulta y queda guardada para usarla sin conexión.
+- **Tocar un territorio** muestra su nombre, de quién depende y la precisión de su frontera.
+
+### Lo que falta: enlazar territorios y entidades
+
+Los nombres de los territorios vienen de la fuente, en inglés, y no tienen relación con `content/entidades.yaml`. El paso siguiente es que cada entidad apunte a su territorio en las fotos, para que lista y mapa se iluminen entre sí y los nombres salgan en español. La fuente no da fechas de inicio y fin por entidad, solo quién aparece en cada foto, así que las vigencias seguirán saliendo de nuestro contenido.
+
 ## 6. Invariantes que el build hace cumplir
 
 Si falla una sola, no se genera el JSON y el pull request queda en rojo.
@@ -179,7 +194,7 @@ El JSON generado está ordenado de forma determinista: el mismo contenido produc
 | --- | --- | --- |
 | Núcleo en TypeScript y no en C# | La sincronía se recalcula en el móvil al cambiar año o ventana. Con C# en el build habría dos implementaciones de la misma lógica. Es una excepción consciente a la regla de núcleo en C# del resto del portfolio | Si aparece un backend |
 | El JSON va empaquetado en la app | Es el corte más fino: sin peticiones, sin caché propia, offline por construcción | Cuando el contenido pese lo bastante como para retrasar la carga; entonces, índices por siglo bajo demanda |
-| Mapa de puntos, sin fronteras | Las geometrías históricas son la parte más cara y discutible. Para consulta puntual basta situar los hechos | Tras el piloto (§10) |
+| Fronteras como fondo, sin enlazar con las entidades | Primer paso barato: da la imagen del mundo en esa época sin tener que curar nombres ni vigencias (§5 ter) | Al abordar el enlace entre territorios y entidades |
 | Fuentes tipográficas servidas desde la app | Una PWA offline no puede depender de un CDN de fuentes | — |
 | El año viaja en el hash (`#y751`) | Funciona igual en Pages y en SWA, sin reglas de reescritura | — |
 
@@ -235,7 +250,8 @@ Una **colección** cubre un tramo, entero o por regiones, y pasa por **dos puert
 
 ## 10. Fuera del alcance del piloto
 
-- Fronteras históricas en el mapa. Opción intermedia a evaluar: una capa de fondo por siglo tomada de una fuente abierta, sin vincularla a las entidades del modelo.
+- Enlace entre los territorios del mapa y las entidades del modelo (§5 ter).
+- Zoom libre en el mapa: hoy hay cuatro encuadres fijos.
 - Autoría asistida e issue como spec (§9).
 - Búsqueda por texto, por lugar o por persona.
 - Navegación por relaciones como grafo.
@@ -243,8 +259,8 @@ Una **colección** cubre un tramo, entero o por regiones, y pasa por **dos puert
 ## 11. Preguntas abiertas
 
 1. **Fuentes del contexto.** Los eventos de contexto enlazan a Wikipedia. ¿Vale como fuente definitiva para ese nivel o se exige fuente académica también ahí?
-2. **Fronteras.** La licencia y la calidad de las fuentes abiertas de geometrías históricas están sin verificar. Es condición previa para decidir sobre el mapa.
+2. **Fronteras.** Resuelta la fuente y la licencia (§5 ter). Queda decidir cómo enlazar territorios y entidades, y si la simplificación actual basta al acercarse a Europa.
 3. **Regiones.** La lista cerrada mezcla zonas geográficas con una entidad política (Bizancio). Revisarla cuando el contenido crezca.
 4. **Orden de crecimiento.** Con la rejilla en marcha, decidir por qué tramos empezar. La propuesta sigue siendo el Mediterráneo entre 1000 y 1600.
 5. **Cortes anteriores a 600 a. C.** Cotejar con un ejemplar del libro y sustituir los aproximados.
-6. **Licencia.** El repo es público sin licencia, es decir, con todos los derechos reservados. Revisar si se quiere permitir la reutilización del código o de las fichas.
+6. **Licencia.** Resuelta: el repo se publica bajo GPL-3.0, la misma licencia de la fuente de las fronteras.

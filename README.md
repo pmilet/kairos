@@ -6,7 +6,7 @@ Type a year and get three views:
 
 - **Fichas** — the dates of that year, each with what happened, why it became a date, and the readings (sources and historiography) that built or dismantled it.
 - **Mientras tanto** — everything else going on in the world within ±5, ±10 or ±25 years.
-- **Mapa** — where it all happened, plus the political entities in force that year.
+- **Mapa** — where it all happened, over the borders of the time, plus the political entities in force that year.
 
 The app and its content are in Spanish; so is the domain language in the code (`Ficha`, `Lectura`, `sincronía`).
 
@@ -39,3 +39,15 @@ Years are astronomical integers throughout: 1 BC is `0`, 44 BC is `-43`.
 The site is hosting-agnostic: the base path comes from `BASE_PATH`, so moving to Azure Static Web Apps only means replacing the `deploy` job.
 
 See [`docs/PRD.md`](docs/PRD.md) (in Spanish) for scope, the content contract and the roadmap.
+
+## Historical borders
+
+The map draws historical borders from [historical-basemaps](https://github.com/aourednik/historical-basemaps) by André Ourednik and contributors (GPL-3.0). They are snapshots of specific years, not a continuous series, and most pre-modern borders are approximate. The simplified files live in `public/fronteras/`; see `public/fronteras/FUENTE.md` for the source version and how to regenerate them:
+
+```sh
+npm run fronteras -- /path/to/historical-basemaps
+```
+
+## Licence
+
+Kairos is free software, released under the [GNU General Public License v3.0](LICENSE). The period structure follows Isaac Asimov's *Chronology of the World*; none of its text is used.

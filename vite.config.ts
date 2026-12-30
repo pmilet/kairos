@@ -31,6 +31,15 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        // Las fronteras no se precargan: cada foto se guarda la primera vez
+        // que se consulta y desde entonces está disponible sin conexión.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/fronteras/'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'fronteras' },
+          },
+        ],
       },
     }),
   ],

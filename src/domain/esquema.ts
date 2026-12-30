@@ -116,6 +116,8 @@ export const esquemaTramo = z.strictObject({
 
 export const esquemaAtlas = z.strictObject({
   tramos: z.array(esquemaTramo),
+  /** Años (astronómicos) para los que hay una foto de fronteras en public/fronteras/. */
+  fronteras: z.array(año),
   fichas: z.array(esquemaFicha),
   contexto: z.array(esquemaEventoContexto),
   entidades: z.array(esquemaEntidad),

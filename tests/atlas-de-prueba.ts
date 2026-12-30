@@ -7,6 +7,7 @@ export function atlasDePrueba(): Atlas {
       { desde: 700, hasta: 750, origen: 'asimov' },
       { desde: 750, hasta: 800, origen: 'asimov' },
     ],
+    fronteras: [700, 800],
     fichas: [
       {
         id: '751-talas',
