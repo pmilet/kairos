@@ -11,7 +11,7 @@ cortes:
   # Antes de 600 a. C. No se han podido comprobar los cortes del libro:
   # milenios hasta 4000 a. C., medios milenios hasta 1000 a. C. y siglos después.
   aproximados: [
-    -7999, -6999, -5999, -4999, -3999, -3499, -2999, -2499, -1999, -1499, -999, -899,
+    -9999, -8999, -7999, -6999, -5999, -4999, -3999, -3499, -2999, -2499, -1999, -1499, -999, -899,
     -799, -699,
   ]
 

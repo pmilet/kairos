@@ -127,7 +127,7 @@ El fichero lista los años en que empieza cada tramo. Un tramo va desde su corte
 
 | Época | División | Procedencia |
 | --- | --- | --- |
-| Antes de 600 a. C. | Milenios hasta 4000 a. C., medios milenios hasta 1000 a. C., siglos después | Aproximada: los cortes del libro están sin comprobar |
+| Antes de 600 a. C. | Milenios desde 10000 a. C. hasta 4000 a. C., medios milenios hasta 1000 a. C., siglos después | Aproximada: los cortes del libro están sin comprobar |
 | 600 a. C. – 1700 | Cada 50 años | Asimov |
 | 1700 – 1800 | Cada 25 años | Asimov |
 | 1800 – 1880 | Cada 20 años | Asimov |
