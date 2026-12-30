@@ -1,0 +1,50 @@
+id: 1804-haiti
+titulo: Haití proclama su independencia
+rotulo: Haití
+fecha: { año: 1804, mes: 1, dia: 1, precision: dia }
+notaFecha: >-
+  La proclamación se hace en Gonaïves. La insurrección de los esclavos
+  había empezado en agosto de 1791.
+lugar: { nombre: Gonaïves, lat: 19.45, lon: -72.69 }
+region: Caribe
+quePaso: >-
+  Jean-Jacques Dessalines proclama la independencia de la colonia francesa
+  de Saint-Domingue con el nombre de Haití. Culmina, tras trece años de
+  guerra, la revuelta de esclavos más exitosa de la historia.
+porQueEsFecha: >-
+  Durante mucho tiempo fue una fecha que casi nadie contaba. Trouillot
+  sostuvo que la revolución fue impensable incluso mientras ocurría: que
+  unos esclavos quisieran, organizaran y ganaran su propia guerra no cabía
+  en las categorías de la época, y esa incomprensión pasó a los libros en
+  forma de silencio. El reconocimiento también tuvo precio: Francia no lo
+  concedió hasta 1825, y a cambio de una indemnización.
+lecturas:
+  - tipo: fuente
+    autor: Jean-Jacques Dessalines
+    obra: Acta de Independencia de Haití
+    ref: Gonaïves, 1 de enero de 1804
+    tesis: >-
+      Declara rota para siempre la dependencia de Francia y devuelve al
+      país su nombre indígena.
+  - tipo: historiografía
+    autor: Michel-Rolph Trouillot
+    obra: "Silencing the Past: Power and the Production of History"
+    ref: Beacon Press, 1995; recepción estudiada por A. G. Sepinwall, Journal of Haitian Studies
+    tesis: >-
+      La revolución entró en la historia siendo impensable incluso mientras
+      sucedía. Todo relato histórico omite partes del pasado, y los
+      archivos suelen silenciar a los vencidos.
+    url: https://muse.jhu.edu/article/543191
+relaciones:
+  - tipo: causa
+    id: 1791-saint-domingue
+  - tipo: contexto
+    id: 1794-abolicion
+  - tipo: causa
+    id: 1802-esclavitud
+    nota: El intento de restablecer la esclavitud convierte la revuelta en guerra de independencia.
+  - tipo: contexto
+    id: 1803-luisiana
+    nota: Con la colonia perdida, Francia vende Luisiana a Estados Unidos.
+  - tipo: consecuencia
+    id: 1825-haiti-deuda

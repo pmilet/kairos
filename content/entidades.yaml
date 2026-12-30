@@ -63,3 +63,25 @@
 - { nombre: Nigeria independiente, desde: 1960 }
 - { nombre: Biafra, desde: 1967, hasta: 1970 }
 - { nombre: Guinea Ecuatorial, desde: 1968 }
+# En torno a 1800–1820. Fechas convencionales.
+- { nombre: Reino de Gran Bretaña, desde: 1707, hasta: 1800 }
+- { nombre: Primera República francesa, desde: 1792, hasta: 1804 }
+- { nombre: Primer Imperio francés, desde: 1804, hasta: 1815 }
+- { nombre: Reino de Prusia, desde: 1701, hasta: 1918 }
+- { nombre: Imperio ruso, desde: 1721, hasta: 1917 }
+- { nombre: Imperio austríaco, desde: 1804, hasta: 1867 }
+- { nombre: Confederación Germánica, desde: 1815, hasta: 1866 }
+- { nombre: Reino Unido de los Países Bajos, desde: 1815, hasta: 1839 }
+- { nombre: Virreinato de Nueva España, desde: 1535, hasta: 1821 }
+- { nombre: Virreinato del Perú, desde: 1542, hasta: 1824 }
+- { nombre: Saint-Domingue francesa, desde: 1697, hasta: 1804 }
+- { nombre: Haití, desde: 1804 }
+- { nombre: Provincias Unidas del Río de la Plata, desde: 1810, hasta: 1831 }
+- { nombre: Gran Colombia, desde: 1819, hasta: 1831 }
+- { nombre: China Qing, desde: 1644, hasta: 1912 }
+- { nombre: "Japón, shogunato Tokugawa", desde: 1603, hasta: 1868 }
+- { nombre: Imperio maratha, desde: 1674, hasta: 1818 }
+- { nombre: Compañía Británica de las Indias Orientales en la India, desde: 1757, hasta: 1858 }
+- { nombre: Califato de Sokoto, desde: 1804, hasta: 1903 }
+- { nombre: Reino zulú, desde: 1816, hasta: 1897 }
+- { nombre: Egipto de Mehmet Alí y sus sucesores, desde: 1805, hasta: 1882 }

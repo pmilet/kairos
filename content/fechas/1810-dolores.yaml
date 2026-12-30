@@ -1,0 +1,50 @@
+id: 1810-dolores
+titulo: Grito de Dolores
+rotulo: Dolores
+fecha: { año: 1810, mes: 9, dia: 16, precision: dia }
+notaFecha: >-
+  Ocurrió la madrugada del 16. La ceremonia que lo recuerda se celebra la
+  noche del 15.
+lugar: { nombre: Dolores (Guanajuato), lat: 21.16, lon: -100.93 }
+region: América del Norte
+quePaso: >-
+  El cura Miguel Hidalgo llama a sus feligreses a levantarse contra el mal
+  gobierno. Empieza una guerra de once años que termina el 27 de septiembre
+  de 1821, cuando el Ejército Trigarante entra en Ciudad de México.
+porQueEsFecha: >-
+  México celebra el comienzo de su independencia, no su consumación. El 27
+  de septiembre, el día en que terminó la guerra con Iturbide al frente, se
+  conmemoró durante parte del siglo XIX y después se suprimió por motivos
+  políticos. Tampoco se sostiene la creencia de que Porfirio Díaz moviera el
+  Grito a la noche del 15 para celebrar su cumpleaños: la ceremonia de
+  medianoche viene de la Primera República.
+lecturas:
+  - tipo: fuente
+    autor: José María Morelos
+    obra: Sentimientos de la Nación
+    ref: "1813"
+    tesis: >-
+      Propone solemnizar cada 16 de septiembre como aniversario del día en
+      que se alzó la voz de la independencia.
+    url: https://www.mediotiempo.com/otros-mundos/por-que-celebramos-la-independencia-de-mexico-el-15-de-septiembre
+  - tipo: historiografía
+    autor: Carlos Herrejón
+    obra: "Declaraciones en «Grito de Dolores: 5 mitos y verdades»"
+    ref: La Opinión, 15 de septiembre de 2025
+    tesis: >-
+      Trasladar el grito a la medianoche fue una decisión simbólica que
+      viene de la Primera República Federal; Díaz, como mucho, la reafirmó.
+      El 27 de septiembre se suprimió más tarde por motivos políticos e
+      ideológicos.
+    url: https://laopinion.com/2025/09/15/grito-de-dolores-5-mitos-y-verdades-del-hito-que-marca-el-inicio-de-la-independencia-de-mexico/
+relaciones:
+  - tipo: causa
+    id: 1808-bayona
+    nota: La abdicación de los Borbones deja a la América española sin rey legítimo.
+  - tipo: contexto
+    id: 1808-dos-de-mayo
+  - tipo: contexto
+    id: 1810-buenos-aires
+    nota: Cuatro meses antes, en el otro extremo del continente.
+  - tipo: consecuencia
+    id: 1821-mexico

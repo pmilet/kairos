@@ -1,0 +1,69 @@
+id: 1808-dos-de-mayo
+titulo: Dos de Mayo en Madrid
+rotulo: Dos de Mayo
+fecha: { año: 1808, mes: 5, dia: 2, precision: dia }
+notaFecha: Los fusilamientos que pintó Goya son de la madrugada del día 3.
+lugar: { nombre: Madrid, lat: 40.42, lon: -3.7 }
+region: Iberia
+quePaso: >-
+  Parte de la población de Madrid se levanta contra las tropas francesas
+  que ocupan la ciudad. El ejército de Murat sofoca la revuelta en unas
+  horas y fusila a los detenidos. Empiezan seis años de guerra en la
+  Península.
+porQueEsFecha: >-
+  El siglo XIX hizo de esta fecha el mito fundador de la nación española.
+  El propio nombre de la guerra es posterior: «guerra de la Independencia»
+  no se impone hasta mediados de siglo, para un conflicto de raíces mucho
+  más complejas. La conmemoración, en cambio, fue inmediata: las Cortes de
+  Cádiz la declararon día de luto nacional ya en 1811. Hoy los
+  historiadores discuten cuánto hubo de invención y cuánto de memoria.
+lecturas:
+  - tipo: fuente
+    autor: Francisco de Goya
+    obra: El 3 de mayo en Madrid
+    ref: Óleo de 1814, Museo del Prado
+    tesis: >-
+      Pintado seis años después de los hechos: es la imagen que fijó la
+      fecha para la posteridad.
+  - tipo: historiografía
+    autor: José Álvarez Junco
+    obra: La invención de la Guerra de la Independencia
+    ref: Studia Historica. Historia Contemporánea 12 (1994)
+    tesis: >-
+      Desde mediados del XIX, un conflicto complejo quedó convertido en
+      guerra de independencia nacional, aunque no estaba en juego que
+      España dependiera del imperio francés. Ese mito fue el eje retórico
+      del nacionalismo español durante un siglo.
+    url: https://revistas.usal.es/index.php/0213-2087/article/download/5802/5830
+  - tipo: historiografía
+    autor: Casa de Velázquez (obra colectiva)
+    obra: Sombras de Mayo. Mitos y memorias de la Guerra de la Independencia en España (1808-1908)
+    ref: Madrid, 2007
+    tesis: >-
+      Sigue cómo el siglo XIX elevó la guerra a mito fundador y cómo cada
+      cultura política se apropió de su memoria.
+    url: https://books.openedition.org/cvz/14057
+  - tipo: historiografía
+    autor: Antonio Morales Moya
+    obra: "Dos de mayo de 1808: en torno a un bicentenario"
+    tesis: >-
+      Contrapeso a la tesis de la invención: recuerda que el Dos de Mayo
+      fue para el liberalismo el símbolo de la nación en armas y discute
+      que hablar de «invención» se haya vuelto lugar común.
+    url: https://revistas.psi.unc.edu.ar/index.php/refa/article/download/34174/34622/117854
+relaciones:
+  - tipo: causa
+    id: 1808-aranjuez
+  - tipo: contexto
+    id: 1808-bayona
+    nota: Esos mismos días los Borbones entregan la corona a Napoleón en Bayona.
+  - tipo: consecuencia
+    id: 1808-bailen
+  - tipo: consecuencia
+    id: 1812-cadiz
+  - tipo: consecuencia
+    id: 1810-dolores
+    nota: La crisis de la monarquía abre la puerta a las independencias americanas.
+  - tipo: consecuencia
+    id: 1814-fernando-vii
+    nota: La guerra termina con la vuelta del absolutismo.
