@@ -58,8 +58,8 @@ export function App() {
         <span className="ancla-era">{eraDe(año)}</span>
       </header>
       <p className="resumen">
-        {fichas.length} {fichas.length === 1 ? 'ficha' : 'fichas'} · {eventos.length} eventos en ±{ventana} años ·{' '}
-        {entidades.length} entidades vigentes
+        {fichas.length} {fichas.length === 1 ? 'ficha' : 'fichas'} · {eventos.length} {eventos.length === 1 ? 'evento' : 'eventos'} en ±{ventana} años ·{' '}
+        {entidades.length} {entidades.length === 1 ? 'entidad vigente' : 'entidades vigentes'}
         {tramo && <> · tramo {etiquetaTramo(tramo)}</>}
       </p>
 
@@ -87,7 +87,7 @@ export function App() {
       </section>
 
       <footer className="pie">
-        Kairos · consulta de {etiquetaAño(año)}. Las fichas llevan lecturas con fuente; los eventos de contexto enlazan
+        Kairos · consulta de {etiquetaAño(año)} · Las fichas llevan lecturas con fuente; los eventos de contexto enlazan
         a Wikipedia como fuente provisional.
       </footer>
     </div>
