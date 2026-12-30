@@ -1,0 +1,70 @@
+id: 1492-guanahani
+titulo: Colón llega a Guanahaní
+fecha: { año: 1492, mes: 10, dia: 12, precision: dia }
+notaFecha: >-
+  Fecha del calendario juliano, el vigente entonces; en el gregoriano sería
+  el 21 de octubre. Qué isla de las Bahamas era Guanahaní sigue en discusión.
+lugar: { nombre: Guanahaní (Bahamas; isla discutida), lat: 24.05, lon: -74.48 }
+region: Caribe
+quePaso: >-
+  Cinco semanas después de dejar Canarias, la expedición de Colón toca
+  tierra en una isla de las Bahamas que sus habitantes llamaban Guanahaní.
+  Colón cree haber llegado a las puertas de Asia.
+porQueEsFecha: >-
+  Es la fecha que parte los manuales entre Edad Media y Edad Moderna. Pero
+  ese día nadie descubrió América: la idea de un continente nuevo tardó
+  años en formarse y el nombre no aparece hasta el mapa de Waldseemüller de
+  1507. Como fiesta es todavía más reciente. El cuarto centenario, en 1892,
+  la convirtió en conmemoración oficial, y el nombre «Día de la Raza» es de
+  1913. Desde entonces cada país la ha rebautizado según lo que quiere
+  recordar.
+lecturas:
+  - tipo: fuente
+    autor: Cristóbal Colón
+    obra: Diario del primer viaje
+    ref: Conservado en el extracto de Bartolomé de las Casas
+    tesis: Cuenta la llegada como arribo a las Indias, es decir, a Asia.
+  - tipo: historiografía
+    autor: Edmundo O'Gorman
+    obra: La invención de América
+    ref: FCE, 1958; reseña de A. Fredericksen Neira, Escribanía 24/1 (2026)
+    tesis: >-
+      América no fue descubierta, sino inventada: Colón actuó dentro de la
+      idea de Asia, y el Nuevo Mundo es una construcción posterior del
+      pensamiento europeo.
+    url: https://doi.org/10.30554/escribania.v24i1.5532
+  - tipo: historiografía
+    autor: Patrick Boucheron
+    obra: Quand l'histoire fait dates, episodio sobre 1492
+    ref: Arte, 2018
+    tesis: >-
+      Toma 1492 como la bisagra convencional entre Edad Media y modernidad
+      y examina cómo la memoria ha fabricado esa fecha.
+    url: https://tv.apple.com/gb/show/dates-that-made-history/umc.cmc.6za2gj0gchhoev191uhaa8w36
+  - tipo: historiografía
+    autor: Sergio Díaz
+    obra: Celebrar la raza. De la conmemoración del IV Centenario a la institucionalización del «12 de octubre» en la Argentina
+    ref: Universidad Nacional del Comahue
+    tesis: >-
+      Sigue el paso de la conmemoración de 1892 a la fiesta nacional
+      argentina de 1917 y cómo la idea de «raza» condicionó su sentido.
+    url: https://revele.uncoma.edu.ar/index.php/historia/article/download/3531/pdf/64093
+relaciones:
+  - tipo: causa
+    id: 1492-santa-fe
+  - tipo: contexto
+    id: 1488-dias
+    nota: Portugal ya tiene abierta su ruta a la India por el sur de África.
+  - tipo: consecuencia
+    id: 1493-inter-caetera
+  - tipo: consecuencia
+    id: 1494-tordesillas
+  - tipo: consecuencia
+    id: 1507-waldseemuller
+    nota: Quince años después, lo encontrado recibe nombre de continente.
+  - tipo: contrapunto
+    id: 1498-gama
+    nota: Quien llega de verdad a la India por mar es Vasco da Gama.
+  - tipo: contrapunto
+    id: 1492-anno-7000
+    nota: El mismo año, la cristiandad ortodoxa esperaba el fin del mundo.

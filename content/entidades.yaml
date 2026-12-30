@@ -15,3 +15,27 @@
 - { nombre: "Japón, periodo Nara", desde: 710, hasta: 794 }
 - { nombre: Silla unificada, desde: 668, hasta: 935 }
 - { nombre: Rashtrakutas, desde: 753, hasta: 982 }
+# En torno a 1492. Las fechas de inicio y fin son convencionales.
+- { nombre: Corona de Castilla, desde: 1230, hasta: 1715 }
+- { nombre: Corona de Aragón, desde: 1162, hasta: 1716 }
+- { nombre: Emirato nazarí de Granada, desde: 1238, hasta: 1492 }
+- { nombre: Reino de Navarra independiente, desde: 824, hasta: 1512 }
+- { nombre: Reino de Portugal, desde: 1139, hasta: 1910 }
+- { nombre: Reino de Francia, desde: 987, hasta: 1792 }
+- { nombre: Reino de Inglaterra, desde: 927, hasta: 1707 }
+- { nombre: Sacro Imperio Romano Germánico, desde: 962, hasta: 1806 }
+- { nombre: Estados Pontificios, desde: 756, hasta: 1870 }
+- { nombre: República de Venecia, desde: 697, hasta: 1797 }
+- { nombre: República de Florencia, desde: 1115, hasta: 1532 }
+- { nombre: Imperio otomano, desde: 1299, hasta: 1922 }
+- { nombre: Sultanato mameluco de Egipto, desde: 1250, hasta: 1517 }
+- { nombre: Gran Principado de Moscú, desde: 1283, hasta: 1547 }
+- { nombre: Unión de Polonia y Lituania bajo los Jagellones, desde: 1386, hasta: 1569 }
+- { nombre: Imperio songhai, desde: 1464, hasta: 1591 }
+- { nombre: Sultanato de Delhi, desde: 1206, hasta: 1526 }
+- { nombre: China Ming, desde: 1368, hasta: 1644 }
+- { nombre: "Japón, periodo Muromachi", desde: 1336, hasta: 1573 }
+- { nombre: Corea Joseon, desde: 1392, hasta: 1897 }
+- { nombre: Triple Alianza mexica, desde: 1428, hasta: 1521 }
+- { nombre: Tahuantinsuyo (Imperio inca), desde: 1438, hasta: 1533 }
+- { nombre: Imperio safávida, desde: 1501, hasta: 1736 }
