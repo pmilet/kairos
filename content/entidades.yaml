@@ -1,87 +1,89 @@
 # Entidades políticas con su vigencia. Años astronómicos, ambos extremos incluidos.
-# Sin geometría por ahora: el mapa del piloto sitúa puntos, no fronteras.
-- { nombre: Reino franco merovingio, desde: 481, hasta: 751 }
-- { nombre: Reino franco carolingio, desde: 751, hasta: 843 }
-- { nombre: Reino lombardo, desde: 568, hasta: 774 }
+# `mapa` lista los nombres que la fuente de fronteras da a su territorio en las
+# distintas fotos. El mapa solo dibuja las entidades que tienen `mapa`.
+- { nombre: Reino franco merovingio, desde: 481, hasta: 751, mapa: ["Franks", "Frankish Kingdom"] }
+- { nombre: Reino franco carolingio, desde: 751, hasta: 843, mapa: ["Frankish Kingdom", "Carolingian Empire"] }
+- { nombre: Reino lombardo, desde: 568, hasta: 774, mapa: ["Lombard principalities"] }
 - { nombre: Exarcado de Rávena, desde: 584, hasta: 751 }
-- { nombre: Imperio bizantino, desde: 330, hasta: 1453 }
-- { nombre: Califato omeya, desde: 661, hasta: 750 }
-- { nombre: Califato abasí, desde: 750, hasta: 1258 }
-- { nombre: Emirato de Córdoba, desde: 756, hasta: 929 }
-- { nombre: Reino de Asturias, desde: 718, hasta: 925 }
-- { nombre: Imperio tibetano, desde: 618, hasta: 842 }
-- { nombre: China Tang, desde: 618, hasta: 907 }
-- { nombre: Nanzhao, desde: 738, hasta: 902 }
-- { nombre: "Japón, periodo Nara", desde: 710, hasta: 794 }
-- { nombre: Silla unificada, desde: 668, hasta: 935 }
-- { nombre: Rashtrakutas, desde: 753, hasta: 982 }
+- { nombre: Imperio bizantino, desde: 330, hasta: 1453, mapa: ["Eastern Roman Empire", "Byzantine Empire"] }
+- { nombre: Califato omeya, desde: 661, hasta: 750, mapa: ["Umayyad Caliphate"] }
+- { nombre: Califato abasí, desde: 750, hasta: 1258, mapa: ["Abbasid Caliphate"] }
+- { nombre: Emirato de Córdoba, desde: 756, hasta: 929, mapa: ["Emirate of Córdoba"] }
+- { nombre: Reino de Asturias, desde: 718, hasta: 925, mapa: ["Asturias"] }
+- { nombre: Imperio tibetano, desde: 618, hasta: 842, mapa: ["Tufan Empire", "Tibetan Empire"] }
+- { nombre: China Tang, desde: 618, hasta: 907, mapa: ["Tang Empire", "Sui Empire"] } # la foto de 700 rotula «Sui Empire» lo que ya era Tang
+- { nombre: Nanzhao, desde: 738, hasta: 902, mapa: ["Nan Chao"] }
+- { nombre: "Japón, periodo Nara", desde: 710, hasta: 794, mapa: ["Japan"] }
+- { nombre: Silla unificada, desde: 668, hasta: 935, mapa: ["Silla"] }
+- { nombre: Rashtrakutas, desde: 753, hasta: 982, mapa: ["Rashtrakuta state", "Rashtrakuta"] }
 # En torno a 1492. Las fechas de inicio y fin son convencionales.
-- { nombre: Corona de Castilla, desde: 1230, hasta: 1715 }
-- { nombre: Corona de Aragón, desde: 1162, hasta: 1716 }
-- { nombre: Emirato nazarí de Granada, desde: 1238, hasta: 1492 }
-- { nombre: Reino de Navarra independiente, desde: 824, hasta: 1512 }
-- { nombre: Reino de Portugal, desde: 1139, hasta: 1910 }
-- { nombre: Reino de Francia, desde: 987, hasta: 1792 }
-- { nombre: Reino de Inglaterra, desde: 927, hasta: 1707 }
-- { nombre: Sacro Imperio Romano Germánico, desde: 962, hasta: 1806 }
-- { nombre: Estados Pontificios, desde: 756, hasta: 1870 }
-- { nombre: República de Venecia, desde: 697, hasta: 1797 }
-- { nombre: República de Florencia, desde: 1115, hasta: 1532 }
-- { nombre: Imperio otomano, desde: 1299, hasta: 1922 }
-- { nombre: Sultanato mameluco de Egipto, desde: 1250, hasta: 1517 }
-- { nombre: Gran Principado de Moscú, desde: 1283, hasta: 1547 }
-- { nombre: Unión de Polonia y Lituania bajo los Jagellones, desde: 1386, hasta: 1569 }
-- { nombre: Imperio songhai, desde: 1464, hasta: 1591 }
-- { nombre: Sultanato de Delhi, desde: 1206, hasta: 1526 }
-- { nombre: China Ming, desde: 1368, hasta: 1644 }
-- { nombre: "Japón, periodo Muromachi", desde: 1336, hasta: 1573 }
-- { nombre: Corea Joseon, desde: 1392, hasta: 1897 }
-- { nombre: Triple Alianza mexica, desde: 1428, hasta: 1521 }
-- { nombre: Tahuantinsuyo (Imperio inca), desde: 1438, hasta: 1533 }
-- { nombre: Imperio safávida, desde: 1501, hasta: 1736 }
+- { nombre: Corona de Castilla, desde: 1230, hasta: 1715, mapa: ["Castile", "Castille", "Spain"] }
+- { nombre: "España borbónica", desde: 1715, hasta: 1868, mapa: ["Spain"] }
+- { nombre: Corona de Aragón, desde: 1162, hasta: 1716, mapa: ["Aragón"] }
+- { nombre: Emirato nazarí de Granada, desde: 1238, hasta: 1492, mapa: ["Granada"] }
+- { nombre: Reino de Navarra independiente, desde: 824, hasta: 1512, mapa: ["Navarre"] }
+- { nombre: Reino de Portugal, desde: 1139, hasta: 1910, mapa: ["Portugal"] }
+- { nombre: Reino de Francia, desde: 987, hasta: 1792, mapa: ["Kingdom of France", "France"] }
+- { nombre: Reino de Inglaterra, desde: 927, hasta: 1707, mapa: ["England", "England and Ireland", "English territory"] }
+- { nombre: Sacro Imperio Romano Germánico, desde: 962, hasta: 1806, mapa: ["Holy Roman Empire"] }
+- { nombre: Estados Pontificios, desde: 756, hasta: 1870, mapa: ["Papal States"] }
+- { nombre: República de Venecia, desde: 697, hasta: 1797, mapa: ["Venice"] }
+- { nombre: República de Florencia, desde: 1115, hasta: 1532, mapa: ["Florence"] }
+- { nombre: Imperio otomano, desde: 1299, hasta: 1922, mapa: ["Ottoman Empire"] }
+- { nombre: Sultanato mameluco de Egipto, desde: 1250, hasta: 1517, mapa: ["Mamluke Sultanate"] }
+- { nombre: Gran Principado de Moscú, desde: 1283, hasta: 1547, mapa: ["Grand Duchy of Moscow"] }
+- { nombre: Unión de Polonia y Lituania bajo los Jagellones, desde: 1386, hasta: 1569, mapa: ["Poland-Lithuania"] }
+- { nombre: Imperio songhai, desde: 1464, hasta: 1591, mapa: ["Songhai"] }
+- { nombre: Sultanato de Delhi, desde: 1206, hasta: 1526, mapa: ["Sultanate of Delhi"] }
+- { nombre: China Ming, desde: 1368, hasta: 1644, mapa: ["Ming Empire", "Ming Chinese Empire"] }
+- { nombre: "Japón, periodo Muromachi", desde: 1336, hasta: 1573, mapa: ["Japan", "Japan (Warring States)", "Shogun Japan (Kamakura)"] }
+- { nombre: Corea Joseon, desde: 1392, hasta: 1897, mapa: ["Korea"] }
+- { nombre: Triple Alianza mexica, desde: 1428, hasta: 1521, mapa: ["Mexihcah (Triple Alliance)", "Aztec Empire"] }
+- { nombre: Tahuantinsuyo (Imperio inca), desde: 1438, hasta: 1533, mapa: ["Inca Empire"] }
+- { nombre: Imperio safávida, desde: 1501, hasta: 1736, mapa: ["Safavid Empire"] }
 # En torno a 1968. Sin `hasta`, la entidad sigue vigente. Fechas convencionales.
-- { nombre: España franquista, desde: 1939, hasta: 1975 }
-- { nombre: Quinta República francesa, desde: 1958 }
-- { nombre: Reino Unido, desde: 1801 }
-- { nombre: República Federal de Alemania (occidental), desde: 1949, hasta: 1990 }
-- { nombre: República Democrática Alemana, desde: 1949, hasta: 1990 }
-- { nombre: Unión Soviética, desde: 1922, hasta: 1991 }
-- { nombre: Checoslovaquia, desde: 1918, hasta: 1992 }
-- { nombre: República Popular de Polonia, desde: 1947, hasta: 1989 }
-- { nombre: Yugoslavia socialista, desde: 1945, hasta: 1992 }
-- { nombre: Estados Unidos, desde: 1776 }
-- { nombre: México bajo la hegemonía del PRI, desde: 1929, hasta: 2000 }
-- { nombre: Cuba revolucionaria, desde: 1959 }
-- { nombre: Dictadura militar brasileña, desde: 1964, hasta: 1985 }
-- { nombre: República Popular China, desde: 1949 }
+- { nombre: España franquista, desde: 1939, hasta: 1975, mapa: ["Spain"] }
+- { nombre: Quinta República francesa, desde: 1958, mapa: ["France"] }
+- { nombre: Reino Unido, desde: 1801, mapa: ["United Kingdom", "United Kingdom of Great Britain and Ireland"] }
+- { nombre: República Federal de Alemania (occidental), desde: 1949, hasta: 1990, mapa: ["West Germany"] }
+- { nombre: República Democrática Alemana, desde: 1949, hasta: 1990, mapa: ["East Germany"] }
+- { nombre: Unión Soviética, desde: 1922, hasta: 1991, mapa: ["USSR"] }
+- { nombre: Checoslovaquia, desde: 1918, hasta: 1992, mapa: ["Czechoslovakia"] }
+- { nombre: República Popular de Polonia, desde: 1947, hasta: 1989, mapa: ["Poland"] }
+- { nombre: Yugoslavia socialista, desde: 1945, hasta: 1992, mapa: ["Yugoslavia"] }
+- { nombre: Estados Unidos, desde: 1776, mapa: ["United States of America", "United States"] }
+- { nombre: México bajo la hegemonía del PRI, desde: 1929, hasta: 2000, mapa: ["Mexico"] }
+- { nombre: Cuba revolucionaria, desde: 1959, mapa: ["Cuba"] }
+- { nombre: Dictadura militar brasileña, desde: 1964, hasta: 1985, mapa: ["Brazil"] }
+- { nombre: República Popular China, desde: 1949, mapa: ["China"] }
 - { nombre: Vietnam del Norte, desde: 1945, hasta: 1976 }
 - { nombre: Vietnam del Sur, desde: 1955, hasta: 1975 }
-- { nombre: India independiente, desde: 1947 }
-- { nombre: Israel, desde: 1948 }
-- { nombre: República Árabe Unida (Egipto), desde: 1958, hasta: 1971 }
-- { nombre: Irak baazista, desde: 1968, hasta: 2003 }
-- { nombre: Nigeria independiente, desde: 1960 }
+- { nombre: India independiente, desde: 1947, mapa: ["India"] }
+- { nombre: Israel, desde: 1948, mapa: ["Israel"] }
+- { nombre: República Árabe Unida (Egipto), desde: 1958, hasta: 1971, mapa: ["Egypt"] }
+- { nombre: Irak baazista, desde: 1968, hasta: 2003, mapa: ["Iraq"] }
+- { nombre: Nigeria independiente, desde: 1960, mapa: ["Nigeria"] }
 - { nombre: Biafra, desde: 1967, hasta: 1970 }
-- { nombre: Guinea Ecuatorial, desde: 1968 }
+- { nombre: Guinea Ecuatorial, desde: 1968, mapa: ["Equatorial Guinea", "Spanish Guinea"] }
 # En torno a 1800–1820. Fechas convencionales.
-- { nombre: Reino de Gran Bretaña, desde: 1707, hasta: 1800 }
-- { nombre: Primera República francesa, desde: 1792, hasta: 1804 }
-- { nombre: Primer Imperio francés, desde: 1804, hasta: 1815 }
-- { nombre: Reino de Prusia, desde: 1701, hasta: 1918 }
-- { nombre: Imperio ruso, desde: 1721, hasta: 1917 }
-- { nombre: Imperio austríaco, desde: 1804, hasta: 1867 }
+- { nombre: Reino de Gran Bretaña, desde: 1707, hasta: 1800, mapa: ["United Kingdom"] }
+- { nombre: Primera República francesa, desde: 1792, hasta: 1804, mapa: ["France"] }
+- { nombre: Primer Imperio francés, desde: 1804, hasta: 1815, mapa: ["France"] }
+- { nombre: Reino de Prusia, desde: 1701, hasta: 1918, mapa: ["Prussia", "Brandenburg"] }
+- { nombre: Imperio ruso, desde: 1721, hasta: 1917, mapa: ["Russian Empire"] }
+- { nombre: Imperio austríaco, desde: 1804, hasta: 1867, mapa: ["Austrian Empire"] }
 - { nombre: Confederación Germánica, desde: 1815, hasta: 1866 }
-- { nombre: Reino Unido de los Países Bajos, desde: 1815, hasta: 1839 }
-- { nombre: Virreinato de Nueva España, desde: 1535, hasta: 1821 }
-- { nombre: Virreinato del Perú, desde: 1542, hasta: 1824 }
-- { nombre: Saint-Domingue francesa, desde: 1697, hasta: 1804 }
-- { nombre: Haití, desde: 1804 }
-- { nombre: Provincias Unidas del Río de la Plata, desde: 1810, hasta: 1831 }
+- { nombre: Reino Unido de los Países Bajos, desde: 1815, hasta: 1839, mapa: ["United Kingdom of Netherlands"] }
+- { nombre: Virreinato de Nueva España, desde: 1535, hasta: 1821, mapa: ["Viceroyalty of New Spain"] }
+- { nombre: Virreinato del Perú, desde: 1542, hasta: 1824, mapa: ["Viceroyalty of Peru"] }
+- { nombre: Saint-Domingue francesa, desde: 1697, hasta: 1804, mapa: ["Saint-Domingue"] }
+- { nombre: Haití, desde: 1804, mapa: ["Haiti", "Saint-Domingue"] } # mismo territorio que la colonia a la que sucede
+- { nombre: Provincias Unidas del Río de la Plata, desde: 1810, hasta: 1831, mapa: ["United Provinces of the Río de la Plata"] }
 - { nombre: Gran Colombia, desde: 1819, hasta: 1831 }
-- { nombre: China Qing, desde: 1644, hasta: 1912 }
-- { nombre: "Japón, shogunato Tokugawa", desde: 1603, hasta: 1868 }
-- { nombre: Imperio maratha, desde: 1674, hasta: 1818 }
-- { nombre: Compañía Británica de las Indias Orientales en la India, desde: 1757, hasta: 1858 }
-- { nombre: Califato de Sokoto, desde: 1804, hasta: 1903 }
-- { nombre: Reino zulú, desde: 1816, hasta: 1897 }
-- { nombre: Egipto de Mehmet Alí y sus sucesores, desde: 1805, hasta: 1882 }
+- { nombre: China Qing, desde: 1644, hasta: 1912, mapa: ["Manchu Empire", "Qing Empire"] }
+- { nombre: "Japón, shogunato Tokugawa", desde: 1603, hasta: 1868, mapa: ["Tokugawa shogunate", "Japan"] }
+- { nombre: Imperio maratha, desde: 1674, hasta: 1818, mapa: ["Maratha", "Maratha Confederacy"] }
+- { nombre: Compañía Británica de las Indias Orientales en la India, desde: 1757, hasta: 1858, mapa: ["British East India Company"] }
+- { nombre: Califato de Sokoto, desde: 1804, hasta: 1903, mapa: ["Sokoto Caliphate", "Fulani Empire"] }
+- { nombre: Reino zulú, desde: 1816, hasta: 1897, mapa: ["Zulu", "Zululand"] }
+- { nombre: Egipto de Mehmet Alí y sus sucesores, desde: 1805, hasta: 1882, mapa: ["Egypt"] }

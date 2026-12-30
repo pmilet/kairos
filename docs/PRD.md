@@ -152,18 +152,28 @@ La rejilla tramo × región es el plan editorial. El build calcula cuántas fich
 
 ## 5 ter. Fronteras históricas
 
-El mapa dibuja las fronteras de la época como fondo, debajo de los eventos.
+El mapa dibuja el territorio de las entidades vigentes en el año, debajo de los eventos. Solo esas: lo que la fuente trae de más no se representa.
 
 - **Fuente**: [historical-basemaps](https://github.com/aourednik/historical-basemaps), GPL-3.0. Son 57 **fotos** del mundo entre 8000 a. C. y 2012, no una serie continua.
 - **Última foto anterior**: para cada año se usa la última foto que no es posterior a él, y el mapa lo dice («Fronteras de 700 · es la última foto anterior a 751»). Unas fronteras atrasadas son solo viejas; unas adelantadas enseñarían estados que aún no existían. Hay huecos largos: entre 1815 y 1871 no hay ninguna foto, así que 1848 se ve con las fronteras de 1815.
 - **Precisión**: cada territorio declara la de su frontera. Las aproximadas se dibujan con línea discontinua. La fuente advierte que su precisión es de escala mundial o continental.
 - **Generación**: `scripts/build-fronteras.mjs` simplifica los ficheros de la fuente y los deja en `public/fronteras/`. Se ejecuta a mano cuando cambia la fuente; el resultado se guarda en el repo junto a `FUENTE.md`, que anota la versión usada.
 - **Carga**: las fotos no van empaquetadas en la app. Cada una se descarga la primera vez que se consulta y queda guardada para usarla sin conexión.
-- **Tocar un territorio** muestra su nombre, de quién depende y la precisión de su frontera.
+- **Elegir una entidad**, en la lista o tocando su territorio, la colorea y lleva el mapa al encuadre donde mejor se ve. Volver a tocarla la suelta.
 
-### Lo que falta: enlazar territorios y entidades
+### Enlace entre entidades y territorios
 
-Los nombres de los territorios vienen de la fuente, en inglés, y no tienen relación con `content/entidades.yaml`. El paso siguiente es que cada entidad apunte a su territorio en las fotos, para que lista y mapa se iluminen entre sí y los nombres salgan en español. La fuente no da fechas de inicio y fin por entidad, solo quién aparece en cada foto, así que las vigencias seguirán saliendo de nuestro contenido.
+La fuente nombra los territorios en inglés y de forma distinta según la foto (`Castile`, `Castille`, `Spain`). Cada entidad de `content/entidades.yaml` lista en `mapa` los nombres que la fuente le da:
+
+```yaml
+- { nombre: Corona de Castilla, desde: 1230, hasta: 1715, mapa: ["Castile", "Castille", "Spain"] }
+```
+
+- Un territorio es de la entidad que lo nombra. Si ninguna lo nombra pero sí a su señor, se le atribuye como **dependiente** y se colorea más tenue.
+- Dos entidades pueden compartir territorio: la colonia y el estado que la sucede el mismo año.
+- Una entidad sin `mapa`, o cuyo territorio no está en la foto que toca, sigue en la lista con un punto hueco, y al elegirla se dice que no aparece. Pasa con lo que nace después de la foto (el califato abasí en 751, visto con las fronteras de 700) y con lo que la fuente no distingue (los dos Vietnam, Biafra, la Confederación Germánica).
+- Las vigencias salen de nuestro contenido, no de la fuente, que solo dice quién aparece en cada foto.
+- El build comprueba que cada nombre de `mapa` existe en alguna foto.
 
 ## 6. Invariantes que el build hace cumplir
 
@@ -194,7 +204,7 @@ El JSON generado está ordenado de forma determinista: el mismo contenido produc
 | --- | --- | --- |
 | Núcleo en TypeScript y no en C# | La sincronía se recalcula en el móvil al cambiar año o ventana. Con C# en el build habría dos implementaciones de la misma lógica. Es una excepción consciente a la regla de núcleo en C# del resto del portfolio | Si aparece un backend |
 | El JSON va empaquetado en la app | Es el corte más fino: sin peticiones, sin caché propia, offline por construcción | Cuando el contenido pese lo bastante como para retrasar la carga; entonces, índices por siglo bajo demanda |
-| Fronteras como fondo, sin enlazar con las entidades | Primer paso barato: da la imagen del mundo en esa época sin tener que curar nombres ni vigencias (§5 ter) | Al abordar el enlace entre territorios y entidades |
+| El mapa solo dibuja las entidades del contenido, enlazadas a mano con los nombres de la fuente | El mapa enseña lo que el atlas menciona y nada más; el enlace a mano es barato con pocas entidades y lo vigila el build (§5 ter) | Si las entidades pasan de unos cientos o la fuente cambia de nombres |
 | Fuentes tipográficas servidas desde la app | Una PWA offline no puede depender de un CDN de fuentes | — |
 | El año viaja en el hash (`#y751`) | Funciona igual en Pages y en SWA, sin reglas de reescritura | — |
 
@@ -250,7 +260,6 @@ Una **colección** cubre un tramo, entero o por regiones, y pasa por **dos puert
 
 ## 10. Fuera del alcance del piloto
 
-- Enlace entre los territorios del mapa y las entidades del modelo (§5 ter).
 - Zoom libre en el mapa: hoy hay cuatro encuadres fijos.
 - Autoría asistida e issue como spec (§9).
 - Búsqueda por texto, por lugar o por persona.
@@ -259,7 +268,7 @@ Una **colección** cubre un tramo, entero o por regiones, y pasa por **dos puert
 ## 11. Preguntas abiertas
 
 1. **Fuentes del contexto.** Los eventos de contexto enlazan a Wikipedia. ¿Vale como fuente definitiva para ese nivel o se exige fuente académica también ahí?
-2. **Fronteras.** Resuelta la fuente y la licencia (§5 ter). Queda decidir cómo enlazar territorios y entidades, y si la simplificación actual basta al acercarse a Europa.
+2. **Fronteras.** Resuelta la fuente y la licencia (§5 ter). Queda decidir si la simplificación actual basta al acercarse a Europa, y qué hacer con las entidades que la fuente no distingue.
 3. **Regiones.** La lista cerrada mezcla zonas geográficas con una entidad política (Bizancio). Revisarla cuando el contenido crezca.
 4. **Orden de crecimiento.** Con la rejilla en marcha, decidir por qué tramos empezar. La propuesta sigue siendo el Mediterráneo entre 1000 y 1600.
 5. **Cortes anteriores a 600 a. C.** Cotejar con un ejemplar del libro y sustituir los aproximados.

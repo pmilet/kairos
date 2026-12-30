@@ -16,6 +16,7 @@ import { parse } from 'yaml';
 import { compararFechas } from '../src/domain/fechas';
 import { REGIONES } from '../src/domain/esquema';
 import { cobertura, etiquetaTramo, tramosDesdeCortes, type Cortes } from '../src/domain/tramos';
+import { nombresDeMapaDesconocidos } from '../src/domain/fronteras';
 import { validarAtlas } from '../src/domain/validacion';
 
 const raiz = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -71,6 +72,24 @@ const resultado = validarAtlas({ tramos, fronteras, fichas, contexto, entidades 
 if (!resultado.ok) {
   console.error(`✗ Contenido no válido (${resultado.errores.length}):`);
   for (const e of resultado.errores) console.error(`  - ${e}`);
+  process.exit(1);
+}
+
+// Los nombres de `mapa` tienen que existir en alguna foto de fronteras.
+const nombresEnFotos = new Set<string>();
+for (const año of fronteras) {
+  const foto = JSON.parse(readFileSync(join(raiz, 'public', 'fronteras', `y${año}.json`), 'utf8')) as {
+    features: { properties: { n?: string; s?: string } }[];
+  };
+  for (const f of foto.features) {
+    if (f.properties.n) nombresEnFotos.add(f.properties.n);
+    if (f.properties.s) nombresEnFotos.add(f.properties.s);
+  }
+}
+const desconocidos = nombresDeMapaDesconocidos(resultado.atlas.entidades, nombresEnFotos);
+if (desconocidos.length > 0) {
+  console.error(`✗ Contenido no válido (${desconocidos.length}):`);
+  for (const e of desconocidos) console.error(`  - ${e}`);
   process.exit(1);
 }
 

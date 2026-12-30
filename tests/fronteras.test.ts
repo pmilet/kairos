@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { contienePunto, fotoPara, territorioEn, territoriosDesdeGeoJson } from '../src/domain/fronteras';
+import {
+  asignarTerritorios,
+  contienePunto,
+  fotoPara,
+  nombresDeMapaDesconocidos,
+  territorioEn,
+  territoriosDesdeGeoJson,
+} from '../src/domain/fronteras';
 
 const cuadrado = (x0: number, y0: number, x1: number, y1: number) => [
   [x0, y0],
@@ -74,5 +81,50 @@ describe('territorios', () => {
     expect(territorioEn(territorios, 8, 8)?.nombre).toBe('Imperio');
     expect(territorioEn(territorios, 23.5, 0.5)?.nombre).toBe('Archipiélago');
     expect(territorioEn(territorios, 50, 50)).toBeUndefined();
+  });
+});
+
+describe('asignarTerritorios', () => {
+  const territorios = territoriosDesdeGeoJson(geojson);
+
+  it('solo devuelve los territorios de las entidades mencionadas', () => {
+    const asignados = asignarTerritorios(territorios, [{ nombre: 'Islas', mapa: ['Archipiélago'] }]);
+    expect(asignados.map((a) => [a.territorio.nombre, a.entidad, a.propio])).toEqual([['Archipiélago', 'Islas', true]]);
+  });
+
+  it('un territorio dependiente es de la entidad que nombra a su señor', () => {
+    const asignados = asignarTerritorios(territorios, [{ nombre: 'El Imperio', mapa: ['Imperio'] }]);
+    expect(asignados.map((a) => [a.territorio.nombre, a.propio])).toEqual([
+      ['Imperio', true],
+      ['Enclave', false],
+    ]);
+  });
+
+  it('el nombre directo manda sobre la dependencia', () => {
+    const asignados = asignarTerritorios(territorios, [
+      { nombre: 'El Imperio', mapa: ['Imperio'] },
+      { nombre: 'El Enclave', mapa: ['Enclave'] },
+    ]);
+    expect(asignados.find((a) => a.territorio.nombre === 'Enclave')).toMatchObject({ entidad: 'El Enclave', propio: true });
+  });
+
+  it('dos entidades pueden compartir un territorio', () => {
+    const asignados = asignarTerritorios(territorios, [
+      { nombre: 'Colonia', mapa: ['Archipiélago'] },
+      { nombre: 'Estado sucesor', mapa: ['Archipiélago'] },
+    ]);
+    expect(asignados.map((a) => a.entidad)).toEqual(['Colonia', 'Estado sucesor']);
+  });
+
+  it('las entidades sin mapa no se dibujan', () => {
+    expect(asignarTerritorios(territorios, [{ nombre: 'Sin mapa' }])).toEqual([]);
+  });
+});
+
+describe('nombresDeMapaDesconocidos', () => {
+  it('avisa de los nombres que no existen en la fuente', () => {
+    const conocidos = new Set(['Imperio', 'Enclave']);
+    expect(nombresDeMapaDesconocidos([{ nombre: 'A', mapa: ['Imperio'] }], conocidos)).toEqual([]);
+    expect(nombresDeMapaDesconocidos([{ nombre: 'A', mapa: ['Inperio'] }], conocidos).join()).toMatch(/Inperio/);
   });
 });

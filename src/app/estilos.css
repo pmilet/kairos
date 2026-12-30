@@ -654,3 +654,54 @@ canvas {
   color: var(--tenue);
   margin-bottom: 4px !important;
 }
+
+/* Entidades: cada fila es un botón que colorea su territorio en el mapa */
+.entidades li {
+  padding: 0;
+  display: block;
+}
+
+.entidades button {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+
+.entidades button[aria-pressed='true'] {
+  background: var(--marca-suave);
+}
+
+.en-mapa {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--acento);
+  border: 1.5px solid var(--acento);
+}
+
+.en-mapa-no {
+  background: none;
+  border-color: var(--linea);
+}
+
+.entidades button[aria-pressed='true'] .en-mapa {
+  background: var(--marca);
+  border-color: var(--marca);
+}
+
+.punto-elegida {
+  background: var(--marca);
+  opacity: 0.6;
+  border-radius: 2px;
+}

@@ -102,3 +102,67 @@ export function territorioEn(territorios: readonly Territorio[], lon: number, la
     .filter((t) => contienePunto(t, lon, lat))
     .sort((a, b) => area(a) - area(b))[0];
 }
+
+/** Lo mínimo que hace falta de una entidad para situarla en el mapa. */
+export interface EntidadEnMapa {
+  nombre: string;
+  mapa?: string[];
+}
+
+export interface TerritorioAsignado {
+  territorio: Territorio;
+  entidad: string;
+  /** true si el territorio es de la entidad; false si solo depende de ella. */
+  propio: boolean;
+}
+
+/**
+ * Reparte los territorios de una foto entre las entidades dadas. Un territorio
+ * es de las entidades que lo nombran en su `mapa`; si ninguna lo nombra, de las
+ * que nombran a su señor. Dos entidades pueden compartir territorio (la colonia
+ * y el estado que la sucede el mismo año). Los territorios que no corresponden
+ * a ninguna entidad no se devuelven: el mapa solo representa las mencionadas.
+ */
+export function asignarTerritorios(
+  territorios: readonly Territorio[],
+  entidades: readonly EntidadEnMapa[],
+): TerritorioAsignado[] {
+  const porNombre = new Map<string, string[]>();
+  for (const e of entidades) {
+    for (const nombre of e.mapa ?? []) {
+      const dueñas = porNombre.get(nombre) ?? [];
+      if (!dueñas.includes(e.nombre)) dueñas.push(e.nombre);
+      porNombre.set(nombre, dueñas);
+    }
+  }
+  const asignados: TerritorioAsignado[] = [];
+  for (const territorio of territorios) {
+    const directas = porNombre.get(territorio.nombre);
+    if (directas) {
+      for (const entidad of directas) asignados.push({ territorio, entidad, propio: true });
+      continue;
+    }
+    const porSeñor = territorio.dependeDe ? porNombre.get(territorio.dependeDe) : undefined;
+    for (const entidad of porSeñor ?? []) asignados.push({ territorio, entidad, propio: false });
+  }
+  return asignados;
+}
+
+/**
+ * Nombres de `mapa` que no aparecen en ninguna foto: casi siempre, una errata.
+ * `conocidos` son todos los nombres de territorios y de señores de la fuente.
+ */
+export function nombresDeMapaDesconocidos(
+  entidades: readonly EntidadEnMapa[],
+  conocidos: ReadonlySet<string>,
+): string[] {
+  const errores: string[] = [];
+  for (const e of entidades) {
+    for (const nombre of e.mapa ?? []) {
+      if (!conocidos.has(nombre)) {
+        errores.push(`entidad «${e.nombre}»: «${nombre}» no aparece en ninguna foto de fronteras`);
+      }
+    }
+  }
+  return errores;
+}
