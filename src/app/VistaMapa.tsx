@@ -3,7 +3,7 @@ import type { Evento } from '../domain/consultas';
 import type { EntidadPolitica } from '../domain/esquema';
 import { etiquetaAño } from '../domain/fechas';
 import {
-  fotoMasCercana,
+  fotoPara,
   territorioEn,
   territoriosDesdeGeoJson,
   type Territorio,
@@ -77,7 +77,7 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
   const lienzo = useRef<HTMLCanvasElement>(null);
   const marco = useRef<HTMLDivElement>(null);
 
-  const foto = fotoMasCercana(atlas.fronteras, año);
+  const foto = fotoPara(atlas.fronteras, año);
 
   useEffect(() => {
     if (foto === undefined) return;
@@ -133,7 +133,7 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
 
       ctx.globalAlpha = 1;
 
-      // Fronteras de la foto más cercana: relleno tenue y borde, discontinuo si es aproximada.
+      // Fronteras de la foto que corresponde al año: relleno tenue y borde, discontinuo si es aproximada.
       if (territorios) {
         const acento = color('--acento');
         for (const t of territorios) {
@@ -269,8 +269,9 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
       {foto !== undefined && !sinFronteras && (
         <div className="territorio" aria-live="polite">
           <p className="territorio-foto">
-            Fronteras hacia {etiquetaAño(foto)}
-            {foto !== año && <> · es la foto más cercana a {etiquetaAño(año)}</>}
+            Fronteras de {etiquetaAño(foto)}
+            {foto < año && <> · es la última foto anterior a {etiquetaAño(año)}</>}
+            {foto > año && <> · es la primera foto disponible</>}
           </p>
           {elegido ? (
             <p>

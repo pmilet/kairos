@@ -1,6 +1,6 @@
 /**
  * Fronteras históricas: fotos del mundo en años concretos. No son una serie
- * continua, así que cada consulta usa la foto más cercana y lo dice.
+ * continua, así que cada consulta usa la última foto anterior y lo dice.
  */
 
 export type Anillo = [number, number][];
@@ -17,19 +17,19 @@ export interface Territorio {
   caja: [number, number, number, number];
 }
 
-/** La foto disponible más próxima a un año; a igual distancia, la anterior. */
-export function fotoMasCercana(disponibles: readonly number[], año: number): number | undefined {
-  let mejor: number | undefined;
-  for (const foto of disponibles) {
-    if (
-      mejor === undefined ||
-      Math.abs(foto - año) < Math.abs(mejor - año) ||
-      (Math.abs(foto - año) === Math.abs(mejor - año) && foto < mejor)
-    ) {
-      mejor = foto;
-    }
+/**
+ * La foto que corresponde a un año: la última que no es posterior a él.
+ * Unas fronteras atrasadas son solo viejas; unas adelantadas enseñarían
+ * estados que aún no existían. Antes de la primera foto se usa la primera.
+ */
+export function fotoPara(disponibles: readonly number[], año: number): number | undefined {
+  if (disponibles.length === 0) return undefined;
+  const ordenadas = [...disponibles].sort((x, y) => x - y);
+  let elegida = ordenadas[0];
+  for (const foto of ordenadas) {
+    if (foto <= año) elegida = foto;
   }
-  return mejor;
+  return elegida;
 }
 
 interface FeatureCruda {

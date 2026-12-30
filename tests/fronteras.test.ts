@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { contienePunto, fotoMasCercana, territorioEn, territoriosDesdeGeoJson } from '../src/domain/fronteras';
+import { contienePunto, fotoPara, territorioEn, territoriosDesdeGeoJson } from '../src/domain/fronteras';
 
 const cuadrado = (x0: number, y0: number, x1: number, y1: number) => [
   [x0, y0],
@@ -29,24 +29,26 @@ const geojson = {
   ],
 };
 
-describe('fotoMasCercana', () => {
+describe('fotoPara', () => {
   const fotos = [-499, 700, 800, 1492, 1815, 1871, 1960];
 
-  it('elige la foto más próxima', () => {
-    expect(fotoMasCercana(fotos, 1492)).toBe(1492);
-    expect(fotoMasCercana(fotos, 751)).toBe(800);
-    expect(fotoMasCercana(fotos, 1848)).toBe(1871);
-    expect(fotoMasCercana(fotos, 1968)).toBe(1960);
-    expect(fotoMasCercana(fotos, -3000)).toBe(-499);
+  it('usa la última foto que no es posterior al año', () => {
+    expect(fotoPara(fotos, 1492)).toBe(1492);
+    expect(fotoPara(fotos, 751)).toBe(700);
+    expect(fotoPara(fotos, 799)).toBe(700);
+    expect(fotoPara(fotos, 800)).toBe(800);
+    expect(fotoPara(fotos, 1848)).toBe(1815);
+    expect(fotoPara(fotos, 1968)).toBe(1960);
+    expect(fotoPara(fotos, 2026)).toBe(1960);
   });
 
-  it('a igual distancia prefiere la anterior', () => {
-    expect(fotoMasCercana(fotos, 750)).toBe(700);
-    expect(fotoMasCercana([800, 700], 750)).toBe(700);
+  it('antes de la primera foto usa la primera', () => {
+    expect(fotoPara(fotos, -3000)).toBe(-499);
   });
 
-  it('sin fotos no hay respuesta', () => {
-    expect(fotoMasCercana([], 1492)).toBeUndefined();
+  it('no depende del orden de la lista y sin fotos no hay respuesta', () => {
+    expect(fotoPara([1871, 700, 1815], 1848)).toBe(1815);
+    expect(fotoPara([], 1492)).toBeUndefined();
   });
 });
 

@@ -155,7 +155,7 @@ La rejilla tramo × región es el plan editorial. El build calcula cuántas fich
 El mapa dibuja las fronteras de la época como fondo, debajo de los eventos.
 
 - **Fuente**: [historical-basemaps](https://github.com/aourednik/historical-basemaps), GPL-3.0. Son 57 **fotos** del mundo entre 8000 a. C. y 2012, no una serie continua.
-- **Foto más cercana**: para cada año se usa la foto disponible más próxima y el mapa lo dice («Fronteras hacia 800 · es la foto más cercana a 751»). Hay huecos largos: entre 1815 y 1871 no hay ninguna.
+- **Última foto anterior**: para cada año se usa la última foto que no es posterior a él, y el mapa lo dice («Fronteras de 700 · es la última foto anterior a 751»). Unas fronteras atrasadas son solo viejas; unas adelantadas enseñarían estados que aún no existían. Hay huecos largos: entre 1815 y 1871 no hay ninguna foto, así que 1848 se ve con las fronteras de 1815.
 - **Precisión**: cada territorio declara la de su frontera. Las aproximadas se dibujan con línea discontinua. La fuente advierte que su precisión es de escala mundial o continental.
 - **Generación**: `scripts/build-fronteras.mjs` simplifica los ficheros de la fuente y los deja en `public/fronteras/`. Se ejecuta a mano cuando cambia la fuente; el resultado se guarda en el repo junto a `FUENTE.md`, que anota la versión usada.
 - **Carga**: las fotos no van empaquetadas en la app. Cada una se descarga la primera vez que se consulta y queda guardada para usarla sin conexión.
