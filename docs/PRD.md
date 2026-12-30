@@ -244,5 +244,5 @@ Una **colección** cubre un tramo, entero o por regiones, y pasa por **dos puert
 2. **Fronteras.** La licencia y la calidad de las fuentes abiertas de geometrías históricas están sin verificar. Es condición previa para decidir sobre el mapa.
 3. **Regiones.** La lista cerrada mezcla zonas geográficas con una entidad política (Bizancio). Revisarla cuando el contenido crezca.
 4. **Orden de crecimiento.** Con la rejilla en marcha, decidir por qué tramos empezar. La propuesta sigue siendo el Mediterráneo entre 1000 y 1600.
-6. **Cortes anteriores a 600 a. C.** Cotejar con un ejemplar del libro y sustituir los aproximados.
-5. **Licencia.** El repo es público sin licencia, es decir, con todos los derechos reservados. Revisar si se quiere permitir la reutilización del código o de las fichas.
+5. **Cortes anteriores a 600 a. C.** Cotejar con un ejemplar del libro y sustituir los aproximados.
+6. **Licencia.** El repo es público sin licencia, es decir, con todos los derechos reservados. Revisar si se quiere permitir la reutilización del código o de las fichas.
