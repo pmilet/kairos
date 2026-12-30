@@ -66,6 +66,7 @@ export const REGIONES = [
   'Asia del Sur',
   'Tíbet',
   'China',
+  'Corea',
   'Sudeste asiático',
   'Japón',
   'América del Norte',
@@ -73,6 +74,7 @@ export const REGIONES = [
   'Caribe',
   'Andes',
   'América del Sur',
+  'Oceanía',
 ] as const;
 
 const region = z.enum(REGIONES);
