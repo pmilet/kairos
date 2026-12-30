@@ -1,0 +1,92 @@
+import { useCallback, useEffect, useState } from 'react';
+import { entidadesVigentes, fichasDe, sincronia, type Ventana } from '../domain/consultas';
+import { eraDe, etiquetaAño, numeroDeAño } from '../domain/fechas';
+import { atlas } from './atlas';
+import { Buscador } from './Buscador';
+import { VistaFichas } from './VistaFichas';
+import { VistaMapa } from './VistaMapa';
+import { VistaSincronia } from './VistaSincronia';
+
+type Pestaña = 'fichas' | 'sincronia' | 'mapa';
+
+const PESTAÑAS: { id: Pestaña; nombre: string }[] = [
+  { id: 'fichas', nombre: 'Fichas' },
+  { id: 'sincronia', nombre: 'Mientras tanto' },
+  { id: 'mapa', nombre: 'Mapa' },
+];
+
+const AÑO_INICIAL = 751;
+
+/** El año viaja en el hash (#y751, #y-43) para poder guardar y compartir la consulta. */
+function añoDelHash(): number | null {
+  const m = window.location.hash.match(/^#y(-?\d{1,4})$/);
+  return m ? Number(m[1]) : null;
+}
+
+export function App() {
+  const [año, setAño] = useState(() => añoDelHash() ?? AÑO_INICIAL);
+  const [ventana, setVentana] = useState<Ventana>(10);
+  const [pestaña, setPestaña] = useState<Pestaña>('fichas');
+
+  const irA = useCallback((nuevo: number) => {
+    setAño(nuevo);
+    window.history.replaceState(null, '', `#y${nuevo}`);
+    window.scrollTo({ top: 0 });
+  }, []);
+
+  useEffect(() => {
+    const alCambiar = () => {
+      const a = añoDelHash();
+      if (a !== null) setAño(a);
+    };
+    window.addEventListener('hashchange', alCambiar);
+    return () => window.removeEventListener('hashchange', alCambiar);
+  }, []);
+
+  const fichas = fichasDe(atlas, año);
+  const eventos = sincronia(atlas, año, ventana);
+  const entidades = entidadesVigentes(atlas, año);
+
+  return (
+    <div className="app">
+      <Buscador año={año} alIr={irA} />
+
+      <header className="ancla">
+        <span className="ancla-año">{numeroDeAño(año)}</span>
+        <span className="ancla-era">{eraDe(año)}</span>
+      </header>
+      <p className="resumen">
+        {fichas.length} {fichas.length === 1 ? 'ficha' : 'fichas'} · {eventos.length} eventos en ±{ventana} años ·{' '}
+        {entidades.length} entidades vigentes
+      </p>
+
+      <div className="pestañas" role="tablist" aria-label="Vistas">
+        {PESTAÑAS.map((p) => (
+          <button
+            key={p.id}
+            role="tab"
+            id={`pestaña-${p.id}`}
+            aria-selected={pestaña === p.id}
+            aria-controls={`panel-${p.id}`}
+            onClick={() => setPestaña(p.id)}
+          >
+            {p.nombre}
+          </button>
+        ))}
+      </div>
+
+      <section role="tabpanel" id={`panel-${pestaña}`} aria-labelledby={`pestaña-${pestaña}`}>
+        {pestaña === 'fichas' && <VistaFichas key={año} año={año} fichas={fichas} alIr={irA} />}
+        {pestaña === 'sincronia' && (
+          <VistaSincronia año={año} ventana={ventana} eventos={eventos} alCambiarVentana={setVentana} alIr={irA} />
+        )}
+        {pestaña === 'mapa' && <VistaMapa año={año} eventos={eventos} entidades={entidades} />}
+      </section>
+
+      <footer className="pie">
+        Kairos · consulta de {etiquetaAño(año)}. Las fichas llevan lecturas con fuente; los eventos de contexto enlazan
+        a Wikipedia como fuente provisional.
+      </footer>
+    </div>
+  );
+}

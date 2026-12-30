@@ -1,0 +1,58 @@
+id: 751-pipino-rey
+titulo: Pipino el Breve se hace rey de los francos
+fecha: { año: 751, precision: año }
+notaFecha: >-
+  Un diploma del 20 de junio de 751 aún lo llama mayordomo de palacio;
+  el 1 de marzo de 752 ya aparece como rex Francorum.
+lugar: { nombre: Soissons (según los Anales reales), lat: 49.38, lon: 3.32 }
+region: Europa
+quePaso: >-
+  Pipino, mayordomo de palacio, sustituye a Childerico III, último rey
+  merovingio, y abre la dinastía carolingia. Cómo se hizo exactamente es
+  desconocido: todos los relatos narrativos se escribieron después de 768,
+  con los carolingios ya en el poder.
+porQueEsFecha: >-
+  Se convirtió en el acta de nacimiento de los carolingios y del pacto entre
+  los francos y el papado, que lleva a los Estados Pontificios (756) y a la
+  coronación imperial de Carlomagno (800). Buena parte de ese peso se lo
+  dieron después los propios vencedores: la fecha la fijaron quienes la
+  necesitaban.
+lecturas:
+  - tipo: fuente
+    autor: Annales regni Francorum; Eginardo, Vita Karoli (c. 817)
+    obra: Relato carolingio
+    tesis: >-
+      Los últimos merovingios eran reyes sin poder real y el papa avaló que
+      reinara quien ejercía el poder.
+  - tipo: historiografía
+    autor: Rosamond McKitterick
+    obra: The Illusion of Royal Power in the Carolingian Annals
+    ref: English Historical Review 115 (2000)
+    tesis: >-
+      Los Anales construyen una versión que los historiadores aceptaron
+      durante siglos. No duda de que Pipino llegara a rey, pero sí de cómo
+      ocurrió y de que el papa interviniera en 751.
+    url: https://www.medievalists.net/?p=6373
+  - tipo: historiografía
+    autor: Florence Close
+    obra: Le sacre de Pépin de 751? Coulisses d'un coup d'État
+    ref: Revue belge de philologie et d'histoire 85 (2007)
+    tesis: >-
+      Pone en duda la unción de 751 y analiza el cambio de dinastía como un
+      golpe de Estado legitimado después.
+    url: https://orbi.uliege.be/bitstream/2268/11431/1/Close%2c%20Le%20sacre_RBPH_2007.pdf
+  - tipo: historiografía
+    autor: Matthias Becher y Jörg Jarnut (eds.)
+    obra: Der Dynastiewechsel von 751
+    ref: Münster, 2004
+    tesis: >-
+      Coloquio del 1250 aniversario: antecedentes, estrategias de
+      legitimación y memoria del cambio de dinastía.
+relaciones:
+  - tipo: contexto
+    id: 751-ravena
+    nota: La caída de Rávena deja al papado sin protector bizantino.
+  - tipo: consecuencia
+    id: 754-saint-denis
+  - tipo: consecuencia
+    id: 756-donacion

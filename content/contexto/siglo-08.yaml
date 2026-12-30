@@ -1,0 +1,19 @@
+# Eventos de contexto: alimentan la sincronía y el mapa, pero no son fichas.
+# Cada uno lleva una línea y una fuente. Wikipedia es fuente provisional.
+- { id: 732-poitiers, fecha: { año: 732, precision: año }, titulo: "Batalla de Poitiers: Carlos Martel frena una expedición omeya", region: Europa, lat: 46.58, lon: 0.34, fuente: "https://en.wikipedia.org/wiki/Battle_of_Tours" }
+- { id: 738-quirigua, fecha: { año: 738, precision: año }, titulo: "Quiriguá captura y ejecuta al rey de Copán, Uaxaclajuun Ub'aah K'awiil", region: Mesoamérica, lat: 15.27, lon: -89.04, fuente: "https://en.wikipedia.org/wiki/Quiriguá" }
+- { id: 741-martel, fecha: { año: 741, precision: año }, titulo: "Muere Carlos Martel; Pipino y Carlomán, mayordomos de palacio", region: Europa, lat: 49.57, lon: 3.14, fuente: "https://en.wikipedia.org/wiki/Charles_Martel" }
+- { id: 750-zab, fecha: { año: 750, mes: 1, precision: mes }, titulo: "Batalla del Zab: los abasíes derrocan a los omeyas", region: Islam, lat: 36.0, lon: 43.6, fuente: "https://en.wikipedia.org/wiki/Battle_of_the_Zab" }
+- { id: 751-ravena, fecha: { año: 751, precision: año }, titulo: "Los lombardos de Astolfo toman Rávena: fin del exarcado bizantino", region: Bizancio, lat: 44.42, lon: 12.2, fuente: "https://en.wikipedia.org/wiki/Exarchate_of_Ravenna" }
+- { id: 751-tianbao, fecha: { año: 751, precision: año }, titulo: "Guerra Tianbao: Nanzhao derrota a un ejército Tang", region: China, lat: 25.6, lon: 100.2, fuente: "https://en.wikipedia.org/wiki/Tianbao_War" }
+- { id: 751-kaifuso, fecha: { año: 751, precision: año }, titulo: "Se compila el Kaifūsō, la antología más antigua de poesía japonesa en chino", region: Japón, lat: 34.69, lon: 135.8, fuente: "https://en.wikipedia.org/wiki/Kaifūsō" }
+- { id: 752-todaiji, fecha: { año: 752, precision: año }, titulo: "Consagración del Gran Buda del Tōdai-ji en Nara", region: Japón, lat: 34.69, lon: 135.84, fuente: "https://en.wikipedia.org/wiki/Tōdai-ji" }
+- { id: 753-rashtrakuta, fecha: { año: 753, precision: circa }, titulo: "Dantidurga funda el poder rashtrakuta en el Decán", region: Asia del Sur, lat: 20.02, lon: 75.18, fuente: "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty" }
+- { id: 754-saint-denis, fecha: { año: 754, mes: 7, precision: mes }, titulo: "Esteban II unge a Pipino y a sus hijos en Saint-Denis", region: Europa, lat: 48.94, lon: 2.35, fuente: "https://en.wikipedia.org/wiki/Pepin_the_Short" }
+- { id: 754-hieria, fecha: { año: 754, precision: año }, titulo: "Concilio de Hieria: Constantino V condena el culto a las imágenes", region: Bizancio, lat: 40.98, lon: 29.05, fuente: "https://en.wikipedia.org/wiki/Council_of_Hieria" }
+- { id: 755-anlushan, fecha: { año: 755, mes: 12, precision: mes }, titulo: "Estalla la rebelión de An Lushan contra los Tang", region: China, lat: 39.9, lon: 116.4, fuente: "https://en.wikipedia.org/wiki/An_Lushan_rebellion" }
+- { id: 755-trisong, fecha: { año: 755, precision: circa }, titulo: "Trisong Detsen sube al trono del Tíbet", region: Tíbet, lat: 29.65, lon: 91.1, fuente: "https://en.wikipedia.org/wiki/Trisong_Detsen" }
+- { id: 756-cordoba, fecha: { año: 756, precision: año }, titulo: "Abderramán I, emir de Córdoba: al-Ándalus se separa de los abasíes", region: Islam, lat: 37.88, lon: -4.78, fuente: "https://en.wikipedia.org/wiki/Abd_al-Rahman_I" }
+- { id: 756-donacion, fecha: { año: 756, precision: año }, titulo: "Donación de Pipino: origen de los Estados Pontificios", region: Europa, lat: 41.9, lon: 12.45, fuente: "https://en.wikipedia.org/wiki/Donation_of_Pepin" }
+- { id: 762-bagdad, fecha: { año: 762, precision: año }, titulo: "Al-Mansur funda Bagdad", region: Islam, lat: 33.31, lon: 44.36, fuente: "https://en.wikipedia.org/wiki/Baghdad" }
+- { id: 768-carlomagno, fecha: { año: 768, precision: año }, titulo: "Muere Pipino; Carlomagno y Carlomán le suceden", region: Europa, lat: 48.94, lon: 2.35, fuente: "https://en.wikipedia.org/wiki/Charlemagne" }

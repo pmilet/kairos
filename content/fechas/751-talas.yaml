@@ -1,0 +1,45 @@
+id: 751-talas
+titulo: "Batalla de Talas: abasíes frente a los Tang"
+fecha: { año: 751, mes: 7, precision: mes }
+notaFecha: >-
+  Mes según la tradición; la localización exacta en el valle del Talas se
+  discute.
+lugar: { nombre: Valle del Talas (cerca de la actual Taraz), lat: 42.9, lon: 71.37 }
+region: Asia central
+quePaso: >-
+  Un ejército abasí con aliados locales derrota a las tropas Tang de Gao
+  Xianzhi en Asia central. Es el choque directo más conocido entre el
+  califato y China.
+porQueEsFecha: >-
+  Se ha leído como el límite de la expansión china hacia el oeste y como la
+  puerta por la que el papel entró en el mundo islámico y, de ahí, en Europa.
+  Las dos lecturas están discutidas: muchos historiadores atribuyen la
+  retirada Tang a la rebelión de An Lushan (755) más que a Talas, y el papel
+  ya se usaba en Samarcanda antes de 751.
+lecturas:
+  - tipo: fuente
+    autor: al-Tha'alibi (s. XI)
+    obra: Lata'if al-ma'arif
+    tesis: >-
+      Prisioneros chinos capturados por Ziyad ibn Salih introdujeron la
+      fabricación de papel en Samarcanda tras la batalla.
+    url: https://www.aliomarermes.co.uk/blogs/islamic-science-medicine/revolution-by-the-ream-1
+  - tipo: historiografía
+    autor: Jonathan M. Bloom
+    obra: Paper Before Print
+    ref: Yale University Press, 2001
+    tesis: >-
+      La relación con los prisioneros es poco probable: hay papel en
+      Samarcanda décadas antes de 751. Aun así, Bloom no descarta del todo
+      la historia.
+    url: https://iranicaonline.org/articles/paper-and-papermaking
+relaciones:
+  - tipo: contexto
+    id: 750-zab
+    nota: El califato abasí tiene un año de vida cuando llega a Talas.
+  - tipo: contexto
+    id: 751-tianbao
+    nota: El mismo año los Tang pierden otro ejército en el suroeste.
+  - tipo: contrapunto
+    id: 755-anlushan
+    nota: La explicación alternativa de la retirada Tang de Asia central.
