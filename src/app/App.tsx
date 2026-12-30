@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { entidadesVigentes, fichasDe, sincronia, type Ventana } from '../domain/consultas';
 import { eraDe, etiquetaAño, numeroDeAño } from '../domain/fechas';
+import { etiquetaTramo, tramoDe } from '../domain/tramos';
 import { atlas } from './atlas';
 import { Buscador } from './Buscador';
 import { VistaFichas } from './VistaFichas';
@@ -46,6 +47,7 @@ export function App() {
   const fichas = fichasDe(atlas, año);
   const eventos = sincronia(atlas, año, ventana);
   const entidades = entidadesVigentes(atlas, año);
+  const tramo = tramoDe(atlas, año);
 
   return (
     <div className="app">
@@ -58,6 +60,7 @@ export function App() {
       <p className="resumen">
         {fichas.length} {fichas.length === 1 ? 'ficha' : 'fichas'} · {eventos.length} eventos en ±{ventana} años ·{' '}
         {entidades.length} entidades vigentes
+        {tramo && <> · tramo {etiquetaTramo(tramo)}</>}
       </p>
 
       <div className="pestañas" role="tablist" aria-label="Vistas">
@@ -78,7 +81,7 @@ export function App() {
       <section role="tabpanel" id={`panel-${pestaña}`} aria-labelledby={`pestaña-${pestaña}`}>
         {pestaña === 'fichas' && <VistaFichas key={año} año={año} fichas={fichas} alIr={irA} />}
         {pestaña === 'sincronia' && (
-          <VistaSincronia año={año} ventana={ventana} eventos={eventos} alCambiarVentana={setVentana} alIr={irA} />
+          <VistaSincronia año={año} tramo={tramo} ventana={ventana} eventos={eventos} alCambiarVentana={setVentana} alIr={irA} />
         )}
         {pestaña === 'mapa' && <VistaMapa key={año} año={año} eventos={eventos} entidades={entidades} />}
       </section>

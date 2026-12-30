@@ -1,6 +1,6 @@
 # Kairos — PRD del piloto
 
-Estado: piloto en construcción · Última revisión: 30 de diciembre de 2026
+Estado: piloto desplegado en GitHub Pages · Última revisión: 30 de diciembre de 2026
 
 ## 1. Qué es
 
@@ -68,6 +68,8 @@ El único acoplamiento entre los dos es el **contrato de datos** (`src/domain/es
 | **Evento de contexto** | Hecho ligero (una línea y una fuente) que alimenta la sincronía y el mapa sin ser ficha |
 | **Entidad política** | Reino, imperio o Estado con un intervalo de vigencia |
 | **Sincronía** | Proyección calculada: lo que ocurre a ±N años de un año. No se persiste |
+| **Tramo** | Periodo en que se divide el tiempo; cada año pertenece a uno. Con la región, forma la rejilla del plan editorial (§5 bis) |
+| **Región** | Una de las zonas de la lista cerrada por las que se recorre el mundo dentro de un tramo |
 | **Spec** | Petición de contenido que inicia la autoría (§9) |
 
 ## 5. Contrato de datos
@@ -113,6 +115,39 @@ El tipo de una relación dice qué es **el otro evento** respecto de la ficha: `
 - { nombre: Califato abasí, desde: 750, hasta: 1258 }
 ```
 
+## 5 bis. Estructura editorial: tramos y regiones
+
+Kairos adopta la **estructura** de la cronología de Asimov y nada de su texto: el tiempo se divide en tramos, largos al principio y cada vez más cortos, y dentro de cada tramo se recorre el mundo región por región. El contenido se redacta siempre desde otras fuentes.
+
+### Tramos (`content/tramos.yaml`)
+
+El fichero lista los años en que empieza cada tramo. Un tramo va desde su corte hasta el siguiente, sin incluirlo: 1492 cae en 1450–1500 y 1500 en 1500–1550.
+
+| Época | División | Procedencia |
+| --- | --- | --- |
+| Antes de 600 a. C. | Milenios hasta 4000 a. C., medios milenios hasta 1000 a. C., siglos después | Aproximada: los cortes del libro están sin comprobar |
+| 600 a. C. – 1700 | Cada 50 años | Asimov |
+| 1700 – 1800 | Cada 25 años | Asimov |
+| 1800 – 1880 | Cada 20 años | Asimov |
+| 1880 – 1910 | Cada 10 años | Asimov |
+| 1910 – 1945 | 1910–1914, 1914–1920, 1920–1930, 1930–1939, 1939–1945 | Asimov |
+| Desde 1945 | Décadas | Propia: el libro termina en 1945 |
+
+Los cortes atribuidos a Asimov proceden del esquema del libro publicado por un lector, no del índice original. Conviene cotejarlos con un ejemplar.
+
+### Regiones
+
+`region` es una lista cerrada, definida en `src/domain/esquema.ts` y validada por el build. Su orden es el orden de lectura dentro de un tramo. Ampliarla es una decisión editorial que se toma en un pull request, no al escribir una ficha.
+
+### Dos lecturas de la sincronía
+
+- **Alrededor del año**: ventana de ±5, ±10 o ±25 años, en una sola línea de tiempo. Responde a «qué pasaba cerca de esta fecha».
+- **Época, por región**: el tramo del año, agrupado por región. Responde a «qué pasaba en esta época» y es la lectura de Asimov.
+
+### Cobertura
+
+La rejilla tramo × región es el plan editorial. El build calcula cuántas fichas y eventos de contexto hay en cada celda, lo imprime y, en GitHub Actions, lo añade al resumen de la ejecución. Las celdas vacías son el trabajo pendiente.
+
 ## 6. Invariantes que el build hace cumplir
 
 Si falla una sola, no se genera el JSON y el pull request queda en rojo.
@@ -125,6 +160,8 @@ Si falla una sola, no se genera el JSON y el pull request queda en rojo.
 6. Las relaciones apuntan a ids que existen, sin repetirse ni apuntarse a sí mismas.
 7. Una `causa` no puede ser posterior a la ficha, ni una `consecuencia` anterior.
 8. Ninguna entidad empieza después de terminar; los nombres no se repiten.
+9. La región de cada ficha y evento pertenece a la lista cerrada.
+10. Los cortes de los tramos son crecientes y los tramos cubren el tiempo sin huecos ni solapes.
 
 El JSON generado está ordenado de forma determinista: el mismo contenido produce siempre el mismo fichero.
 
@@ -172,10 +209,10 @@ angulo: Fin de al-Ándalus como relato fundacional
 
 ```yaml
 kind: coleccion
-id: mediterraneo-s15
-periodo: [1400, 1500]
-region: mediterraneo
-criterio: Fechas que reconfiguran el equilibrio cristiandad–islam
+id: tramo-1450
+tramo: 1450            # el tramo 1450–1500, como un capítulo de Asimov
+regiones: todas        # o una lista, para rellenar celdas concretas
+criterio: Fechas que cambian el equilibrio de cada región
 max: 15
 ```
 
@@ -186,7 +223,7 @@ max: 15
 3. El resultado entra como pull request y pasa por las invariantes de §6.
 4. Revisión humana y fusión. La revisión es el control de veracidad; el build solo garantiza la forma.
 
-Una **colección** pasa por **dos puertas**: primero se revisa la lista de fechas propuesta (como specs individuales) y solo después se generan las fichas. Así no se revisan quince fichas sobre una selección que no se comparte.
+Una **colección** cubre un tramo, entero o por regiones, y pasa por **dos puertas**: primero se revisa la lista de fechas propuesta por región (como specs individuales) y solo después se generan las fichas. Así no se revisan quince fichas sobre una selección que no se comparte.
 
 ### Requisitos ya identificados
 
@@ -205,6 +242,7 @@ Una **colección** pasa por **dos puertas**: primero se revisa la lista de fecha
 
 1. **Fuentes del contexto.** Los eventos de contexto enlazan a Wikipedia. ¿Vale como fuente definitiva para ese nivel o se exige fuente académica también ahí?
 2. **Fronteras.** La licencia y la calidad de las fuentes abiertas de geometrías históricas están sin verificar. Es condición previa para decidir sobre el mapa.
-3. **Regiones.** Hoy `region` es texto libre con un color asociado en la app. ¿Lista cerrada validada por el esquema?
-4. **Ámbito inicial del contenido.** La propuesta es crecer desde el Mediterráneo entre 1000 y 1600 antes de abrir a todo el mundo; las dos fichas de 751 son solo la prueba del bucle.
+3. **Regiones.** La lista cerrada mezcla zonas geográficas con una entidad política (Bizancio). Revisarla cuando el contenido crezca.
+4. **Orden de crecimiento.** Con la rejilla en marcha, decidir por qué tramos empezar. La propuesta sigue siendo el Mediterráneo entre 1000 y 1600.
+6. **Cortes anteriores a 600 a. C.** Cotejar con un ejemplar del libro y sustituir los aproximados.
 5. **Licencia.** El repo es público sin licencia, es decir, con todos los derechos reservados. Revisar si se quiere permitir la reutilización del código o de las fichas.

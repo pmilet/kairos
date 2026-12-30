@@ -1,16 +1,52 @@
+import { useState, type ReactNode } from 'react';
 import { VENTANAS, type Evento, type Ventana } from '../domain/consultas';
+import { REGIONES, type Region, type Tramo } from '../domain/esquema';
 import { etiquetaAño, etiquetaFecha } from '../domain/fechas';
-import { COLOR_REGION } from './atlas';
+import { etiquetaTramo, eventosDelTramo, porRegion } from '../domain/tramos';
+import { atlas, COLOR_REGION } from './atlas';
+
+type Modo = 'ventana' | 'tramo';
+
+const ORIGEN: Record<Tramo['origen'], string> = {
+  asimov: 'Corte tomado de la cronología de Asimov.',
+  aproximado: 'Corte aproximado: los del libro para esta época están sin comprobar.',
+  propio: 'Corte propio: el libro termina en 1945.',
+};
 
 interface Props {
   año: number;
+  tramo: Tramo | undefined;
   ventana: Ventana;
   eventos: Evento[];
   alCambiarVentana: (v: Ventana) => void;
   alIr: (año: number) => void;
 }
 
-export function VistaSincronia({ año, ventana, eventos, alCambiarVentana, alIr }: Props) {
+export function VistaSincronia({ año, tramo, ventana, eventos, alCambiarVentana, alIr }: Props) {
+  const [modo, setModo] = useState<Modo>('ventana');
+
+  return (
+    <>
+      <div className="modos" role="group" aria-label="Cómo leer la sincronía">
+        <button aria-pressed={modo === 'ventana'} onClick={() => setModo('ventana')}>
+          Alrededor del año
+        </button>
+        <button aria-pressed={modo === 'tramo'} onClick={() => setModo('tramo')}>
+          Época, por región
+        </button>
+      </div>
+
+      {modo === 'ventana' ? (
+        <PorVentana año={año} ventana={ventana} eventos={eventos} alCambiarVentana={alCambiarVentana} alIr={alIr} />
+      ) : (
+        <PorTramo año={año} tramo={tramo} alIr={alIr} />
+      )}
+    </>
+  );
+}
+
+/** Lo que ocurre a ±N años, en una sola línea de tiempo. */
+function PorVentana({ año, ventana, eventos, alCambiarVentana, alIr }: Omit<Props, 'tramo'>) {
   // Agrupa por año conservando el orden cronológico que ya trae la sincronía.
   const grupos: { año: number; eventos: Evento[] }[] = [];
   for (const e of eventos) {
@@ -48,7 +84,11 @@ export function VistaSincronia({ año, ventana, eventos, alCambiarVentana, alIr 
           </li>
         )}
         {grupos.map((g, i) => (
-          <FilaAño key={g.año} grupo={g} consultado={g.año === año} antes={i === posicionMarca ? marca : null} alIr={alIr} />
+          <FilaAño key={g.año} año={g.año} consultado={g.año === año} antes={i === posicionMarca ? marca : null}>
+            {g.eventos.map((e) => (
+              <TarjetaEvento key={e.id} evento={e} mostrarRegion saltarA={g.año === año ? undefined : alIr} />
+            ))}
+          </FilaAño>
         ))}
         {!hayAñoConsultado && posicionMarca === -1 && eventos.length > 0 && marca}
       </ul>
@@ -56,54 +96,98 @@ export function VistaSincronia({ año, ventana, eventos, alCambiarVentana, alIr 
   );
 }
 
+/** El tramo del año, recorrido región por región: la lectura de Asimov. */
+function PorTramo({ año, tramo, alIr }: { año: number; tramo: Tramo | undefined; alIr: (año: number) => void }) {
+  if (!tramo) {
+    return <p className="nota">{etiquetaAño(año)} queda fuera de los tramos definidos.</p>;
+  }
+  const grupos = porRegion(eventosDelTramo(atlas, tramo), REGIONES);
+  const sinContenido = REGIONES.filter((r) => !grupos.some((g) => g.region === r));
+
+  return (
+    <>
+      <h3 className="titulo-seccion titulo-tramo">Tramo {etiquetaTramo(tramo)}</h3>
+      {grupos.length === 0 && <p className="nota">Todavía no hay contenido en este tramo.</p>}
+
+      {grupos.map((g) => (
+        <section className="region" key={g.region}>
+          <h4 style={{ borderLeftColor: COLOR_REGION[g.region as Region] }}>{g.region}</h4>
+          <ul className="linea">
+            {g.eventos.map((e) => (
+              <FilaAño key={e.id} año={e.fecha.año} consultado={e.fecha.año === año} antes={null}>
+                <TarjetaEvento evento={e} saltarA={e.fecha.año === año ? undefined : alIr} />
+              </FilaAño>
+            ))}
+          </ul>
+        </section>
+      ))}
+
+      {grupos.length > 0 && sinContenido.length > 0 && (
+        <p className="nota">Sin contenido aún en este tramo: {sinContenido.join(', ')}.</p>
+      )}
+      <p className="nota">{ORIGEN[tramo.origen]}</p>
+    </>
+  );
+}
+
 function FilaAño({
-  grupo,
+  año,
   consultado,
   antes,
-  alIr,
+  children,
 }: {
-  grupo: { año: number; eventos: Evento[] };
+  año: number;
   consultado: boolean;
-  antes: React.ReactNode;
-  alIr: (año: number) => void;
+  antes: ReactNode;
+  children: ReactNode;
 }) {
   return (
     <>
       {antes}
       <li className={consultado ? 'fila fila-consultada' : 'fila'}>
-        <span className="fila-año">{etiquetaAño(grupo.año)}</span>
-        <div className="fila-eventos">
-          {grupo.eventos.map((e) => (
-            <div
-              key={e.id}
-              className={e.esFicha ? 'evento evento-ficha' : 'evento'}
-              style={{ borderLeftColor: COLOR_REGION[e.region] }}
-            >
-              <span className="evento-titulo">{e.titulo}</span>
-              <span className="evento-meta">
-                {e.region} · {etiquetaFecha(e.fecha)}
-                {e.esFicha && ' · ficha'}
-                {!consultado && (
-                  <>
-                    {' · '}
-                    <button className="enlace" onClick={() => alIr(grupo.año)}>
-                      ir a {etiquetaAño(grupo.año)}
-                    </button>
-                  </>
-                )}
-                {e.fuente && (
-                  <>
-                    {' · '}
-                    <a href={e.fuente} target="_blank" rel="noopener noreferrer">
-                      fuente
-                    </a>
-                  </>
-                )}
-              </span>
-            </div>
-          ))}
-        </div>
+        <span className="fila-año">{etiquetaAño(año)}</span>
+        <div className="fila-eventos">{children}</div>
       </li>
     </>
+  );
+}
+
+function TarjetaEvento({
+  evento: e,
+  mostrarRegion = false,
+  saltarA,
+}: {
+  evento: Evento;
+  mostrarRegion?: boolean;
+  saltarA?: (año: number) => void;
+}) {
+  return (
+    <div
+      className={e.esFicha ? 'evento evento-ficha' : 'evento'}
+      style={{ borderLeftColor: COLOR_REGION[e.region as Region] }}
+    >
+      <span className="evento-titulo">{e.titulo}</span>
+      <span className="evento-meta">
+        {mostrarRegion && <>{e.region} · </>}
+        {etiquetaFecha(e.fecha)}
+        {e.esFicha && ' · ficha'}
+        {saltarA && (
+          <>
+            {' · '}
+            <button className="enlace" onClick={() => saltarA(e.fecha.año)}>
+              ir a {etiquetaAño(e.fecha.año)}
+            </button>
+          </>
+        )}
+        {e.fuente && (
+          <>
+            {' · '}
+            <a href={e.fuente} target="_blank" rel="noopener noreferrer">
+              fuente
+            </a>
+          </>
+        )}
+      </span>
+    </div>
   );
 }

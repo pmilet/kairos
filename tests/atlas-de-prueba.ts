@@ -3,6 +3,10 @@ import type { Atlas } from '../src/domain/esquema';
 /** Atlas mínimo y válido para los tests. Cada test lo clona y lo altera. */
 export function atlasDePrueba(): Atlas {
   return {
+    tramos: [
+      { desde: 700, hasta: 750, origen: 'asimov' },
+      { desde: 750, hasta: 800, origen: 'asimov' },
+    ],
     fichas: [
       {
         id: '751-talas',
