@@ -127,7 +127,7 @@ El fichero lista los años en que empieza cada tramo. Un tramo va desde su corte
 
 | Época | División | Procedencia |
 | --- | --- | --- |
-| Antes de 600 a. C. | Milenios hasta 4000 a. C., medios milenios hasta 1000 a. C., siglos después | Aproximada: los cortes del libro están sin comprobar |
+| Antes de 600 a. C. | Milenios desde 10000 a. C. hasta 4000 a. C., medios milenios hasta 1000 a. C., siglos después | Aproximada: los cortes del libro están sin comprobar |
 | 600 a. C. – 1700 | Cada 50 años | Asimov |
 | 1700 – 1800 | Cada 25 años | Asimov |
 | 1800 – 1880 | Cada 20 años | Asimov |
@@ -141,12 +141,26 @@ Los cortes atribuidos a Asimov proceden del esquema del libro publicado por un l
 
 `region` es una lista cerrada, definida en `src/domain/esquema.ts` y validada por el build. Su orden es el orden de lectura dentro de un tramo. Ampliarla es una decisión editorial que se toma en un pull request, no al escribir una ficha.
 
-«Oriente Próximo» cubre Mesopotamia, Anatolia y el Levante **antes del islam**; desde 622 esa zona se lee como «Islam». Se añadió al entrar la Antigüedad: Uruk o Babilonia no podían ir bajo «Islam».
+«Oriente Próximo» e «Islam» se reparten la misma zona según la época. «Oriente Próximo» cubre Mesopotamia, Anatolia, el Levante, Arabia e Irán en la Antigüedad y desde 1918; entre 622 y 1918 esa zona se lee como «Islam», el mundo islámico como espacio político. «Corea» y «Oceanía» se añadieron al llegar el siglo XX: no cabían en ninguna otra.
 
 ### Dos lecturas de la sincronía
 
 - **Alrededor del año**: ventana de ±5, ±10 o ±25 años, en una sola línea de tiempo. Responde a «qué pasaba cerca de esta fecha». Debajo se ofrece lo más cercano fuera de la ventana, hacia atrás y hacia delante, para que ningún año sea un callejón sin salida.
 - **Época, por región**: el tramo del año, agrupado por región. Responde a «qué pasaba en esta época» y es la lectura de Asimov.
+
+### Escalera de fechas
+
+La cantidad de fechas crece hacia el presente. No hay una escala aparte: como los tramos son cada vez más cortos, basta una **cuota mínima por tramo**.
+
+| Tramos | Cuota | Fechas por siglo, aproximadamente |
+| --- | --- | --- |
+| Antes de 600 a. C. | 4 | 4 por milenio, por medio milenio o por siglo, según el tramo |
+| 600 a. C. – 1700 | 4 | 8 |
+| 1700 – 1800 | 4 | 16 |
+| 1800 – 1900 | 6 | 36 |
+| Desde 1900 | 6 | 70 |
+
+La cuota es un mínimo: un tramo trabajado a fondo puede tener muchas más. Como mucho la mitad de las fechas de un tramo caen en Europa e Iberia. Estas fechas entran como eventos de contexto y se revisan en el pull request, no en una lista previa.
 
 ### Cobertura
 

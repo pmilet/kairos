@@ -11,6 +11,7 @@ export const COLOR_REGION: Record<Region, string> = {
   Islam: '#1F9A6B',
   'Asia central': '#C9831A',
   China: '#D04A3C',
+  Corea: '#B0527A',
   Japón: '#D2558E',
   Tíbet: '#7D8A2E',
   'Asia del Sur': '#C46A1E',
@@ -23,4 +24,5 @@ export const COLOR_REGION: Record<Region, string> = {
   'América del Sur': '#3F8F6B',
   'Sudeste asiático': '#A8479A',
   'América del Norte': '#4F6FA8',
+  Oceanía: '#2E8C8C',
 };
