@@ -59,7 +59,14 @@ try {
   process.exit(1);
 }
 
-const resultado = validarAtlas({ tramos, fichas, contexto, entidades });
+// Fotos de fronteras disponibles: una por fichero y<año>.json.
+const fronteras = readdirSync(join(raiz, 'public', 'fronteras'))
+  .map((f) => f.match(/^y(-?\d+)\.json$/)?.[1])
+  .filter((a): a is string => a !== undefined)
+  .map(Number)
+  .sort((a, b) => a - b);
+
+const resultado = validarAtlas({ tramos, fronteras, fichas, contexto, entidades });
 
 if (!resultado.ok) {
   console.error(`✗ Contenido no válido (${resultado.errores.length}):`);
@@ -107,5 +114,5 @@ if (process.env.GITHUB_STEP_SUMMARY) {
 }
 
 console.log(
-  `\n✓ ${atlas.tramos.length} tramos, ${atlas.fichas.length} fichas, ${atlas.contexto.length} eventos de contexto, ${atlas.entidades.length} entidades → src/generated/atlas.json`,
+  `\n✓ ${atlas.tramos.length} tramos, ${atlas.fronteras.length} fotos de fronteras, ${atlas.fichas.length} fichas, ${atlas.contexto.length} eventos de contexto, ${atlas.entidades.length} entidades → src/generated/atlas.json`,
 );

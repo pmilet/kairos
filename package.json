@@ -1,6 +1,7 @@
 {
   "name": "kairos",
   "private": true,
+  "license": "GPL-3.0-only",
   "version": "0.1.0",
   "type": "module",
   "scripts": {
@@ -9,7 +10,8 @@
     "build": "npm run content && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "fronteras": "node scripts/build-fronteras.mjs"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^6.0.2",
@@ -25,6 +27,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
+    "mapshaper": "^0.8.40",
     "tsx": "^4.23.18",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",

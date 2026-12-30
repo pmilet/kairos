@@ -512,7 +512,7 @@ canvas {
   font-family: var(--fuente-interfaz);
   font-size: 13px;
   color: var(--tenue);
-  margin: 8px 0 18px;
+  margin: 8px 0 10px;
 }
 
 .punto {
@@ -614,4 +614,43 @@ canvas {
   margin: 0 0 2px;
   padding-left: 10px;
   border-left: 4px solid var(--linea);
+}
+
+/* Mapa: fronteras y territorio elegido */
+canvas {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.trazo {
+  display: inline-block;
+  width: 16px;
+  margin-right: 5px;
+  vertical-align: 3px;
+  border-top: 2px solid var(--acento);
+}
+
+.trazo-aproximado {
+  border-top-style: dashed;
+  opacity: 0.6;
+}
+
+.territorio {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  font-family: var(--fuente-interfaz);
+  font-size: 15px;
+}
+
+.territorio p {
+  margin: 0;
+}
+
+.territorio-foto {
+  font-size: 13px;
+  color: var(--tenue);
+  margin-bottom: 4px !important;
 }
