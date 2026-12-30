@@ -1,0 +1,47 @@
+id: 3300ac-escritura-uruk
+titulo: Las primeras tablillas protocuneiformes en Uruk
+rotulo: Escritura
+fecha: { año: -3299, precision: circa }
+notaFecha: >-
+  Las tablillas más antiguas conocidas proceden del nivel IVa del recinto
+  de Eanna, en Uruk, y se fechan aproximadamente entre 3350 y 3200 a. C.
+lugar: { nombre: "Uruk (Warka)", lat: 31.32, lon: 45.64 }
+region: Oriente Próximo
+quePaso: >-
+  En Uruk, una de las primeras grandes ciudades, los administradores
+  empiezan a anotar en tablillas de arcilla cantidades de grano, cerveza,
+  tejidos o ganado, con signos numéricos y cientos de signos pictográficos.
+  Todavía no transcriben una lengua: llevan cuentas.
+porQueEsFecha: >-
+  La escritura no nace para contar historias, sino para llevar cuentas: el
+  origen de la literatura es un inventario. Schmandt-Besserat le dio una
+  genealogía larga, desde las fichas de arcilla con que se contaba milenios
+  antes. Estudios recientes la matizan: el paso de ficha a signo rara vez
+  se puede demostrar, y parte de los signos vendría de los motivos de los
+  sellos cilíndricos. Con esta fecha empieza también la historia en sentido
+  estricto, el pasado que deja testimonio escrito.
+lecturas:
+  - tipo: historiografía
+    autor: Denise Schmandt-Besserat
+    obra: Before Writing
+    ref: University of Texas Press, 1992
+    tesis: >-
+      La escritura deriva de un sistema de fichas de arcilla para la
+      contabilidad, en uso desde miles de años antes de las tablillas.
+  - tipo: historiografía
+    autor: Robert K. Englund
+    obra: Accounting in Proto-Cuneiform
+    ref: En The Oxford Handbook of Cuneiform Culture, 2011
+    tesis: >-
+      Los textos arcaicos de Uruk son la contabilidad de una administración:
+      sistemas de numeración y de medida para registrar bienes y trabajo.
+    url: https://cdli.ucla.edu/staff/englund/publications/englund2011a.pdf
+  - tipo: historiografía
+    autor: Kathryn Kelley, Mattia Cartolano y Silvia Ferrara
+    obra: "Seals and signs: tracing the origins of writing in ancient South-west Asia"
+    ref: Antiquity 99 (403), 2025
+    tesis: >-
+      Motivos de los sellos cilíndricos anteriores a la escritura pasaron a
+      ser signos protocuneiformes. El origen de los signos fue diverso, y la
+      filiación desde las fichas rara vez es demostrable.
+    url: https://www.cambridge.org/core/journals/antiquity/article/seals-and-signs-tracing-the-origins-of-writing-in-ancient-southwest-asia/B3C2D400F3F80A7A0162D9035C9C2804

@@ -1,6 +1,10 @@
 # Entidades políticas con su vigencia. Años astronómicos, ambos extremos incluidos.
 # `mapa` lista los nombres que la fuente de fronteras da a su territorio en las
 # distintas fotos. El mapa solo dibuja las entidades que tienen `mapa`.
+# Antigüedad. Fechas convencionales; las de Babilonia, en cronología media.
+- { nombre: Reino Antiguo de Egipto, desde: -2685, hasta: -2180, mapa: ["Egypt"] }
+- { nombre: Primera dinastía de Babilonia, desde: -1893, hasta: -1594, mapa: ["Babylonia"] }
+# En torno a 751.
 - { nombre: Reino franco merovingio, desde: 481, hasta: 751, mapa: ["Franks", "Frankish Kingdom"] }
 - { nombre: Reino franco carolingio, desde: 751, hasta: 843, mapa: ["Frankish Kingdom", "Carolingian Empire"] }
 - { nombre: Reino lombardo, desde: 568, hasta: 774, mapa: ["Lombard principalities"] }

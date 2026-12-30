@@ -2,10 +2,7 @@
 # Años astronómicos (539 a. C. = -538). Wikipedia es fuente provisional.
 # Ya estaban en otros ficheros: 1517 Lutero, 1776 EE. UU., 1789 la Bastilla, 1960 año de África,
 # 1969 Apolo 11 y 1989 el Muro.
-- { id: 9500ac-gobekli-tepe, fecha: { año: -9499, precision: circa }, titulo: "Se levantan los primeros recintos de pilares de Göbekli Tepe", region: Oriente Próximo, lat: 37.223, lon: 38.922, fuente: "https://en.wikipedia.org/wiki/Göbekli_Tepe" }
-- { id: 3300ac-escritura-uruk, fecha: { año: -3299, precision: circa }, titulo: "Tablillas protocuneiformes en Uruk: la contabilidad se vuelve escritura", region: Oriente Próximo, lat: 31.32, lon: 45.64, fuente: "https://en.wikipedia.org/wiki/Proto-cuneiform" }
-- { id: 2600ac-gran-piramide, fecha: { año: -2599, precision: circa }, titulo: "Se construye la Gran Pirámide de Guiza para Keops", region: África, lat: 29.979, lon: 31.134, fuente: "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" }
-- { id: 1753ac-hammurabi, fecha: { año: -1752, precision: circa }, titulo: "Código de Hammurabi en Babilonia", region: Oriente Próximo, lat: 32.54, lon: 44.42, fuente: "https://en.wikipedia.org/wiki/Code_of_Hammurabi" }
+# Ascendidas a ficha: Göbekli Tepe, la escritura en Uruk, la Gran Pirámide y Hammurabi.
 - { id: 1274ac-qadesh, fecha: { año: -1273, precision: circa }, titulo: "Batalla de Qadesh entre Ramsés II y los hititas", region: Oriente Próximo, lat: 34.557, lon: 36.52, fuente: "https://en.wikipedia.org/wiki/Battle_of_Kadesh" }
 - { id: 776ac-juegos-olimpicos, fecha: { año: -775, precision: circa }, titulo: "Primeros Juegos Olímpicos, según la fecha tradicional", region: Europa, lat: 37.638, lon: 21.63, fuente: "https://en.wikipedia.org/wiki/Ancient_Olympic_Games" }
 - { id: 539ac-ciro-babilonia, fecha: { año: -538, precision: año }, titulo: "Ciro el Grande toma Babilonia", region: Oriente Próximo, lat: 32.54, lon: 44.42, fuente: "https://en.wikipedia.org/wiki/Fall_of_Babylon" }

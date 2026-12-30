@@ -1,0 +1,42 @@
+id: 1753ac-hammurabi
+titulo: Hammurabi hace grabar su colección de sentencias
+rotulo: Hammurabi
+fecha: { año: -1752, precision: circa }
+notaFecha: >-
+  El texto se compuso hacia el final del reinado de Hammurabi (1792–1750
+  a. C. en la cronología media). La estela que se conserva se halló en
+  Susa, adonde fue llevada como botín siglos después.
+lugar: { nombre: Babilonia, lat: 32.54, lon: 44.42 }
+region: Oriente Próximo
+quePaso: >-
+  Hammurabi, rey de Babilonia, manda grabar en estelas de basalto cerca de
+  trescientos casos con su sentencia, entre un prólogo y un epílogo que lo
+  presentan como rey justo. En lo alto aparece de pie ante Shamash, el
+  dios del sol.
+porQueEsFecha: >-
+  Se la recuerda como la primera ley escrita, y no lo es: hubo colecciones
+  anteriores, en sumerio y en acadio. Tampoco es un código en sentido
+  moderno; el nombre es de nuestro tiempo. Para Bottéro es una obra sobre
+  el arte de juzgar y un monumento a la gloria del rey, no una norma que
+  los jueces aplicaran. Es fecha porque la estela sobrevivió, llegó al
+  Louvre y el siglo XX quiso ver en ella el origen del derecho.
+lecturas:
+  - tipo: fuente
+    autor: Hammurabi
+    obra: Estela del «Código» de Hammurabi
+    ref: "Basalto; Museo del Louvre, Sb 8"
+    tesis: >-
+      El rey se presenta como elegido de los dioses para hacer justicia y
+      ofrece sus sentencias a quien venga después.
+    url: https://www.louvre.fr/en/the-code-of-hammurabi
+  - tipo: historiografía
+    autor: Jean Bottéro
+    obra: "Le «Code» de Hammurabi"
+    ref: "En Mésopotamie. L'écriture, la raison et les dieux, Gallimard, 1987"
+    tesis: >-
+      No es un código de leyes sino una colección de sentencias ejemplares
+      que enseña a juzgar, y a la vez un elogio que el rey hace de sí mismo.
+relaciones:
+  - tipo: contexto
+    id: 3300ac-escritura-uruk
+    nota: La estela está escrita en cuneiforme, heredero de aquellas tablillas de cuentas.

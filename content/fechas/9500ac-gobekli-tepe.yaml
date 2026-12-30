@@ -1,0 +1,40 @@
+id: 9500ac-gobekli-tepe
+titulo: Se levantan los recintos de pilares de Göbekli Tepe
+rotulo: Göbekli Tepe
+fecha: { año: -9499, precision: circa }
+notaFecha: >-
+  No es un día ni un año, sino un horizonte: el lugar estuvo ocupado
+  aproximadamente entre 9500 y 8000 a. C., y los recintos se levantaron y
+  usaron a lo largo de siglos. No hay más fecha que la que da la arqueología.
+lugar: { nombre: "Göbekli Tepe, cerca de Sanliurfa", lat: 37.223, lon: 38.922 }
+region: Oriente Próximo
+quePaso: >-
+  En una colina de la Alta Mesopotamia, grupos del Neolítico precerámico
+  tallan grandes pilares de piedra en forma de T y los disponen en recintos
+  circulares. Muchos llevan relieves de animales y rasgos humanos. Están
+  entre los megalitos más antiguos que se conocen.
+porQueEsFecha: >-
+  Es una fecha hecha por la arqueología, sin testigos ni textos. Su
+  excavador, Klaus Schmidt, la convirtió en hito al leer el lugar como
+  santuario: si el templo es anterior a la aldea, la religión habría
+  precedido a la vida sedentaria, y no al revés. Banning respondió que nada
+  obliga a separar templo y casa, y que los recintos pudieron ser viviendas
+  cargadas de símbolos. La antigüedad de los pilares no se discute; lo que
+  significan, sí.
+lecturas:
+  - tipo: historiografía
+    autor: Klaus Schmidt
+    obra: "Göbekli Tepe – the Stone Age Sanctuaries. New results of ongoing excavations with a special focus on sculptures and high reliefs"
+    ref: Documenta Praehistorica XXXVII, 2010
+    tesis: >-
+      No es un asentamiento sino un lugar sagrado al que acudían los grupos
+      de la región. La religión habría precedido a la vida sedentaria.
+  - tipo: historiografía
+    autor: E. B. Banning
+    obra: "So Fair a House: Göbekli Tepe and the Identification of Temples in the Pre-Pottery Neolithic of the Near East"
+    ref: Current Anthropology 52 (5), 2011
+    tesis: >-
+      Los edificios pudieron ser casas, aunque ricas en contenido simbólico.
+      Separar lo sagrado de lo doméstico es un supuesto nuestro, no del
+      Neolítico.
+    url: https://www.journals.uchicago.edu/doi/full/10.1086/661207
