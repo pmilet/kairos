@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState, type MouseEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
 import type { Evento } from '../domain/consultas';
 import type { EntidadPolitica } from '../domain/esquema';
 import { etiquetaAño } from '../domain/fechas';
 import {
+  asignarTerritorios,
   fotoPara,
   territorioEn,
   territoriosDesdeGeoJson,
@@ -18,12 +19,6 @@ const ENCUADRES = {
   america: { nombre: 'América', lon0: -125, lon1: -30, lat0: -45, lat1: 52 },
 } as const;
 type Encuadre = keyof typeof ENCUADRES;
-
-const PRECISION: Record<Territorio['precision'], string> = {
-  1: 'frontera aproximada',
-  2: 'frontera moderadamente precisa',
-  3: 'frontera fijada por derecho internacional',
-};
 
 const bits = Uint8Array.from(atob(MASCARA.bits), (c) => c.charCodeAt(0));
 const esTierra = (i: number) => ((bits[i >> 3] >> (7 - (i & 7))) & 1) === 1;
@@ -47,6 +42,22 @@ function encuadreInicial(eventos: Evento[], año: number): Encuadre {
 }
 
 // Cada foto se pide una sola vez por sesión; el service worker la guarda para usarla sin conexión.
+/**
+ * El encuadre más cerrado en el que cabe el grueso de unos territorios. Se mira
+ * el centro del territorio mayor, para que un imperio con posesiones lejanas no
+ * obligue siempre al mapa del mundo.
+ */
+function encuadrePara(territorios: readonly Territorio[]): Encuadre | undefined {
+  if (territorios.length === 0) return undefined;
+  const area = (t: Territorio) => (t.caja[2] - t.caja[0]) * (t.caja[3] - t.caja[1]);
+  const mayor = territorios.reduce((a, b) => (area(b) > area(a) ? b : a));
+  const cabe = (e: Encuadre) => {
+    const v = ENCUADRES[e];
+    return mayor.caja[0] >= v.lon0 && mayor.caja[2] <= v.lon1 && mayor.caja[1] >= v.lat0 && mayor.caja[3] <= v.lat1;
+  };
+  return (['europa', 'america', 'eurasia'] as const).find(cabe) ?? 'mundo';
+}
+
 const fotosPedidas = new Map<number, Promise<Territorio[]>>();
 function cargarFoto(foto: number): Promise<Territorio[]> {
   let pedida = fotosPedidas.get(foto);
@@ -73,11 +84,19 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
   const [encuadre, setEncuadre] = useState<Encuadre>(() => encuadreInicial(eventos, año));
   const [territorios, setTerritorios] = useState<Territorio[] | null>(null);
   const [sinFronteras, setSinFronteras] = useState(false);
-  const [elegido, setElegido] = useState<Territorio | null>(null);
+  const [entidadElegida, setEntidadElegida] = useState<string | null>(null);
   const lienzo = useRef<HTMLCanvasElement>(null);
   const marco = useRef<HTMLDivElement>(null);
 
   const foto = fotoPara(atlas.fronteras, año);
+
+  // El mapa solo representa las entidades de la lista: el resto de la foto no se dibuja.
+  const asignados = useMemo(
+    () => (territorios ? asignarTerritorios(territorios, entidades) : []),
+    [territorios, entidades],
+  );
+  const enMapa = useMemo(() => new Set(asignados.map((a) => a.entidad)), [asignados]);
+  const deLaElegida = asignados.filter((a) => a.entidad === entidadElegida);
 
   useEffect(() => {
     if (foto === undefined) return;
@@ -133,10 +152,14 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
 
       ctx.globalAlpha = 1;
 
-      // Fronteras de la foto que corresponde al año: relleno tenue y borde, discontinuo si es aproximada.
-      if (territorios) {
-        const acento = color('--acento');
-        for (const t of territorios) {
+      // Territorios de las entidades de la lista. La elegida se colorea; las demás
+      // quedan en tenue, con borde discontinuo si la frontera es aproximada.
+      const acento = color('--acento');
+      const marca = color('--marca');
+      const dibujar = (elegidas: boolean) => {
+        for (const { territorio: t, entidad, propio } of asignados) {
+          const esElegida = entidad === entidadElegida;
+          if (esElegida !== elegidas) continue;
           if (t.caja[2] < v.lon0 || t.caja[0] > v.lon1 || t.caja[3] < v.lat0 || t.caja[1] > v.lat1) continue;
           ctx.beginPath();
           for (const poligono of t.poligonos) {
@@ -145,23 +168,23 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
               ctx.closePath();
             }
           }
-          const esElegido = t === elegido;
-          ctx.fillStyle = acento;
-          ctx.globalAlpha = esElegido ? 0.3 : 0.07;
+          ctx.fillStyle = esElegida ? marca : acento;
+          ctx.globalAlpha = esElegida ? (propio ? 0.5 : 0.28) : 0.08;
           ctx.fill('evenodd');
-          // A escala mundial, cientos de territorios diminutos se convierten en una
-          // mancha: los que ocupan muy pocos píxeles se rellenan pero no se perfilan.
+          // Un territorio de muy pocos píxeles se rellena pero no se perfila.
           const tamaño = Math.max(x(t.caja[2]) - x(t.caja[0]), y(t.caja[1]) - y(t.caja[3]));
-          if (tamaño < 14 && !esElegido) continue;
-          ctx.strokeStyle = acento;
-          ctx.lineWidth = esElegido ? 1.6 : 0.8;
-          ctx.globalAlpha = esElegido ? 1 : t.precision === 1 ? 0.4 : 0.75;
-          ctx.setLineDash(t.precision === 1 && !esElegido ? [3, 3] : []);
+          if (tamaño < 6 && !esElegida) continue;
+          ctx.strokeStyle = esElegida ? marca : acento;
+          ctx.lineWidth = esElegida ? 1.4 : 0.8;
+          ctx.globalAlpha = esElegida ? 1 : t.precision === 1 ? 0.45 : 0.75;
+          ctx.setLineDash(t.precision === 1 && !esElegida ? [3, 3] : []);
           ctx.stroke();
         }
-        ctx.globalAlpha = 1;
-        ctx.setLineDash([]);
-      }
+      };
+      dibujar(false);
+      dibujar(true); // la elegida, encima de las demás
+      ctx.globalAlpha = 1;
+      ctx.setLineDash([]);
 
       // Primero el contexto y los eventos de otros años; encima, las fichas del año.
       const destacadas = eventos.filter((e) => e.esFicha && e.fecha.año === año);
@@ -213,16 +236,27 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
       observador.disconnect();
       tema.removeEventListener('change', dibujar);
     };
-  }, [año, eventos, encuadre, territorios, elegido]);
+  }, [año, eventos, encuadre, territorios, asignados, entidadElegida]);
 
-  /** Al tocar el mapa se elige el territorio que hay en ese punto. */
+  /** Elige una entidad (o la suelta si ya lo estaba) y lleva el mapa a donde se vea bien. */
+  function elegir(nombre: string | null) {
+    const nueva = nombre === entidadElegida ? null : nombre;
+    setEntidadElegida(nueva);
+    if (!nueva) return;
+    const mejor = encuadrePara(asignados.filter((a) => a.entidad === nueva && a.propio).map((a) => a.territorio));
+    if (mejor) setEncuadre(mejor);
+    marco.current?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
+
+  /** Al tocar el mapa se elige la entidad a la que pertenece ese territorio. */
   function alTocar(e: MouseEvent<HTMLCanvasElement>) {
-    if (!territorios) return;
     const v = ENCUADRES[encuadre];
     const r = e.currentTarget.getBoundingClientRect();
     const lon = v.lon0 + ((e.clientX - r.left) / r.width) * (v.lon1 - v.lon0);
     const lat = v.lat1 - ((e.clientY - r.top) / r.height) * (v.lat1 - v.lat0);
-    setElegido(territorioEn(territorios, lon, lat) ?? null);
+    const tocado = territorioEn(asignados.map((a) => a.territorio), lon, lat);
+    const dueña = asignados.find((a) => a.territorio === tocado)?.entidad ?? null;
+    setEntidadElegida(dueña === entidadElegida ? null : dueña);
   }
 
   return (
@@ -252,15 +286,15 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
           <i className="punto punto-acento" />
           Evento en la ventana
         </span>
-        {territorios && (
+        {asignados.length > 0 && (
           <>
             <span>
-              <i className="trazo" />
-              Frontera
+              <i className="trazo trazo-aproximado" />
+              Frontera aproximada
             </span>
             <span>
-              <i className="trazo trazo-aproximado" />
-              Aproximada
+              <i className="punto punto-elegida" />
+              Entidad elegida
             </span>
           </>
         )}
@@ -273,14 +307,25 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
             {foto < año && <> · es la última foto anterior a {etiquetaAño(año)}</>}
             {foto > año && <> · es la primera foto disponible</>}
           </p>
-          {elegido ? (
+          {!territorios ? (
+            <p className="nota">Cargando fronteras…</p>
+          ) : !entidadElegida ? (
+            <p className="nota">Toca una entidad de la lista, o su territorio, para colorearla.</p>
+          ) : deLaElegida.length === 0 ? (
             <p>
-              <strong>{elegido.nombre}</strong>
-              {elegido.dependeDe && <> · depende de {elegido.dependeDe}</>}
-              <span className="nota"> · {PRECISION[elegido.precision]}</span>
+              <strong>{entidadElegida}</strong>
+              <span className="nota"> · no aparece en las fronteras de {etiquetaAño(foto)}</span>
             </p>
           ) : (
-            <p className="nota">{territorios ? 'Toca un territorio para ver su nombre.' : 'Cargando fronteras…'}</p>
+            <p>
+              <strong>{entidadElegida}</strong>
+              <span className="nota">
+                {' · '}en la fuente: {[...new Set(deLaElegida.filter((a) => a.propio).map((a) => a.territorio.nombre))].join(', ') || '—'}
+                {deLaElegida.some((a) => !a.propio) &&
+                  ` · más ${deLaElegida.filter((a) => !a.propio).length} territorios dependientes`}
+                {deLaElegida.some((a) => a.propio && a.territorio.precision === 1) && ' · frontera aproximada'}
+              </span>
+            </p>
           )}
         </div>
       )}
@@ -295,22 +340,25 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
         <ul className="entidades">
           {entidades.map((e) => (
             <li key={e.nombre}>
-              <span>
-                {e.nombre}
-                {e.desde === año && <span className="chip">nace</span>}
-                {e.hasta === año && <span className="chip tenue">termina</span>}
-              </span>
-              <span className="vigencia">
-                {etiquetaAño(e.desde)}–{e.hasta === undefined ? 'hoy' : etiquetaAño(e.hasta)}
-              </span>
+              <button aria-pressed={e.nombre === entidadElegida} onClick={() => elegir(e.nombre)}>
+                <span>
+                  <i className={enMapa.has(e.nombre) ? 'en-mapa' : 'en-mapa en-mapa-no'} aria-hidden="true" />
+                  {e.nombre}
+                  {e.desde === año && <span className="chip">nace</span>}
+                  {e.hasta === año && <span className="chip tenue">termina</span>}
+                </span>
+                <span className="vigencia">
+                  {etiquetaAño(e.desde)}–{e.hasta === undefined ? 'hoy' : etiquetaAño(e.hasta)}
+                </span>
+              </button>
             </li>
           ))}
         </ul>
       )}
       <p className="nota">
-        Las fronteras son fotos de años concretos, no una serie continua, y las anteriores a la Edad Moderna son
-        aproximadas. Los nombres de los territorios vienen de la fuente, en inglés, y todavía no están enlazados con
-        la lista de entidades. Fuente:{' '}
+        El mapa solo dibuja las entidades de esta lista; las que llevan un punto hueco no tienen territorio en la
+        foto. Las fronteras son fotos de años concretos, no una serie continua, y las anteriores a la Edad Moderna
+        son aproximadas. Fuente:{' '}
         <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener noreferrer">
           historical-basemaps
         </a>{' '}

@@ -106,6 +106,11 @@ export const esquemaEntidad = z.strictObject({
   desde: año,
   /** Sin `hasta`, la entidad sigue vigente hoy. */
   hasta: año.optional(),
+  /**
+   * Nombres que la fuente de fronteras da al territorio de la entidad en las
+   * distintas fotos. Sin `mapa`, la entidad no se dibuja.
+   */
+  mapa: z.array(z.string().min(1)).min(1).optional(),
 });
 
 export const esquemaTramo = z.strictObject({
