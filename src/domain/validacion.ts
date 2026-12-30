@@ -77,7 +77,7 @@ export function validarAtlas(crudo: unknown): ResultadoValidacion {
   for (const e of atlas.entidades) {
     if (nombres.has(e.nombre)) errores.push(`entidad «${e.nombre}»: nombre duplicado`);
     nombres.add(e.nombre);
-    if (e.desde > e.hasta) errores.push(`entidad «${e.nombre}»: empieza (${e.desde}) después de terminar (${e.hasta})`);
+    if (e.hasta !== undefined && e.desde > e.hasta) errores.push(`entidad «${e.nombre}»: empieza (${e.desde}) después de terminar (${e.hasta})`);
   }
 
   return errores.length ? { ok: false, errores } : { ok: true, atlas };

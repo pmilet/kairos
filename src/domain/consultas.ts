@@ -6,6 +6,7 @@ export interface Evento {
   id: string;
   fecha: FechaHistorica;
   titulo: string;
+  rotulo?: string;
   region: string;
   lat: number;
   lon: number;
@@ -22,6 +23,7 @@ export function eventosDe(atlas: Atlas): Evento[] {
       id: f.id,
       fecha: f.fecha,
       titulo: f.titulo,
+      rotulo: f.rotulo,
       region: f.region,
       lat: f.lugar.lat,
       lon: f.lugar.lon,
@@ -72,10 +74,13 @@ export function fichaMasCercana(atlas: Atlas, año: number): Ficha | undefined {
   )[0];
 }
 
-/** Entidades cuya vigencia [desde, hasta] incluye el año, de la más antigua a la más reciente. */
+/**
+ * Entidades cuya vigencia [desde, hasta] incluye el año, de la más antigua a
+ * la más reciente. Una entidad sin `hasta` sigue vigente.
+ */
 export function entidadesVigentes(atlas: Atlas, año: number): EntidadPolitica[] {
   return atlas.entidades
-    .filter((e) => e.desde <= año && año <= e.hasta)
+    .filter((e) => e.desde <= año && (e.hasta === undefined || año <= e.hasta))
     .sort((a, b) => a.desde - b.desde || a.nombre.localeCompare(b.nombre));
 }
 

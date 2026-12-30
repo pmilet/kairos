@@ -1,5 +1,6 @@
 id: 1492-guanahani
 titulo: Colón llega a Guanahaní
+rotulo: Guanahaní
 fecha: { año: 1492, mes: 10, dia: 12, precision: dia }
 notaFecha: >-
   Fecha del calendario juliano, el vigente entonces; en el gregoriano sería

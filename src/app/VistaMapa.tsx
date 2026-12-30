@@ -105,7 +105,7 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
       const colocados: { x: number; y: number; w: number }[] = [];
       ctx.fillStyle = color('--tinta');
       for (const e of destacadas) {
-        const texto = rotulo(e.titulo);
+        const texto = e.rotulo ?? rotulo(e.titulo);
         const w = ctx.measureText(texto).width;
         const rx = Math.min(x(e.lon) + 9, ancho - w - 2);
         let ry = Math.max(y(e.lat) - 8, 11);
@@ -168,7 +168,7 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
                 {e.hasta === año && <span className="chip tenue">termina</span>}
               </span>
               <span className="vigencia">
-                {etiquetaAño(e.desde)}–{etiquetaAño(e.hasta)}
+                {etiquetaAño(e.desde)}–{e.hasta === undefined ? 'hoy' : etiquetaAño(e.hasta)}
               </span>
             </li>
           ))}

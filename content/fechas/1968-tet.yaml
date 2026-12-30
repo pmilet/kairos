@@ -1,0 +1,62 @@
+id: 1968-tet
+titulo: Ofensiva del Tet
+rotulo: Tet
+fecha: { año: 1968, mes: 1, dia: 30, precision: dia }
+notaFecha: >-
+  Los primeros ataques empiezan el 30 de enero, en plena tregua del Año
+  Nuevo lunar. Los combates se prolongan unos dos meses.
+lugar: { nombre: Saigón y las ciudades de Vietnam del Sur, lat: 10.78, lon: 106.7 }
+region: Sudeste asiático
+quePaso: >-
+  El Vietcong y el ejército norvietnamita atacan a la vez las ciudades de
+  Vietnam del Sur, incluida la embajada de Estados Unidos en Saigón. En
+  términos militares la ofensiva es un desastre para los atacantes.
+porQueEsFecha: >-
+  Es el caso de manual de una derrota en el campo de batalla que acaba en
+  victoria. Mostró que la guerra no se estaba ganando, como venía repitiendo
+  Washington, y dos meses después Johnson anunció que no se presentaría a
+  la reelección. Desde entonces se discute quién convirtió la derrota en
+  victoria: para unos fue la prensa; para otros, el propio optimismo oficial
+  de 1967, que dejó sin crédito cualquier explicación posterior.
+lecturas:
+  - tipo: fuente
+    autor: Walter Cronkite
+    obra: Comentario en el informativo de CBS tras visitar Vietnam
+    ref: 27 de febrero de 1968
+    tesis: La guerra está en punto muerto y solo cabe una salida negociada.
+  - tipo: historiografía
+    autor: Peter Braestrup
+    obra: Big Story
+    ref: Westview Press, 1977
+    tesis: >-
+      La prensa dramatizó en exceso combates de pequeña escala y los
+      presentó como grandes derrotas estadounidenses.
+    url: https://www.pbs.org/newshour/world/the-campaign-that-changed-how-americans-saw-the-vietnam-war
+  - tipo: historiografía
+    autor: Daniel C. Hallin
+    obra: "The Uncensored War: The Media and Vietnam"
+    ref: Resumido por Jack Riggins, Virginia Tech
+    tesis: >-
+      La cobertura siguió en lo esencial la agenda política de Washington
+      y pesó poco en la opinión pública.
+    url: https://vtechworks.lib.vt.edu/server/api/core/bitstreams/c88fcc84-32af-432b-bc53-4875614f2301/content
+  - tipo: historiografía
+    autor: Edwin E. Moïse
+    obra: "The Myths of Tet: The Most Misunderstood Event of the Vietnam War"
+    ref: University Press of Kansas, 2017
+    tesis: >-
+      El tópico es correcto en lo esencial. Lo que lo hizo posible fue la
+      inteligencia militar, presionada durante 1967 para rebajar la fuerza
+      del enemigo y demostrar que la guerra se ganaba.
+    url: https://muse.jhu.edu/book/56914
+relaciones:
+  - tipo: causa
+    id: 1964-tonkin
+    nota: La resolución que abre la guerra a gran escala.
+  - tipo: contexto
+    id: 1968-my-lai
+    nota: Seis semanas después, en el mismo Vietnam del Sur.
+  - tipo: consecuencia
+    id: 1973-paris
+  - tipo: consecuencia
+    id: 1975-saigon

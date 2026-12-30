@@ -84,6 +84,7 @@ El único acoplamiento entre los dos es el **contrato de datos** (`src/domain/es
 ```yaml
 id: 751-talas
 titulo: "Batalla de Talas: abasíes frente a los Tang"
+rotulo: Talas          # opcional: nombre corto para el mapa
 fecha: { año: 751, mes: 7, precision: mes }
 notaFecha: Mes según la tradición; la localización exacta se discute.
 lugar: { nombre: Valle del Talas, lat: 42.9, lon: 71.37 }
@@ -113,6 +114,7 @@ El tipo de una relación dice qué es **el otro evento** respecto de la ficha: `
 
 ```yaml
 - { nombre: Califato abasí, desde: 750, hasta: 1258 }
+- { nombre: Quinta República francesa, desde: 1958 }   # sin `hasta`: sigue vigente
 ```
 
 ## 5 bis. Estructura editorial: tramos y regiones

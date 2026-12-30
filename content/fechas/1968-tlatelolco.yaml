@@ -1,0 +1,49 @@
+id: 1968-tlatelolco
+titulo: Matanza de Tlatelolco
+rotulo: Tlatelolco
+fecha: { año: 1968, mes: 10, dia: 2, precision: dia }
+notaFecha: Diez días después se inauguraban en la misma ciudad los Juegos Olímpicos.
+lugar: { nombre: Plaza de las Tres Culturas (Ciudad de México), lat: 19.451, lon: -99.137 }
+region: América del Norte
+quePaso: >-
+  El ejército dispara contra un mitin estudiantil en la Plaza de las Tres
+  Culturas, con participación de agentes del Batallón Olimpia. Hay cientos
+  de detenidos. El gobierno habló de entre 20 y 30 muertos.
+porQueEsFecha: >-
+  Es una fecha hecha por la memoria contra la versión oficial. La consigna
+  «2 de octubre no se olvida» la convirtió en aniversario y en reproche, y
+  se repite cada año en las calles de México. El número de muertos sigue
+  sin cerrarse: los archivos documentan 44 y las estimaciones hablan de
+  300 a 400.
+lecturas:
+  - tipo: fuente
+    autor: Elena Poniatowska
+    obra: La noche de Tlatelolco
+    ref: Era, 1971
+    tesis: >-
+      Reúne testimonios de estudiantes, vecinos y presos: la matanza
+      contada por quienes estaban en la plaza.
+  - tipo: historiografía
+    autor: Kate Doyle
+    obra: The Dead of Tlatelolco
+    ref: National Security Archive, Electronic Briefing Book 201 (2006)
+    tesis: >-
+      Tras ocho meses en los archivos mexicanos documenta 44 muertos, 34 de
+      ellos con nombre. Lo presenta como punto de partida de un registro,
+      no como cifra definitiva.
+    url: https://nsarchive2.gwu.edu/NSAEBB/NSAEBB201/
+  - tipo: historiografía
+    autor: Anuar Israel Ortega Galindo
+    obra: La versión oficial sobre el movimiento estudiantil de 1968 y Luis Gutiérrez Oropeza
+    ref: Universidad Nacional de Colombia, sede Medellín, vol. 4, n.º 8 (2018)
+    tesis: >-
+      Estudia cómo se construyó la versión oficial: la violencia se
+      justificó como respuesta a una conspiración internacional.
+    url: https://cienciashumanasyeconomicas.medellin.unal.edu.co/Boletin-2018-01/8Articulo_La_version_oficial_sobre_el_movimiento_estudiantil_de_1968_1.pdf
+relaciones:
+  - tipo: contexto
+    id: 1968-mayo-frances
+    nota: El movimiento mexicano forma parte de la ola estudiantil del año.
+  - tipo: contexto
+    id: 1968-black-power
+    nota: Dos semanas después, en los Juegos de la misma ciudad.
