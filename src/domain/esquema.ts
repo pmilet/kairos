@@ -59,6 +59,7 @@ export const REGIONES = [
   'Europa',
   'Europa oriental',
   'Bizancio',
+  'Oriente Próximo',
   'Islam',
   'África',
   'Asia central',

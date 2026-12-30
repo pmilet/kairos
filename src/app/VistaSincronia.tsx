@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { VENTANAS, type Evento, type Ventana } from '../domain/consultas';
+import { VENTANAS, vecinos, type Evento, type Ventana } from '../domain/consultas';
 import { REGIONES, type Region, type Tramo } from '../domain/esquema';
 import { etiquetaAño, etiquetaFecha } from '../domain/fechas';
 import { etiquetaTramo, eventosDelTramo, porRegion } from '../domain/tramos';
@@ -65,6 +65,9 @@ function PorVentana({ año, ventana, eventos, alCambiarVentana, alIr }: Omit<Pro
     </li>
   );
 
+  // Lo más próximo fuera de la ventana: adónde saltar hacia atrás y hacia delante.
+  const { antes, despues } = vecinos(atlas, año, ventana);
+
   return (
     <>
       <div className="ventanas" role="group" aria-label="Ventana de años">
@@ -80,7 +83,7 @@ function PorVentana({ año, ventana, eventos, alCambiarVentana, alIr }: Omit<Pro
         {eventos.length === 0 && (
           <li className="fila">
             <span className="fila-año">—</span>
-            <span className="nota">Ningún evento en ±{ventana} años. Prueba una ventana mayor.</span>
+            <span className="nota">Ningún evento en ±{ventana} años. Debajo tienes lo más cercano.</span>
           </li>
         )}
         {grupos.map((g, i) => (
@@ -92,6 +95,24 @@ function PorVentana({ año, ventana, eventos, alCambiarVentana, alIr }: Omit<Pro
         ))}
         {!hayAñoConsultado && posicionMarca === -1 && eventos.length > 0 && marca}
       </ul>
+
+      {(antes.length > 0 || despues.length > 0) && (
+        <>
+          <h3 className="titulo-seccion">Fuera de la ventana, lo más cercano</h3>
+          <ul className="linea">
+            {[antes, despues].map(
+              (grupo) =>
+                grupo.length > 0 && (
+                  <FilaAño key={grupo[0].fecha.año} año={grupo[0].fecha.año} consultado={false} antes={null}>
+                    {grupo.map((e) => (
+                      <TarjetaEvento key={e.id} evento={e} mostrarRegion saltarA={alIr} />
+                    ))}
+                  </FilaAño>
+                ),
+            )}
+          </ul>
+        </>
+      )}
     </>
   );
 }

@@ -141,9 +141,11 @@ Los cortes atribuidos a Asimov proceden del esquema del libro publicado por un l
 
 `region` es una lista cerrada, definida en `src/domain/esquema.ts` y validada por el build. Su orden es el orden de lectura dentro de un tramo. Ampliarla es una decisión editorial que se toma en un pull request, no al escribir una ficha.
 
+«Oriente Próximo» cubre Mesopotamia, Anatolia y el Levante **antes del islam**; desde 622 esa zona se lee como «Islam». Se añadió al entrar la Antigüedad: Uruk o Babilonia no podían ir bajo «Islam».
+
 ### Dos lecturas de la sincronía
 
-- **Alrededor del año**: ventana de ±5, ±10 o ±25 años, en una sola línea de tiempo. Responde a «qué pasaba cerca de esta fecha».
+- **Alrededor del año**: ventana de ±5, ±10 o ±25 años, en una sola línea de tiempo. Responde a «qué pasaba cerca de esta fecha». Debajo se ofrece lo más cercano fuera de la ventana, hacia atrás y hacia delante, para que ningún año sea un callejón sin salida.
 - **Época, por región**: el tramo del año, agrupado por región. Responde a «qué pasaba en esta época» y es la lectura de Asimov.
 
 ### Cobertura
@@ -270,7 +272,7 @@ Una **colección** cubre un tramo, entero o por regiones, y pasa por **dos puert
 
 1. **Fuentes del contexto.** Los eventos de contexto enlazan a Wikipedia. ¿Vale como fuente definitiva para ese nivel o se exige fuente académica también ahí?
 2. **Fronteras.** Resuelta la fuente y la licencia (§5 ter). Queda decidir si la simplificación actual basta al acercarse a Europa, y qué hacer con las entidades que la fuente no distingue.
-3. **Regiones.** La lista cerrada mezcla zonas geográficas con una entidad política (Bizancio). Revisarla cuando el contenido crezca.
+3. **Regiones.** La lista cerrada mezcla zonas geográficas con una entidad política (Bizancio) y una civilización (Islam), y «Oriente Próximo» e «Islam» se reparten la misma zona según la época. Revisarla cuando el contenido crezca.
 4. **Orden de crecimiento.** Con la rejilla en marcha, decidir por qué tramos empezar. La propuesta sigue siendo el Mediterráneo entre 1000 y 1600.
 5. **Cortes anteriores a 600 a. C.** Cotejar con un ejemplar del libro y sustituir los aproximados.
 6. **Licencia.** Resuelta: el repo se publica bajo GPL-3.0, la misma licencia de la fuente de las fronteras.
