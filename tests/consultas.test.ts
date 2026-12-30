@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { entidadesVigentes, fichaMasCercana, fichasDe, sincronia } from '../src/domain/consultas';
+import { entidadesVigentes, fichaMasCercana, fichasDe, sincronia, vecinos } from '../src/domain/consultas';
 import { atlasDePrueba } from './atlas-de-prueba';
 
 const atlas = atlasDePrueba();
@@ -38,6 +38,26 @@ describe('fichas', () => {
   it('encuentra la ficha más cercana cuando el año no tiene ninguna', () => {
     expect(fichaMasCercana(atlas, 760)?.fecha.año).toBe(751);
     expect(fichaMasCercana({ ...atlas, fichas: [] }, 760)).toBeUndefined();
+  });
+});
+
+describe('vecinos', () => {
+  it('da lo más próximo fuera de la ventana, a cada lado', () => {
+    const todos = sincronia(atlas, 751, 10000);
+    const primero = todos[0].fecha.año;
+    const ultimo = todos[todos.length - 1].fecha.año;
+    const { antes, despues } = vecinos(atlas, ultimo + 100, 10);
+    expect(antes.every((e) => e.fecha.año === ultimo)).toBe(true);
+    expect(antes.length).toBeGreaterThan(0);
+    expect(despues).toEqual([]);
+    expect(vecinos(atlas, primero - 100, 10).antes).toEqual([]);
+    expect(vecinos(atlas, primero - 100, 10).despues.every((e) => e.fecha.año === primero)).toBe(true);
+  });
+
+  it('no repite lo que ya cae dentro de la ventana', () => {
+    const dentro = new Set(sincronia(atlas, 751, 5).map((e) => e.id));
+    const { antes, despues } = vecinos(atlas, 751, 5);
+    expect([...antes, ...despues].some((e) => dentro.has(e.id))).toBe(false);
   });
 });
 

@@ -58,6 +58,25 @@ export function sincronia(atlas: Atlas, año: number, ventana: number): Evento[]
     );
 }
 
+/**
+ * Lo más próximo fuera de la ventana, hacia atrás y hacia delante. Sirve para
+ * que una consulta sin nada alrededor ofrezca adónde saltar. Si varios eventos
+ * comparten el año más próximo, se devuelven todos.
+ */
+export function vecinos(atlas: Atlas, año: number, ventana: number): { antes: Evento[]; despues: Evento[] } {
+  const orden = (a: Evento, b: Evento) =>
+    compararFechas(a.fecha, b.fecha) || Number(b.esFicha) - Number(a.esFicha) || a.id.localeCompare(b.id);
+  const todos = eventosDe(atlas);
+  const previos = todos.filter((e) => e.fecha.año < año - ventana);
+  const posteriores = todos.filter((e) => e.fecha.año > año + ventana);
+  const añoAntes = Math.max(...previos.map((e) => e.fecha.año));
+  const añoDespues = Math.min(...posteriores.map((e) => e.fecha.año));
+  return {
+    antes: previos.filter((e) => e.fecha.año === añoAntes).sort(orden),
+    despues: posteriores.filter((e) => e.fecha.año === añoDespues).sort(orden),
+  };
+}
+
 export function fichasDe(atlas: Atlas, año: number): Ficha[] {
   return atlas.fichas
     .filter((f) => f.fecha.año === año)

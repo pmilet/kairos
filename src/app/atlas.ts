@@ -7,6 +7,7 @@ export const atlas = datos as Atlas;
 export const COLOR_REGION: Record<Region, string> = {
   Europa: '#3B6FD6',
   Bizancio: '#8A55C9',
+  'Oriente Próximo': '#A9772B',
   Islam: '#1F9A6B',
   'Asia central': '#C9831A',
   China: '#D04A3C',
