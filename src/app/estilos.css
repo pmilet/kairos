@@ -575,3 +575,43 @@ canvas {
     scroll-behavior: auto !important;
   }
 }
+
+/* Mientras tanto: dos lecturas, por ventana o por tramo */
+.modos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.modos button {
+  font-family: var(--fuente-interfaz);
+  font-size: 14px;
+  border: 1px solid var(--linea);
+  background: var(--superficie);
+  border-radius: 8px;
+  padding: 7px 8px;
+  color: var(--tinta);
+}
+
+.modos button[aria-pressed='true'] {
+  border-color: var(--tinta);
+  font-weight: 600;
+}
+
+.titulo-tramo {
+  margin-top: 0;
+}
+
+.region {
+  margin-bottom: 18px;
+}
+
+.region h4 {
+  font-family: var(--fuente-interfaz);
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 2px;
+  padding-left: 10px;
+  border-left: 4px solid var(--linea);
+}

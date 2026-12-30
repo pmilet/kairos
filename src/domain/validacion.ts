@@ -64,6 +64,15 @@ export function validarAtlas(crudo: unknown): ResultadoValidacion {
     }
   }
 
+  // Los tramos deben cubrir el tiempo sin huecos ni solapes.
+  atlas.tramos.forEach((t, i) => {
+    if (t.desde >= t.hasta) errores.push(`tramo ${t.desde}: empieza después de terminar`);
+    const anterior = atlas.tramos[i - 1];
+    if (anterior && anterior.hasta !== t.desde) {
+      errores.push(`tramo ${t.desde}: no empieza donde termina el anterior (${anterior.hasta})`);
+    }
+  });
+
   const nombres = new Set<string>();
   for (const e of atlas.entidades) {
     if (nombres.has(e.nombre)) errores.push(`entidad «${e.nombre}»: nombre duplicado`);

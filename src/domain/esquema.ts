@@ -50,13 +50,37 @@ export const esquemaRelacion = z.strictObject({
   nota: z.string().min(1).optional(),
 });
 
+/**
+ * Lista cerrada de regiones. Es el segundo eje del plan editorial: dentro de
+ * cada tramo, el mundo se recorre región por región, en este orden.
+ */
+export const REGIONES = [
+  'Iberia',
+  'Europa',
+  'Europa oriental',
+  'Bizancio',
+  'Islam',
+  'África',
+  'Asia central',
+  'Asia del Sur',
+  'Tíbet',
+  'China',
+  'Japón',
+  'Mesoamérica',
+  'Caribe',
+  'Andes',
+  'América del Sur',
+] as const;
+
+const region = z.enum(REGIONES);
+
 export const esquemaFicha = z.strictObject({
   id: slug,
   titulo: z.string().min(1),
   fecha: esquemaFecha,
   notaFecha: z.string().min(1).optional(),
   lugar: z.strictObject({ nombre: z.string().min(1), lat, lon }),
-  region: z.string().min(1),
+  region,
   quePaso: z.string().min(1),
   porQueEsFecha: z.string().min(1),
   lecturas: z.array(esquemaLectura),
@@ -67,7 +91,7 @@ export const esquemaEventoContexto = z.strictObject({
   id: slug,
   fecha: esquemaFecha,
   titulo: z.string().min(1),
-  region: z.string().min(1),
+  region,
   lat,
   lon,
   fuente: url,
@@ -79,7 +103,14 @@ export const esquemaEntidad = z.strictObject({
   hasta: año,
 });
 
+export const esquemaTramo = z.strictObject({
+  desde: año,
+  hasta: año,
+  origen: z.enum(['aproximado', 'asimov', 'propio']),
+});
+
 export const esquemaAtlas = z.strictObject({
+  tramos: z.array(esquemaTramo),
   fichas: z.array(esquemaFicha),
   contexto: z.array(esquemaEventoContexto),
   entidades: z.array(esquemaEntidad),
@@ -93,4 +124,6 @@ export type Relacion = z.infer<typeof esquemaRelacion>;
 export type Ficha = z.infer<typeof esquemaFicha>;
 export type EventoContexto = z.infer<typeof esquemaEventoContexto>;
 export type EntidadPolitica = z.infer<typeof esquemaEntidad>;
+export type Region = (typeof REGIONES)[number];
+export type Tramo = z.infer<typeof esquemaTramo>;
 export type Atlas = z.infer<typeof esquemaAtlas>;
