@@ -1,0 +1,63 @@
+id: 1979-revolucion-irani
+titulo: Triunfa la revolución en Irán
+rotulo: Revolución iraní
+fecha: { año: 1979, mes: 2, dia: 11, precision: dia }
+notaFecha: >-
+  El sah se había ido a mediados de enero y Jomeini volvió el 1 de
+  febrero. La República Islámica se votó el 30 y 31 de marzo.
+lugar: { nombre: Teherán, lat: 35.69, lon: 51.39 }
+region: Oriente Próximo
+quePaso: >-
+  El mando del ejército, reunido por primera vez sin el sah, se declara
+  neutral entre los revolucionarios y el Gobierno de Shapur Bajtiar, y
+  ordena a las tropas volver a los cuarteles. Esa tarde Teherán está en
+  manos de civiles armados y soldados desertores, y Bajtiar huye. Diez
+  días antes el ayatolá Jomeini había vuelto del exilio, recibido por
+  millones de personas.
+porQueEsFecha: >-
+  Nadie la vio venir. En octubre de 1978 la CIA concluía que el sah
+  seguiría en el trono, y los propios iraníes la creían imposible.
+  Kurzman convierte esa sorpresa en tesis: repasa las explicaciones
+  políticas, organizativas, culturales, económicas y militares, y
+  ninguna basta. La revolución solo fue viable cuando mucha gente empezó
+  a creer que lo era. En diciembre de 1978 salió a la calle más del diez
+  por ciento del país, cuando casi ninguna revolución moviliza al uno
+  por ciento. La otra disputa es de quién fue. La República Islámica
+  hace de su carácter islámico un pilar de su legitimidad.
+  Randjbar-Daemi recuerda que Jomeini fue el punto de reunión de la
+  protesta, no su causa, y que los herederos de Mosaddeq, las guerrillas
+  y la sociedad civil han quedado fuera del relato.
+lecturas:
+  - tipo: fuente
+    autor: Mando de las Fuerzas Armadas de Irán
+    obra: Declaración de neutralidad
+    ref: "Teherán, 11 de febrero de 1979"
+    tesis: >-
+      El ejército se declara neutral en la disputa política y devuelve
+      las tropas a sus cuarteles.
+    url: https://www.brookings.edu/articles/the-iranian-revolution-a-timeline-of-events
+  - tipo: historiografía
+    autor: Charles Kurzman
+    obra: The Unthinkable Revolution in Iran
+    ref: "Harvard University Press, 2004; reseña en Times Higher Education"
+    tesis: >-
+      Según las explicaciones habituales de las revoluciones, esta no
+      debía haber ocurrido. Toda explicación retrospectiva falla: lo
+      impensable se hizo posible cuando la gente empezó a pensarlo.
+    url: https://www.timeshighereducation.com/node/84406
+  - tipo: historiografía
+    autor: Siavush Randjbar-Daemi
+    obra: "Return of the Ayatollah: Iran's Islamic Revolution"
+    ref: "History Today"
+    tesis: >-
+      Las causas están en el desarrollo desigual de los años setenta, la
+      represión y el golpe de 1953 contra Mosaddeq. Fue un levantamiento
+      amplio, con un componente armado decisivo, del que Jomeini se
+      adueñó en unos tres años.
+    url: https://www.historytoday.com/archive/feature/return-ayatollah-irans-islamic-revolution
+relaciones:
+  - tipo: contexto
+    id: 1973-yom-kipur
+    nota: La subida del petróleo de 1973 ensanchó la brecha entre ricos y pobres.
+  - tipo: consecuencia
+    id: 1980-iran-irak

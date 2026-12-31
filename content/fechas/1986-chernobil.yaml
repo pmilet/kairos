@@ -1,0 +1,73 @@
+id: 1986-chernobil
+titulo: Explota el reactor 4 de Chernóbil
+rotulo: Chernóbil
+fecha: { año: 1986, mes: 4, dia: 26, precision: dia }
+lugar: { nombre: "Central de Chernóbil, Prípiat", lat: 51.39, lon: 30.1 }
+region: Europa oriental
+quePaso: >-
+  De madrugada, durante una prueba de seguridad, explota el reactor
+  número 4 de la central nuclear de Chernóbil, en la Ucrania soviética.
+  La explosión arranca la tapa del reactor, de mil toneladas, y lanza
+  una nube radiactiva sobre Ucrania, Bielorrusia y buena parte de
+  Europa. La televisión soviética tarda dos días en dar la noticia.
+porQueEsFecha: >-
+  Sigue sin saberse cuántos murieron. El recuento oficial no pasa de 54.
+  En 2005 los organismos de la ONU atribuyeron al accidente menos de
+  cincuenta muertes directas y previeron hasta cuatro mil a largo plazo.
+  Kate Brown desconfía de esas cifras: nunca hubo un estudio de largo
+  plazo, y Ucrania paga prestaciones a unas 35.000 personas cuyos cónyuges
+  murieron de enfermedades atribuidas a Chernóbil. Otras estimaciones
+  llegan a 200.000. La segunda disputa es política. Gorbachov escribió
+  en 2006 que Chernóbil, más que la perestroika, fue quizá la verdadera
+  causa del fin de la URSS, y en el mismo texto negó que el Politburó
+  ocultara nada. Plokhy lo lee como producto del sistema soviético: su
+  lección es el peligro del autoritarismo.
+lecturas:
+  - tipo: fuente
+    autor: Foro de Chernóbil (OMS, OIEA y otros organismos de la ONU)
+    obra: "Chernobyl's Legacy: Health, Environmental and Socio-Economic Impacts"
+    ref: "2005"
+    tesis: >-
+      Menos de cincuenta muertes atribuidas directamente a la radiación
+      hasta 2005. Hasta 4.000 personas podrían morir a la larga. Unos
+      4.000 casos de cáncer de tiroides, sobre todo en quienes eran
+      niños.
+    url: https://www.who.int/news/item/05-09-2005-chernobyl-the-true-scale-of-the-accident
+  - tipo: fuente
+    autor: Mijaíl Gorbachov
+    obra: Turning Point at Chernobyl
+    ref: "Project Syndicate, abril de 2006"
+    tesis: >-
+      Chernóbil fue quizá la verdadera causa del hundimiento soviético:
+      abrió una libertad de expresión con la que el sistema ya no podía
+      seguir.
+    url: https://www.gorby.ru/en/gorbachev/in_press/post_7760
+  - tipo: historiografía
+    autor: Kate Brown
+    obra: "Manual for Survival: A Chernobyl Guide to the Future"
+    ref: "W. W. Norton, 2019; reseña en Nature"
+    tesis: >-
+      Con material de archivo nuevo, documenta una crisis de salud
+      pública fuera de la zona de exclusión que las cifras oficiales no
+      recogen.
+    url: https://www.nature.com/articles/d41586-019-00678-w
+  - tipo: historiografía
+    autor: Serhii Plokhy
+    obra: "Chernobyl: History of a Tragedy"
+    ref: "2018; reseña en The New York Review of Books"
+    tesis: >-
+      El desastre no se entiende fuera del sistema soviético. Su mayor
+      lección es el peligro del autoritarismo.
+    url: https://www.nybooks.com/articles/2019/04/04/chernobyl-syndrome/
+relaciones:
+  - tipo: contexto
+    id: 1985-gorbachov
+    nota: Un año después de su llegada al poder.
+  - tipo: consecuencia
+    id: 1991-fin-urss
+    nota: Según Gorbachov, quizá su verdadera causa.
+  - tipo: contexto
+    id: 2011-fukushima
+  - tipo: contexto
+    id: 1984-bhopal
+    nota: El otro gran desastre industrial de la década.

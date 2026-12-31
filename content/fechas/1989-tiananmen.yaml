@@ -1,0 +1,64 @@
+id: 1989-tiananmen
+titulo: El ejército toma Pekín y desaloja Tiananmén
+rotulo: Tiananmén
+fecha: { año: 1989, mes: 6, dia: 4, precision: dia }
+notaFecha: >-
+  La operación empieza la noche del 3 y termina en la madrugada del 4.
+  En China se la nombra por la fecha: el «incidente del Cuatro de Junio».
+lugar: { nombre: Pekín, lat: 39.9, lon: 116.4 }
+region: China
+quePaso: >-
+  Las protestas habían empezado en abril, con el duelo por Hu Yaobang,
+  antiguo secretario general del Partido y reformista. Durante siete
+  semanas se manifiestan en la plaza de Tiananmén estudiantes a los que
+  se suman obreros y vecinos, y el movimiento llega a unas cuatrocientas
+  ciudades. El 20 de mayo se declara la ley marcial. La noche del 3 al 4
+  de junio el ejército entra en Pekín disparando y desaloja la plaza.
+porQueEsFecha: >-
+  El nombre engaña sobre el lugar. La mayoría de los muertos no cayó en
+  la plaza, sino en las avenidas del oeste por las que avanzó el
+  ejército, sobre todo en Muxidi, y entre ellos había muchos vecinos que
+  salieron a cerrarle el paso. Brown saca por eso la matanza de la plaza
+  y el movimiento de Pekín: fue nacional, y sostiene que el desenlace
+  era evitable. Tampoco hay cifra. El Gobierno habló de unos trescientos
+  muertos, soldados incluidos; otras estimaciones van de varios cientos
+  a varios miles, y todas están discutidas. Es además una fecha que en
+  China continental no se puede conmemorar en público.
+lecturas:
+  - tipo: fuente
+    autor: Diario del Pueblo
+    obra: Editorial «Hay que adoptar una postura clara contra los disturbios»
+    ref: "26 de abril de 1989"
+    tesis: >-
+      Un número muy reducido de personas aprovecha el duelo para sembrar
+      el desorden. Es una conspiración planificada para negar la
+      dirección del Partido.
+    url: https://www.pbs.org/wgbh/frontline/article/timeline-tiananmen-square
+  - tipo: fuente
+    autor: Amnistía Internacional
+    obra: Informe sobre las muertes de civiles en Pekín desde el 3 de junio de 1989
+    ref: "ASA 17/60/89, 1989"
+    tesis: >-
+      Reconstruye lo ocurrido en los accesos del oeste, de Gongzhufen y
+      Muxidi a Xidan. La represión posterior hace imposible establecer
+      el número real de muertos.
+    url: https://www.amnesty.org/en/wp-content/uploads/2024/08/ASA170601989ENGLISH.pdf
+  - tipo: historiografía
+    autor: Jeremy Brown
+    obra: "June Fourth: The Tiananmen Protests and Beijing Massacre of 1989"
+    ref: "Cambridge University Press, 2021"
+    tesis: >-
+      La matanza era evitable, y la culpa no es de los estudiantes. Hay
+      que sacarla de la plaza, llevarla a las avenidas y callejones de
+      Pekín y situar las protestas a escala nacional.
+    url: https://www.cambridge.org/core/books/june-fourth/16298ECC22F7199BF4F757E14A005874
+relaciones:
+  - tipo: contexto
+    id: 1978-reformas-deng
+    nota: Las reformas de Deng llevaban una década.
+  - tipo: contrapunto
+    id: 1989-muro
+    nota: Cinco meses después, en Berlín los guardias no dispararon.
+  - tipo: contexto
+    id: 2019-protestas-hong-kong
+    nota: La vigilia anual de Hong Kong dejó de autorizarse en 2020.
