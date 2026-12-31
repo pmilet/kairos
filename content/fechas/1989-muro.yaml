@@ -1,0 +1,62 @@
+id: 1989-muro
+titulo: Cae el Muro de Berlín
+rotulo: Muro de Berlín
+fecha: { año: 1989, mes: 11, dia: 9, precision: dia }
+lugar: { nombre: Berlín, lat: 52.52, lon: 13.39 }
+region: Europa
+quePaso: >-
+  A las 18:53, al final de una rueda de prensa retransmitida en directo,
+  el portavoz del Politburó Günter Schabowski lee una nueva norma de
+  viajes. Le preguntan cuándo entra en vigor y responde que de inmediato.
+  Esa noche los berlineses del Este acuden en masa a los pasos
+  fronterizos y los guardias acaban abriéndolos.
+porQueEsFecha: >-
+  El día que simboliza el fin de la Guerra Fría fue un error. La norma
+  no pretendía abrir el Muro: exigía permisos, y eso no se dijo.
+  Schabowski no conocía los matices del texto que leía. Sarotte lo cuenta
+  como una cadena de gestos menores, malentendidos y decisiones tomadas
+  en segundos, cuyo desenlace no estaba escrito, y no como la victoria
+  calculada de nadie. Los documentos lo confirman: accidente y
+  contingencia, no estrategia. Hertle pone el acento en quienes
+  convirtieron el anuncio en hecho, la gente que se presentó en la
+  frontera. La fecha dice además algo sobre cómo se hace una fecha: la
+  prensa no solo contó lo que pasaba, ayudó a causarlo.
+lecturas:
+  - tipo: fuente
+    autor: Günter Schabowski
+    obra: Rueda de prensa del Comité Central del SED
+    ref: "Berlín Este, 9 de noviembre de 1989, 18:53–19:01"
+    tesis: >-
+      Los ciudadanos de la RDA pueden viajar al extranjero por todos los
+      pasos fronterizos. A la pregunta de cuándo, responde que
+      enseguida, sin demora.
+    url: https://blogs.loc.gov/international-collections/2019/11/the-rise-and-fall-of-the-berlin-wall/
+  - tipo: historiografía
+    autor: Mary Elise Sarotte
+    obra: "The Collapse: The Accidental Opening of the Berlin Wall"
+    ref: "Basic Books, 2014; reseña en Origins, Ohio State University"
+    tesis: >-
+      La caída fue fruto de la casualidad: revolucionarios de base,
+      oficiales descontentos y jerarcas torpes. No fue la culminación de
+      la diplomacia entre potencias.
+    url: https://origins.osu.edu/review/and-walls-came-tumbling-down-history-contingency-and-happenstance
+  - tipo: historiografía
+    autor: Hans-Hermann Hertle
+    obra: "Sofort, unverzüglich. Die Chronik des Mauerfalls"
+    ref: "Bundeszentrale für politische Bildung, extracto"
+    tesis: >-
+      Pocas horas después del anuncio, los berlineses del Este que se
+      agolpaban en la frontera forzaron su apertura.
+    url: https://www.bpb.de/system/files/dokument_pdf/Leseprobe_Hertle%20Sofort%20unverz%C3%BCglich.pdf
+relaciones:
+  - tipo: causa
+    id: 1985-gorbachov
+  - tipo: contexto
+    id: 1989-terciopelo
+    nota: Ocho días después empieza la revolución en Praga.
+  - tipo: consecuencia
+    id: 1990-reunificacion-alemana
+    nota: Once meses después.
+  - tipo: contexto
+    id: 1989-tiananmen
+    nota: En junio, Pekín había respondido de otra manera.
