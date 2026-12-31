@@ -1,0 +1,74 @@
+id: 1917-revolucion-octubre
+titulo: "Revolución de Octubre: los bolcheviques toman el poder"
+rotulo: Octubre
+fecha: { año: 1917, mes: 11, dia: 7, precision: dia }
+notaFecha: >-
+  Es el 25 de octubre en el calendario juliano, que aún regía en Rusia.
+  De ahí que Octubre se celebrara en noviembre.
+lugar: { nombre: "Palacio de Invierno, Petrogrado", lat: 59.94, lon: 30.31 }
+region: Europa oriental
+quePaso: >-
+  Por la mañana, con los puntos clave de Petrogrado ya ocupados, el
+  Comité Militar Revolucionario anuncia que el Gobierno Provisional ha
+  sido derrocado. El Palacio de Invierno, donde siguen reunidos los
+  ministros, cae esa noche con poca resistencia. El Congreso de los
+  Sóviets respalda la toma del poder después de que se marchen los
+  socialistas moderados. En enero los bolcheviques disuelven la Asamblea
+  Constituyente, en la que solo tenían una cuarta parte de los escaños.
+porQueEsFecha: >-
+  Fue la fiesta nacional de un Estado que ya no existe, y su nombre es
+  ya una toma de posición: ¿revolución o golpe? Pipes la llamó golpe de
+  Estado, obra de una pequeña minoría y no de un movimiento de masas.
+  Rabinowitch, que se centra en Petrogrado, encuentra lo contrario: un programa de paz, tierra y pan con apoyo amplio y un
+  partido que ganó por flexible, no por disciplinado. Ninguno acepta la
+  versión soviética, que la contaba como inevitable. McMeekin pide salir
+  de esa disputa ideológica y volver a los archivos abiertos tras el fin
+  de la URSS. También la imagen está corregida: el gran asalto al
+  Palacio de Invierno que todos recuerdan debe más a la película de
+  Eisenstein que a aquella noche.
+lecturas:
+  - tipo: fuente
+    autor: Comité Militar Revolucionario, texto de Lenin
+    obra: A los ciudadanos de Rusia
+    ref: "Petrogrado, 25 de octubre (7 de noviembre) de 1917"
+    tesis: >-
+      El Gobierno Provisional ha sido derrocado y el poder ha pasado al
+      Comité Militar Revolucionario.
+    url: https://www.marxists.org/history/ussr/events/civilwar/history-civil-war/vol2/ch04-5.htm
+  - tipo: historiografía
+    autor: Richard Pipes
+    obra: The Russian Revolution
+    ref: "1990; según Sean McMeekin, en Time"
+    tesis: >-
+      No fue una revolución, sino un golpe dado desde arriba por una
+      minoría, y sus autores pueden ser juzgados por ello.
+    url: https://time.com/4798229/1917-russian-revolution-excerpt
+  - tipo: historiografía
+    autor: Alexander Rabinowitch
+    obra: "The Bolsheviks Come to Power: The Revolution of 1917 in Petrograd"
+    ref: "1976; ficha de Haymarket Books"
+    tesis: >-
+      El programa bolchevique tenía respaldo popular en Petrogrado. El
+      partido debatía, dudaba y se adaptaba, y su triunfo no era
+      inevitable.
+    url: https://cdn-app.haymarketbooks.org/books/994-the-bolsheviks-come-to-power
+  - tipo: historiografía
+    autor: Sean McMeekin
+    obra: "The Russian Revolution: A New History"
+    ref: "Basic Books, 2017; extracto en Time"
+    tesis: >-
+      La revolución se ha contado a través de filtros ideológicos.
+      Conviene reconstruirla desde los archivos, tal como la vivieron
+      sus actores.
+    url: https://time.com/4798229/1917-russian-revolution-excerpt
+relaciones:
+  - tipo: causa
+    id: 1914-sarajevo
+    nota: La guerra que hundió al Imperio ruso.
+  - tipo: contexto
+    id: 1871-comuna
+  - tipo: consecuencia
+    id: 1922-urss
+  - tipo: consecuencia
+    id: 1991-fin-urss
+    nota: Setenta y cuatro años después.
