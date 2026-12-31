@@ -28,7 +28,7 @@ lecturas:
     tesis: >-
       Su misión es examinar a los demás y a sí mismo, y no va a
       abandonarla por miedo a la muerte.
-    url: https://en.wikisource.org/wiki/Apology_(Plato)
+    url: https://en.wikisource.org/wiki/Apology_(Jowett)
     acceso: directo
   - tipo: historiografía
     autor: "Paulin Ismard"
@@ -36,8 +36,9 @@ lecturas:
     ref: "Flammarion, 2013; reseña en La Vie des idées"
     tesis: >-
       El proceso es una instantánea de los conflictos de la democracia
-      ateniense. Ni absuelve a Sócrates ni justifica la condena: la
-      devuelve a su contexto y sigue su recepción.
+      ateniense. No fue un simple ajuste de cuentas político: se juzgó
+      sobre todo su manera de enseñar, y la piedad era en Atenas una
+      cuestión de civismo.
     url: https://laviedesidees.fr/Socrate-l-inculpe
     acceso: indirecto
 relaciones:
