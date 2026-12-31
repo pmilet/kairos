@@ -19,8 +19,9 @@ porQueEsFecha: >-
   policía que, al prohibir los actos, ayudó a consolidarlos. Hoy es la
   fiesta de Cataluña. La Generalitat recuerda la pérdida de las
   libertades; Jorge Vilches responde que fue guerra de sucesión y no de
-  secesión. Los hechos se discuten poco. Lo que se discute es de quién
-  son.
+  secesión, y que el bando con el que se llamó a resistir hablaba de
+  luchar por toda España. Los hechos se discuten poco. Lo que se discute
+  es de quién son.
 lecturas:
   - tipo: fuente
     autor: "Felipe V"
@@ -45,17 +46,19 @@ lecturas:
     obra: "Diada Nacional de Catalunya: la efeméride"
     ref: "Página institucional"
     tesis: >-
-      Recuerda la derrota y la pérdida de las libertades, en una guerra
-      que en España fue también civil.
+      La guerra tuvo en España carácter de guerra civil. Después de la
+      derrota, Cataluña perdió sus instituciones, sus garantías y el
+      control de sus impuestos, y el castellano pasó a ser la lengua del
+      gobierno.
     url: https://tramits.gencat.cat/en/diada-nacional-de-catalunya/historia/efemeride/
-    acceso: indirecto
+    acceso: directo
   - tipo: historiografía
     autor: "Jorge Vilches"
-    obra: "Tribuna sobre el 11 de septiembre"
-    ref: "El Español, 2017"
+    obra: "1714: victimismo y mentiras"
+    ref: "Tribuna en El Español, 2017"
     tesis: >-
-      Fue una guerra de sucesión, no de secesión; lo demás es un mito
-      nacionalista.
+      La guerra de Sucesión no fue de secesión, y parte del relato
+      habitual sobre 1714 son mitos.
     url: https://www.elespanol.com/opinion/tribunas/20170911/246095389_12.html
     acceso: indirecto
 relaciones:
