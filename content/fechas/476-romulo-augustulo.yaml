@@ -15,9 +15,9 @@ porQueEsFecha: >-
   quién puso la fecha: Marcelino Comes, en Constantinopla y hacia la
   década de 510, cuando interesaba decir que Occidente se había perdido
   y había que recuperarlo. Ward-Perkins avisa del exceso contrario. Que
-  el día sea dudoso no quiere decir que no pasara nada: la caída fue
-  violenta y el nivel de vida se hundió. Está en discusión qué terminó,
-  y para quién.
+  el día sea dudoso no quiere decir que no pasara nada: con el imperio
+  se hundió el nivel de vida. Está en discusión qué terminó, y para
+  quién.
 lecturas:
   - tipo: fuente
     autor: "Marcelino Comes"
@@ -41,12 +41,13 @@ lecturas:
   - tipo: historiografía
     autor: "Bryan Ward-Perkins"
     obra: "The Fall of Rome and the End of Civilization"
-    ref: "Oxford University Press, 2005; reseña en BMCR"
+    ref: "Oxford University Press, 2005; diálogo con Peter Heather en el blog de la editorial"
     tesis: >-
-      La caída fue real y violenta. La cerámica, los edificios y el
-      comercio muestran un derrumbe del bienestar material.
-    url: https://bmcr.brynmawr.edu/2005/2005.07.69
-    acceso: indirecto
+      La vida material cayó a niveles que llama prehistóricos, y no solo
+      para la élite. Hablar de simple «transformación» le parece erróneo
+      y peligroso.
+    url: https://blog.oup.com/2005/12/the_fall_of_rom_2/
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 410-saqueo-roma

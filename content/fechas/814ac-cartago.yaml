@@ -36,9 +36,10 @@ lecturas:
     obra: "Carthage"
     ref: "Livius.org"
     tesis: >-
-      Las excavaciones daban fechas más recientes que la tradición. Las
-      dataciones por radiocarbono de los años noventa las acercaron al
-      siglo IX a. C.
+      Las excavaciones daban fechas más recientes porque el método,
+      basado en cerámica de Sicilia, estaba mal calibrado. El
+      radiocarbono de los años noventa llevó los primeros restos al
+      último cuarto del siglo IX a. C.
     url: https://www.livius.org/place/carthage/
     acceso: directo
   - tipo: historiografía
