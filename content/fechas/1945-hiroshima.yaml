@@ -1,0 +1,77 @@
+id: 1945-hiroshima
+titulo: Bomba atómica sobre Hiroshima
+rotulo: Hiroshima
+fecha: { año: 1945, mes: 8, dia: 6, precision: dia }
+lugar: { nombre: Hiroshima, lat: 34.395, lon: 132.454 }
+region: Japón
+quePaso: >-
+  A las 8:15 de la mañana el bombardero estadounidense Enola Gay lanza
+  sobre Hiroshima una bomba de uranio, la primera arma atómica usada en
+  una guerra. El centro de la ciudad queda arrasado y la mayoría de los
+  muertos son civiles. El día 9 una segunda bomba destruye Nagasaki; esa
+  misma jornada la Unión Soviética, que acaba de declarar la guerra a
+  Japón, invade Manchuria. El 15 el emperador anuncia la rendición.
+porQueEsFecha: >-
+  La memoria común une dos hechos: cayó la bomba y acabó la guerra. Los
+  historiadores discuten ese «y». Frank sostiene que Japón no estaba
+  cerca de rendirse antes de Hiroshima. Alperovitz, que sí lo estaba, y
+  que la bomba apuntaba sobre todo a Moscú. Hasegawa mira a Tokio y
+  concluye que pesó más la entrada soviética que Hiroshima, aunque
+  ninguna de las dos fue por sí sola un golpe definitivo. Tampoco hay
+  una cifra de muertos: las estimaciones van de unos 70.000 a unos
+  140.000 en Hiroshima, y Wellerstein advierte de que el número exacto
+  es probablemente imposible de conocer y de que la cifra elegida suele
+  acompañar a un relato.
+lecturas:
+  - tipo: fuente
+    autor: Harry S. Truman
+    obra: Declaración sobre el uso de la bomba atómica en Hiroshima
+    ref: "Casa Blanca, 6 de agosto de 1945"
+    tesis: >-
+      Presenta Hiroshima como una base militar importante y la bomba
+      como respuesta a Pearl Harbor. Amenaza con destruir por completo
+      la capacidad japonesa de hacer la guerra.
+    url: https://history.state.gov/historicaldocuments/frus1945v06/d401
+  - tipo: historiografía
+    autor: Gar Alperovitz
+    obra: "Atomic Diplomacy: Hiroshima and Potsdam"
+    ref: "Simon and Schuster, 1965; bibliografía comentada del Nuclear Museum"
+    tesis: >-
+      Japón estaba ya cerca de rendirse. La bomba no era necesaria y
+      sirvió ante todo como arma diplomática frente a la Unión
+      Soviética.
+    url: https://ahf.nuclearmuseum.org/ahf/history/debate-over-bomb-annotated-bibliography/
+  - tipo: historiografía
+    autor: Richard B. Frank
+    obra: "Downfall: The End of the Imperial Japanese Empire"
+    ref: "1999; bibliografía comentada del Nuclear Museum"
+    tesis: >-
+      Antes de Hiroshima los japoneses no estaban cerca de rendirse.
+    url: https://ahf.nuclearmuseum.org/ahf/history/debate-over-bomb-annotated-bibliography/
+  - tipo: historiografía
+    autor: Tsuyoshi Hasegawa
+    obra: "The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?"
+    ref: "The Asia-Pacific Journal, 5 (8), 2007"
+    tesis: >-
+      La invasión soviética influyó más que Hiroshima en la decisión de
+      rendirse, y Nagasaki apenas contó. Ninguna fue un golpe definitivo
+      por sí sola.
+    url: https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/0E9580B3E03434472A15432EB6D8AE05/S1557466007021742a.pdf/the-atomic-bombs-and-the-soviet-invasion-what-drove-japans-decision-to-surrender.pdf
+  - tipo: historiografía
+    autor: Alex Wellerstein
+    obra: Counting the dead at Hiroshima and Nagasaki
+    ref: "Bulletin of the Atomic Scientists, 4 de agosto de 2020"
+    tesis: >-
+      Hay dos familias de estimaciones, una de los años cuarenta y otra
+      de 1977, y la segunda casi dobla a la primera. No hay razón
+      objetiva para quedarse con una.
+    url: https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/
+relaciones:
+  - tipo: causa
+    id: 1941-pearl-harbor
+  - tipo: consecuencia
+    id: 1968-tnp
+    nota: El tratado que intenta limitar quién tiene la bomba.
+  - tipo: contexto
+    id: 1945-carta-onu
+    nota: La Carta se había firmado seis semanas antes.

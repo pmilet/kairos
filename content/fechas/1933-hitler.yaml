@@ -1,0 +1,60 @@
+id: 1933-hitler
+titulo: Hitler, nombrado canciller de Alemania
+rotulo: Hitler, canciller
+fecha: { año: 1933, mes: 1, dia: 30, precision: dia }
+lugar: { nombre: Berlín, lat: 52.52, lon: 13.39 }
+region: Europa
+quePaso: >-
+  Hacia el mediodía el presidente Paul von Hindenburg toma juramento a
+  Adolf Hitler como canciller. El acuerdo lo ha tejido el excanciller
+  Franz von Papen, que será vicecanciller y cree poder manejarlo. En el
+  gabinete solo hay tres nazis; el resto son conservadores. En las
+  últimas elecciones, en noviembre, el partido había sido el más votado,
+  con el 33,1 %, pero había perdido dos millones de votos.
+porQueEsFecha: >-
+  Los nazis la llamaron Machtergreifung, «toma del poder», y el nombre
+  ha durado más que ellos. Hoy se discute si no conviene más «entrega» o
+  «transferencia»: ni golpe ni mayoría, sino un nombramiento. Turner
+  reconstruye los treinta días previos y encuentra azar, rencores y
+  torpeza: a comienzos de enero muchos daban a Hitler por acabado, y sin
+  Hindenburg, Papen y Schleicher no habría llegado. Eso no significa que
+  la democracia estuviera a salvo; el propio Turner cree que la
+  alternativa probable era un régimen militar. Y el 30 de enero no
+  instauró la dictadura: esta llegó por pasos, durante los meses
+  siguientes, sin un único momento que movilizara a la oposición.
+lecturas:
+  - tipo: fuente
+    autor: Joseph Goebbels
+    obra: Diario
+    ref: "30 de enero de 1933"
+    tesis: >-
+      Lo anota como algo casi soñado: la sede del poder en Berlín ya es
+      suya.
+    url: https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/dossier-nationalsozialismus/328591/machteroberung/
+  - tipo: historiografía
+    autor: Henry Ashby Turner
+    obra: "Hitler's Thirty Days to Power: January 1933"
+    ref: "Addison-Wesley, 1996; reseña en Kirkus"
+    tesis: >-
+      Nada lo hacía inevitable. Hitler ni tomó el poder ni lo ganó en
+      las urnas: se lo dieron quienes creían poder controlarlo.
+    url: https://www.kirkusreviews.com/book-reviews/a/caspar-peter-schweizer-weinberger-2/hitlers-thirty-days-to-power-january-1933
+  - tipo: historiografía
+    autor: Friedrich Verlag, revista de didáctica de la historia
+    obra: "«Machtergreifung», «Machtübernahme», «Machtübertragung»"
+    tesis: >-
+      «Toma» sugiere un acto violento e ilegal; «transferencia» pone el
+      foco en quienes entregaron el poder. Los dos enfoques no tienen
+      por qué excluirse.
+    url: https://www.friedrich-verlag.de/friedrich-plus/sekundarstufe/geschichte/methodik-didaktik/machtergreifung-machtuebernahme-machtuebertragung-10009
+relaciones:
+  - tipo: causa
+    id: 1929-crac
+    nota: La Depresión, que hundió la economía alemana.
+  - tipo: contexto
+    id: 1922-marcha-roma
+    nota: El precedente italiano, también cerrado con un nombramiento.
+  - tipo: consecuencia
+    id: 1939-invasion-polonia
+  - tipo: consecuencia
+    id: 1942-wannsee
