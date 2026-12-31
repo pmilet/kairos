@@ -1,0 +1,60 @@
+id: 2022-chatgpt
+titulo: OpenAI lanza ChatGPT
+rotulo: ChatGPT
+fecha: { año: 2022, mes: 11, dia: 30, precision: dia }
+lugar: { nombre: San Francisco, lat: 37.77, lon: -122.42 }
+region: América del Norte
+quePaso: >-
+  OpenAI abre al público, gratis y como «avance de investigación», un
+  chatbot afinado sobre un modelo de la serie GPT-3.5. En cinco días
+  supera el millón de usuarios, según la empresa. En enero de 2023 una
+  estimación de UBS le atribuye cien millones de usuarios mensuales, el
+  crecimiento más rápido visto hasta entonces en una aplicación de
+  consumo.
+porQueEsFecha: >-
+  Nadie la pensó como fecha. Dentro de la empresa se presentó como un
+  avance discreto, y hubo empleados que no se enteraron de que había
+  salido. Tampoco se inventó nada ese día: el modelo llevaba meses
+  entrenado. Lo que cambió fue el acceso, porque cualquiera pudo
+  conversar con él, y por eso la fecha marca el día en que la
+  inteligencia artificial generativa entró en la conversación pública,
+  no el de un hallazgo. Qué es lo que se abrió sigue discutido: para
+  OpenAI, un paso en el despliegue gradual de sistemas cada vez más
+  útiles; para Chiang, una copia borrosa de la web. La ficha se escribe
+  a cuatro años del hecho: aún no hay historiografía, solo testimonios y
+  primeras lecturas.
+lecturas:
+  - tipo: fuente
+    autor: OpenAI
+    obra: Introducing ChatGPT
+    ref: "30 de noviembre de 2022"
+    tesis: >-
+      Lo presenta para recoger opiniones de los usuarios y conocer sus
+      puntos fuertes y débiles. Lo enmarca en un despliegue por pasos de
+      sistemas cada vez más seguros y útiles.
+    url: https://openai.com/index/chatgpt/
+  - tipo: historiografía
+    autor: Ted Chiang
+    obra: "ChatGPT Is a Blurry JPEG of the Web"
+    ref: "The New Yorker, 9 de febrero de 2023"
+    tesis: >-
+      Un modelo de lenguaje funciona como una compresión con pérdida de
+      todo el texto de la web: conserva mucho, pero devuelve paráfrasis
+      y no citas, y por eso a veces inventa.
+    url: https://kottke.org/23/02/ted-chiang-chatgpt-is-a-blurry-jpeg-of-the-web
+  - tipo: historiografía
+    autor: Karen Hao y Charlie Warzel
+    obra: "Inside the Chaos at OpenAI"
+    ref: "The Atlantic, noviembre de 2023; citado por Simon Willison"
+    tesis: >-
+      El lanzamiento fue tan discreto que muchos empleados ajenos al
+      proyecto no supieron que había ocurrido. «Avance de investigación
+      discreto» se convirtió en una broma interna.
+    url: https://www.simonwillison.net/2023/Nov/20/chatgpt-launch
+relaciones:
+  - tipo: contexto
+    id: 1991-web
+    nota: El texto de la web es la materia de la que está hecho.
+  - tipo: contexto
+    id: 2007-iphone
+    nota: Otra presentación de producto que acabó siendo fecha.
