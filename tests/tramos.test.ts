@@ -7,6 +7,7 @@ import {
   porRegion,
   tramoDe,
   tramosDesdeCortes,
+  ventanasPara,
 } from '../src/domain/tramos';
 import { validarAtlas } from '../src/domain/validacion';
 import { atlasDePrueba } from './atlas-de-prueba';
@@ -95,5 +96,26 @@ describe('validación de tramos y regiones', () => {
     const a = atlasDePrueba() as unknown as { fichas: { region: string }[] };
     a.fichas[0].region = 'Atlántida';
     expect(validarAtlas(a).ok).toBe(false);
+  });
+});
+
+describe('ventanasPara', () => {
+  const atlas = { tramos: tramosDesdeCortes({ aproximados: [-3999, -2999, -2499, -999, -899], asimov: [-599, -549, 1700, 1725], propios: [1945, 1950] }) };
+
+  it('en tramos de medio siglo o menos son ±5, ±10 y ±25', () => {
+    expect(ventanasPara(atlas, -580)).toEqual([5, 10, 25]); // tramo de 50 años
+    expect(ventanasPara(atlas, 1710)).toEqual([5, 10, 25]); // tramo de 25 años
+    expect(ventanasPara(atlas, 1947)).toEqual([5, 10, 25]); // tramo de 5 años
+  });
+
+  it('crecen en proporción en los tramos más largos', () => {
+    expect(ventanasPara(atlas, -950)).toEqual([10, 20, 50]); // un siglo
+    expect(ventanasPara(atlas, -2700)).toEqual([50, 100, 250]); // medio milenio
+    expect(ventanasPara(atlas, -3500)).toEqual([100, 200, 500]); // un milenio
+  });
+
+  it('fuera de la división valen las ventanas base', () => {
+    expect(ventanasPara(atlas, -5000)).toEqual([5, 10, 25]);
+    expect(ventanasPara(atlas, 2100)).toEqual([5, 10, 25]);
   });
 });
