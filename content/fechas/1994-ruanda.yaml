@@ -29,21 +29,21 @@ lecturas:
     obra: "Leave None to Tell the Story: Genocide in Rwanda"
     ref: "Human Rights Watch, 1999"
     tesis: >-
-      Fueron asesinados al menos medio millón de tutsis, unas tres
-      cuartas partes de los que vivían en Ruanda. A las pocas horas del
-      atentado, el ejército eliminó a los dirigentes que se oponían al
-      Poder Hutu.
-    url: https://www.hrw.org/legacy/reports/1999/rwanda/
+      Una pequeña élite eligió el genocidio para conservar el poder y
+      usó el aparato del Estado para incitar o forzar a decenas de miles
+      de personas. En cien días murió más de medio millón, tres cuartas
+      partes de los tutsis de Ruanda.
+    url: https://www.hrw.org/report/1999/03/01/leave-none-tell-story/genocide-rwanda
     acceso: directo
   - tipo: historiografía
     autor: Scott Straus
     obra: "The Order of Genocide: Race, Power, and War in Rwanda"
     ref: "Cornell University Press, 2006; reseña de Martin Shaw"
     tesis: >-
-      Sin guerra no habría habido genocidio. La guerra dio la razón de
-      seguridad para matar, y el asesinato del presidente disparó la
-      inseguridad. Los ejecutores fueron en su mayoría campesinos
-      corrientes.
+      Sin guerra no habría habido genocidio: dio la razón de seguridad
+      para matar y creó la inseguridad en que se mató. Los ejecutores
+      eran en su mayoría campesinos corrientes, y los movió más el miedo
+      a otros hutus que el odio.
     url: https://martinshaw.org/2009/12/12/review-of-straus-the-order-of-genocide-in-world-politics-2007/
     acceso: indirecto
   - tipo: fuente
@@ -51,11 +51,11 @@ lecturas:
     obra: Informe de la investigación independiente sobre la actuación de la ONU en Ruanda
     ref: "1999"
     tesis: >-
-      La ONU y sus Estados miembros fallaron a Ruanda: ignoraron los
-      indicios de que se preparaba un genocidio y no actuaron cuando
-      empezó.
-    url: https://theweek.com/history/rwandas-killing-fields-genocide
-    acceso: indirecto
+      La ONU falló antes del genocidio y durante él, por falta de medios
+      y sobre todo de voluntad política. No atendió avisos como el del
+      informante de enero de 1994.
+    url: https://reliefweb.int/report/rwanda/report-independent-inquiry-actions-united-nations-during-1994-genocide-rwanda
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1994-mandela

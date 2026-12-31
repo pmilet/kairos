@@ -26,9 +26,8 @@ porQueEsFecha: >-
   judío o árabe. Pappé sostiene que los dirigentes sionistas sí se
   proponían desplazar a la mayoría de los árabes y habla de limpieza
   étnica. Karsh responde a ambos: culpa a los dirigentes palestinos y
-  árabes, que rechazaron la partición y dejaron sola a su gente. La
-  disputa no es solo académica: muchos palestinos siguen siendo hoy
-  refugiados.
+  árabes, a los que presenta como corruptos y extremistas. La disputa no
+  es solo académica: muchos palestinos siguen siendo hoy refugiados.
 lecturas:
   - tipo: fuente
     autor: Consejo del Pueblo, leída por David Ben-Gurión
@@ -45,29 +44,29 @@ lecturas:
     obra: The Birth of the Palestinian Refugee Problem Revisited
     ref: "Cambridge University Press, 2004; primera edición de 1988"
     tesis: >-
-      Hubo expulsiones y matanzas, pero no una política oficial de
-      traslado. El problema de los refugiados nació de la guerra, no de
-      un plan.
-    url: https://www.cambridge.org/core/books/birth-of-the-palestinian-refugee-problem-revisited/8AE72A6813CEA7DDDE8F9386313F0D97
+      La guerra, que empezaron los árabes palestinos tras rechazar la
+      partición, creó el problema de los refugiados, y no un designio
+      judío o árabe. Hubo expulsiones y matanzas, pero la idea previa
+      del «traslado» no llegó a ser una política sistemática.
+    url: https://www.cambridge.org/core/books/birth-of-the-palestinian-refugee-problem-revisited/conclusion/58780D641E46CFE10DEC479BEBB17734
     acceso: indirecto
   - tipo: historiografía
     autor: Ilan Pappé
     obra: The Ethnic Cleansing of Palestine
-    ref: "Oneworld, 2006"
+    ref: "Oneworld, 2006; adelantado en Journal of Palestine Studies, 36 (1)"
     tesis: >-
-      Los dirigentes sionistas se proponían desplazar a la mayor parte
-      de los árabes palestinos. Fue una limpieza étnica.
-    url: https://en.wikipedia.org/wiki/Causes_of_the_1948_Palestinian_exodus
+      La expulsión de más de 750.000 palestinos se preparó durante años,
+      con fichas de cada aldea y planes militares que culminan en el
+      plan Dalet. Propone hablar de limpieza étnica y no de guerra.
+    url: https://ore.exeter.ac.uk/repository/handle/10871/15208
     acceso: indirecto
   - tipo: historiografía
     autor: Efraim Karsh
     obra: Palestine Betrayed
     ref: "Yale University Press, 2010"
     tesis: >-
-      La responsabilidad es de los dirigentes palestinos y de los
-      Estados árabes, que no aceptaron soberanía judía en ninguna parte
-      del territorio. La sociedad árabe palestina empezó a hundirse
-      antes del fin del Mandato.
+      La responsabilidad es de una dirección árabe corrupta y extremista
+      que desde los años veinte quiso impedir el renacer nacional judío.
     url: https://yalebooks.yale.edu/9780300172348/palestine-betrayed
     acceso: indirecto
 relaciones:
