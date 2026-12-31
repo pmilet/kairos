@@ -1,0 +1,50 @@
+id: 2011-fukushima
+titulo: Terremoto de Tohoku y accidente de Fukushima
+rotulo: Fukushima
+fecha: { año: 2011, mes: 3, dia: 11, precision: dia }
+lugar: { nombre: Central nuclear de Fukushima Daiichi, lat: 37.42, lon: 141.03 }
+region: Japón
+quePaso: >-
+  A las 14:46, un terremoto de magnitud 9,0 sacude el nordeste de Japón.
+  El tsunami que lo sigue arrasa la costa y deja sin refrigeración la
+  central de Fukushima Daiichi: varios reactores se funden y se libera
+  radiactividad. Entre el terremoto, el tsunami y el accidente mueren
+  casi veinte mil personas, la inmensa mayoría por el tsunami.
+porQueEsFecha: >-
+  Un día y dos desastres, y la memoria los separa. En Japón la fecha se
+  dice «3.11» y nombra los tres golpes; fuera, el nombre de Fukushima se
+  quedó con el día. La disputa es cuánto hubo de natural. La comisión
+  del Parlamento concluyó que el accidente fue obra humana: pudo y debió
+  preverse, y Gobierno, reguladores y eléctrica aplazaron medidas que
+  conocían. Su presidente habló de un desastre «hecho en Japón»: una
+  explicación por la cultura que no señala a ninguna organización en
+  concreto. Samuels cierra el otro flanco: el día
+  que debía cambiarlo todo cambió poco, porque cada cual lo usó para
+  reafirmar lo que ya pensaba.
+lecturas:
+  - tipo: fuente
+    autor: Comisión Independiente de Investigación del Accidente Nuclear de Fukushima
+    obra: Informe oficial a la Dieta de Japón, resumen ejecutivo
+    ref: "Presidida por Kiyoshi Kurokawa, julio de 2012"
+    tesis: >-
+      Fue un desastre provocado por el hombre. La central estaba en
+      condiciones vulnerables y los responsables pospusieron
+      deliberadamente decisiones que pudieron evitarlo.
+    url: https://www.csn.es/documents/10182/136297/Resumen%20ejecutivo
+  - tipo: historiografía
+    autor: Richard J. Samuels
+    obra: "3.11: Disaster and Change in Japan"
+    ref: "Cornell University Press, 2013; reseña en Pacific Affairs"
+    tesis: >-
+      Lejos de abrir oportunidades, el desastre amplificó la política
+      de siempre y reforzó el statu quo. Casi nadie se movió de sus
+      posiciones previas.
+    url: https://pacificaffairs.ubc.ca/book-reviews/3-11-disaster-and-change-in-japan-by-richard-j-samuels
+relaciones:
+  - tipo: contexto
+    id: 1986-chernobil
+    nota: El otro gran accidente nuclear civil.
+  - tipo: contexto
+    id: 2004-tsunami
+  - tipo: contexto
+    id: 1945-hiroshima
