@@ -13,6 +13,7 @@ describe('interpretarAño', () => {
     [' 751 ', 751],
     ['751 d. C.', 751],
     ['44 a. C.', -43],
+    ['18000 a. C.', -17999],
     ['44 a.C.', -43],
     ['44 ac', -43],
     ['44 BC', -43],
@@ -23,7 +24,7 @@ describe('interpretarAño', () => {
     expect(interpretarAño(texto)).toBe(esperado);
   });
 
-  it.each(['', 'abc', '751x', '0 a. C.', '-5 a. C.', '12345', '7.5'])('rechaza «%s»', (texto) => {
+  it.each(['', 'abc', '751x', '0 a. C.', '-5 a. C.', '12345', '30000 a. C.', '7.5'])('rechaza «%s»', (texto) => {
     expect(interpretarAño(texto)).toBeNull();
   });
 });

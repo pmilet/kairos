@@ -1,5 +1,4 @@
 # Eventos de contexto de finales del siglo XVIII. Wikipedia es fuente provisional.
-- { id: 1776-eeuu, fecha: { año: 1776, mes: 7, dia: 4, precision: dia }, titulo: "Declaración de Independencia de los Estados Unidos", region: América del Norte, lat: 39.95, lon: -75.15, fuente: "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence" }
 - { id: 1789-bastilla, fecha: { año: 1789, mes: 7, dia: 14, precision: dia }, titulo: "Toma de la Bastilla", region: Europa, lat: 48.85, lon: 2.37, fuente: "https://en.wikipedia.org/wiki/Storming_of_the_Bastille" }
 - { id: 1791-saint-domingue, fecha: { año: 1791, mes: 8, precision: mes }, titulo: "Insurrección de los esclavos de Saint-Domingue", region: Caribe, lat: 19.76, lon: -72.2, fuente: "https://en.wikipedia.org/wiki/Haitian_Revolution" }
 - { id: 1793-luis-xvi, fecha: { año: 1793, mes: 1, dia: 21, precision: dia }, titulo: "Ejecución de Luis XVI", region: Europa, lat: 48.87, lon: 2.32, fuente: "https://en.wikipedia.org/wiki/Execution_of_Louis_XVI" }

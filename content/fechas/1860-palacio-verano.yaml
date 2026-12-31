@@ -1,0 +1,52 @@
+id: 1860-palacio-verano
+titulo: "Tropas británicas y francesas saquean y queman el Palacio de Verano"
+rotulo: "Palacio de Verano"
+fecha: { año: 1860, mes: 10, dia: 18, precision: dia }
+lugar: { nombre: "Yuanmingyuan, Pekín", lat: 40.008, lon: 116.298 }
+region: China
+quePaso: >-
+  Al final de la segunda guerra del Opio, un ejército anglofrancés llega
+  a Pekín y saquea durante días el Yuanmingyuan, el conjunto de jardines
+  y palacios del emperador. El 18 de octubre lord Elgin manda
+  incendiarlo, en represalia por la tortura y muerte de varios
+  prisioneros. Arde durante días. China firma el tratado que le imponen.
+porQueEsFecha: >-
+  Pocas fechas pesan tanto en China y se conocen tan poco en Europa.
+  Ringmar se pregunta cómo pudieron hacerlo quienes decían llevar la
+  civilización, y responde que no fue un arrebato: Elgin quería un golpe
+  que acabase con la pretensión del emperador de estar por encima de los
+  demás reyes. Hugo lo vio enseguida: dos bandidos, escribió, uno
+  llamado Francia y el otro Inglaterra. Las ruinas se conservan hoy como
+  lección de patriotismo, símbolo del «siglo de humillación» que el
+  Partido Comunista dice haber cerrado. Y las piezas robadas siguen
+  saliendo a subasta: cada venta vuelve a abrir la fecha.
+lecturas:
+  - tipo: fuente
+    autor: "Victor Hugo"
+    obra: "Carta al capitán Butler"
+    ref: "25 de noviembre de 1861; en Actes et paroles"
+    tesis: >-
+      Dos bandidos entraron en una maravilla del mundo, uno saqueó y el
+      otro incendió. Espera que un día Francia devuelva el botín.
+    url: https://fr.wikisource.org/wiki/Actes_et_paroles/Pendant_l’exil/1861
+    acceso: directo
+  - tipo: historiografía
+    autor: "Erik Ringmar"
+    obra: "Liberal Barbarism: The European Destruction of the Palace of the Emperor of China"
+    ref: "Palgrave Macmillan, 2013"
+    tesis: >-
+      El incendio fue una actuación calculada para sobrecoger a los
+      chinos e imponerles el modo europeo de tratarse entre Estados.
+    url: https://lucris.lub.lu.se/ws/files/5852516/4612601.pdf
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1839-opio-humen
+  - tipo: causa
+    id: 1842-nankin
+  - tipo: contexto
+    id: 1850-taiping
+    nota: "La guerra civil que desangraba al Imperio a la vez."
+  - tipo: consecuencia
+    id: 1900-boxers
+    nota: "Los ejércitos extranjeros vuelven a Pekín."

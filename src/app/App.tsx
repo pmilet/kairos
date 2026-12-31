@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { entidadesVigentes, fichasDe, sincronia } from '../domain/consultas';
-import { eraDe, etiquetaAño, numeroDeAño } from '../domain/fechas';
+import { eraDe, etiquetaAño, interpretarAño, numeroDeAño } from '../domain/fechas';
 import { etiquetaTramo, tramoDe, ventanasPara, type NivelVentana } from '../domain/tramos';
 import { atlas } from './atlas';
 import { Buscador } from './Buscador';
@@ -20,8 +20,8 @@ const AÑO_INICIAL = 751;
 
 /** El año viaja en el hash (#y751, #y-43) para poder guardar y compartir la consulta. */
 function añoDelHash(): number | null {
-  const m = window.location.hash.match(/^#y(-?\d{1,4})$/);
-  return m ? Number(m[1]) : null;
+  const m = window.location.hash.match(/^#y(-?\d{1,5})$/);
+  return m ? interpretarAño(m[1]) : null;
 }
 
 export function App() {

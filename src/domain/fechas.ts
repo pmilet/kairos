@@ -10,23 +10,31 @@ export const ETIQUETA_PRECISION: Record<Precision, string> = {
   circa: 'aproximada',
 };
 
+/** Años que se pueden consultar: desde donde empieza el primer tramo. */
+const AÑO_MINIMO = -19999;
+const AÑO_MAXIMO = 9999;
+
 /**
  * Interpreta lo que se escribe en el buscador y devuelve el año astronómico.
  * «751» → 751 · «44 a. C.» → -43 · «-43» → -43. Devuelve null si no es un año.
  */
 export function interpretarAño(texto: string): number | null {
   const limpio = texto.trim().toLowerCase().replace(/\s+/g, ' ');
-  const m = limpio.match(/^(-?\d{1,4})\s*(a\.? ?c\.?|ac|bc|bce|d\.? ?c\.?|dc|ad|ce)?$/);
+  const m = limpio.match(/^(-?\d{1,5})\s*(a\.? ?c\.?|ac|bc|bce|d\.? ?c\.?|dc|ad|ce)?$/);
   if (!m) return null;
   const n = parseInt(m[1], 10);
   const era = m[2] ?? '';
   const antesDeCristo = /^(a|bc)/.test(era);
   if (antesDeCristo) {
     if (n <= 0) return null;
-    return 1 - n;
+    return enRango(1 - n);
   }
   if (era && n <= 0) return null;
-  return n;
+  return enRango(n);
+}
+
+function enRango(año: number): number | null {
+  return año >= AÑO_MINIMO && año <= AÑO_MAXIMO ? año : null;
 }
 
 export function eraDe(año: number): 'a. C.' | 'd. C.' {

@@ -1,0 +1,57 @@
+id: 1270-san-luis
+titulo: "Muere Luis IX de Francia ante Túnez"
+rotulo: "Muere san Luis"
+fecha: { año: 1270, mes: 8, dia: 25, precision: dia }
+lugar: { nombre: "Cartago, Túnez", lat: 36.853, lon: 10.323 }
+region: África
+quePaso: >-
+  Luis IX desembarca en julio cerca de Túnez al frente de una nueva
+  cruzada. El calor y el agua mala extienden la disentería por el
+  campamento. Muere uno de sus hijos y, el 25 de agosto, muere él. Su
+  hermano Carlos de Anjou negocia la retirada. Los huesos del rey
+  vuelven a Francia por Italia, seguidos por multitudes.
+porQueEsFecha: >-
+  Es el fracaso de una cruzada y el éxito de un santo. Nadie sabe bien
+  por qué fue a Túnez, tan lejos de Jerusalén: se ha hablado de la
+  esperanza de convertir al emir o de los intereses de su hermano. La
+  canonización llegó en 1297, y la dinastía tuvo su santo. Gaposchkin
+  muestra que hubo varios: el rey de los frailes, el de los monjes, el
+  de la corte y el cruzado sufriente de Joinville. Le Goff llegó a
+  preguntarse si san Luis existió, tan construido está el personaje, y
+  contestó que sí, gracias a Joinville. Túnez también lo reclamó: allí
+  circuló la leyenda de que se había convertido al islam.
+lecturas:
+  - tipo: fuente
+    autor: "Jean de Joinville"
+    obra: "Vida de san Luis"
+    ref: "1309"
+    tesis: >-
+      Amigo y testigo, se negó a ir a Túnez: quienes aconsejaron el
+      viaje, dice, cometieron pecado mortal.
+  - tipo: historiografía
+    autor: "M. Cecilia Gaposchkin"
+    obra: "The Making of Saint Louis: Kingship, Sanctity, and Crusade in the Later Middle Ages"
+    ref: "Cornell University Press, 2008; reseña de John W. Baldwin en Speculum"
+    tesis: >-
+      Su santidad se construyó de manera distinta en cada ambiente: la
+      corte, los cistercienses, los franciscanos.
+    url: https://doi.org/10.1017/s0038713400208385
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Jacques Le Goff"
+    obra: "Saint Louis"
+    ref: "Gallimard, 1996"
+    tesis: >-
+      Se puede llegar al individuo, pero solo después de atravesar los
+      modelos con los que lo contaron.
+relaciones:
+  - tipo: causa
+    id: 1187-hattin
+    nota: "La pérdida de Jerusalén."
+  - tipo: contexto
+    id: 1260-ain-jalut
+    nota: "Los mamelucos acaban de frenar a los mongoles."
+  - tipo: contexto
+    id: 1099-jerusalen
+  - tipo: contexto
+    id: 1270-dinastia-salomonica

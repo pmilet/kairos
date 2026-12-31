@@ -1,0 +1,55 @@
+id: 800-carlomagno
+titulo: "Carlomagno, coronado emperador en Roma"
+rotulo: "Carlomagno"
+fecha: { año: 800, mes: 12, dia: 25, precision: dia }
+lugar: { nombre: "San Pedro, Roma", lat: 41.902, lon: 12.454 }
+region: Europa
+quePaso: >-
+  En la misa de Navidad, en la basílica de San Pedro, el papa León III
+  pone una corona a Carlos, rey de los francos y de los lombardos, y los
+  presentes lo aclaman como emperador de los romanos. Un año antes el
+  papa había huido de Roma, atacado por sus enemigos, y Carlos lo había
+  devuelto a su sede.
+porQueEsFecha: >-
+  Había un emperador romano, pero en Constantinopla, y en ese momento
+  era una mujer, Irene. La coronación crea otro en Occidente. Eginardo
+  escribe que Carlos no habría entrado en la iglesia de haber sabido lo
+  que tramaba el papa, y llevamos doce siglos discutiendo esa frase:
+  ¿sorpresa, fingimiento o disgusto por deberle la corona a León?
+  Mayr-Harting busca la razón lejos de Roma, en Sajonia: el título
+  imperial le servía para gobernar a un pueblo recién sometido que no
+  quería ser regido por un rey franco. El llamado «padre de Europa» es
+  invención posterior; el premio que lleva su nombre se concede desde
+  1950.
+lecturas:
+  - tipo: fuente
+    autor: "Eginardo"
+    obra: "Vida de Carlomagno, 28"
+    ref: "Hacia 830"
+    tesis: >-
+      El título le disgustó tanto al principio que dijo que no habría
+      entrado en la iglesia si hubiera conocido el plan del papa.
+    url: https://en.wikisource.org/wiki/Vita_Karoli_Magni
+    acceso: directo
+  - tipo: historiografía
+    autor: "Henry Mayr-Harting"
+    obra: "Charlemagne, the Saxons, and the Imperial Coronation of 800"
+    ref: "English Historical Review, 111, 1996"
+    tesis: >-
+      La coronación respondía sobre todo a la necesidad de dar una
+      autoridad aceptable a los sajones.
+    url: https://doi.org/10.1093/ehr/cxi.444.1113
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 751-pipino-rey
+    nota: "Su padre había tomado la corona medio siglo antes."
+  - tipo: causa
+    id: 768-carlomagno
+  - tipo: consecuencia
+    id: 843-verdun
+  - tipo: consecuencia
+    id: 962-oton
+  - tipo: contexto
+    id: 1804-coronacion
+    nota: "Napoleón se coronó con él en la memoria."

@@ -1,0 +1,67 @@
+id: 1000-ano-mil
+titulo: "El año mil"
+rotulo: "El año mil"
+fecha: { año: 1000, precision: año }
+lugar: { nombre: "Cluny", lat: 46.434, lon: 4.659 }
+region: Europa
+quePaso: >-
+  No ocurrió nada en especial. Casi nadie en Europa sabía en qué año
+  vivía, y los calendarios no empezaban el mismo día en todas partes.
+  Unas décadas después un monje borgoñón, Raúl Glaber, escribe sobre
+  prodigios, hambres y herejías en torno al milenio y cuenta que el
+  mundo se cubrió luego de un blanco manto de iglesias.
+porQueEsFecha: >-
+  La fecha la hicieron sus historiadores. El siglo XIX, con Michelet a
+  la cabeza, imaginó pueblos enteros aterrados ante el fin del mundo.
+  Gouguenheim y Barthélemy lo consideran un mito, armado con unas pocas
+  frases de Glaber; Landes responde que el silencio también es un dato:
+  los clérigos, siguiendo a san Agustín, tenían motivos para callar unas
+  expectativas que condenaban. Detrás hay otra disputa, la de si hacia
+  el año mil cambió la sociedad de golpe, con el auge de los señores y
+  los castillos, o si la ruptura es un efecto de los documentos. La
+  pregunta que queda es qué miedos propios proyectamos al contar los
+  suyos.
+lecturas:
+  - tipo: fuente
+    autor: "Raúl Glaber"
+    obra: "Historias"
+    ref: "Hacia 1030–1047"
+    tesis: >-
+      Se multiplican los signos alrededor del milenio. Pasado este, la
+      tierra se sacude lo viejo y se viste de iglesias.
+  - tipo: historiografía
+    autor: "Dominique Barthélemy"
+    obra: "Miracles de l'an mil"
+    ref: "Armand Colin; reseña en La Vie des idées"
+    tesis: >-
+      Ni terrores ni anarquía. La violencia de los señores tenía reglas
+      y se ha dramatizado en exceso.
+    url: https://laviedesidees.fr/Dominique-Barthelemy-Miracles-de-l-an-mil
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Sylvain Gouguenheim"
+    obra: "Les fausses terreurs de l'an mil"
+    ref: "Picard, 1999"
+    tesis: >-
+      El pánico del año mil no existió: es una construcción posterior.
+  - tipo: historiografía
+    autor: "Richard Landes"
+    obra: "The Fear of an Apocalyptic Year 1000: Augustinian Historiography, Medieval and Modern"
+    ref: "Speculum, 2000; reeditado por Oxford University Press, 2003"
+    tesis: >-
+      Hubo expectativas apocalípticas, y las fuentes las disimulan. Los
+      historiadores modernos han heredado ese silencio.
+    url: https://doi.org/10.1093/acprof:oso/9780195161625.003.0013
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 525-anno-domini
+    nota: "Sin la era cristiana no hay año mil."
+  - tipo: contexto
+    id: 1000-lanse-aux-meadows
+    nota: "Ese mismo año, los nórdicos en Terranova."
+  - tipo: contexto
+    id: 960-song
+  - tipo: contexto
+    id: 1492-anno-7000
+    nota: "Otra fecha para el fin del mundo."

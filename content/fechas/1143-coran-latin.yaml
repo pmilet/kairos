@@ -1,0 +1,60 @@
+id: 1143-coran-latin
+titulo: "Se termina la primera traducción latina del Corán"
+rotulo: "Corán en latín"
+fecha: { año: 1143, precision: año }
+notaFecha: >-
+  El encargo es de 1142 y la traducción se acabó en 1143. El lugar es
+  aproximado.
+lugar: { nombre: "Valle del Ebro", lat: 42.06, lon: -1.61 }
+region: Iberia
+quePaso: >-
+  Pedro el Venerable, abad de Cluny, ha viajado a la península ibérica y
+  ha pagado a un equipo de traductores para que viertan al latín textos
+  sobre el islam. Roberto de Ketton, un inglés que estudiaba astronomía
+  árabe, traduce el Corán. El resultado se titula «Ley del falso profeta
+  Mahoma».
+porQueEsFecha: >-
+  Se traduce para refutar. Pedro lo dice sin rodeos: quiere conocer la
+  doctrina para combatirla con palabras y no con armas, en plena época
+  de cruzadas. Durante mucho tiempo la versión de Roberto tuvo mala
+  fama, por parafrasear en vez de traducir. Burman la ha leído de otro
+  modo: muchas de sus libertades vienen de haber consultado a los
+  comentaristas musulmanes, y quien hace eso intenta entender. El texto
+  se copió durante siglos, se imprimió en Basilea en 1543 y fue la base
+  de otras versiones europeas. Hostilidad y curiosidad caben en el mismo
+  libro.
+lecturas:
+  - tipo: fuente
+    autor: "Pedro el Venerable"
+    obra: "Contra la secta de los sarracenos"
+    ref: "Hacia 1155"
+    tesis: >-
+      Se acerca a los musulmanes no con armas, sino con palabras; no con
+      odio, sino con amor. Y para convencerlos de su error.
+  - tipo: historiografía
+    autor: "Thomas E. Burman"
+    obra: "Tafsīr and Translation: Traditional Arabic Qurʾān Exegesis and the Latin Qurʾāns of Robert of Ketton and Mark of Toledo"
+    ref: "Speculum, 73, 1998"
+    tesis: >-
+      La paráfrasis de Roberto incorpora la exégesis musulmana. No es
+      descuido, es una forma de lectura.
+    url: https://doi.org/10.2307/2887495
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Thomas E. Burman"
+    obra: "Reading the Qur'ān in Latin Christendom, 1140–1560"
+    ref: "University of Pennsylvania Press, 2007"
+    tesis: >-
+      Los lectores latinos del Corán combinaron la polémica con un
+      interés filológico real.
+    url: https://doi.org/10.9783/9780812200225
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1085-toledo
+    nota: "La conquista de Toledo abrió las bibliotecas en árabe."
+  - tipo: contexto
+    id: 1099-jerusalen
+  - tipo: contexto
+    id: 830-casa-sabiduria
+    nota: "Otra empresa de traducción, al árabe."

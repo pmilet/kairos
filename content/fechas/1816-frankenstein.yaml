@@ -1,0 +1,52 @@
+id: 1816-frankenstein
+titulo: "Mary Shelley imagina a Frankenstein junto al lago Lemán"
+rotulo: "Frankenstein"
+fecha: { año: 1816, mes: 6, precision: mes }
+lugar: { nombre: "Villa Diodati, Cologny", lat: 46.22, lon: 6.183 }
+region: Europa
+quePaso: >-
+  Un verano frío y lluvioso retiene en casa, cerca de Ginebra, a lord
+  Byron, su médico John Polidori, Percy Shelley y Mary Godwin, que tiene
+  dieciocho años y firmará Mary Shelley. Byron propone que cada uno
+  escriba una historia de fantasmas. La de Mary será Frankenstein,
+  publicada sin nombre de autora el 1 de enero de 1818.
+porQueEsFecha: >-
+  No llovía por casualidad. El año anterior había estallado en Indonesia
+  el Tambora, y el polvo en la atmósfera dejó sin verano a buena parte
+  del hemisferio norte: malas cosechas, hambre y vagabundos por los
+  caminos. D’Arcy Wood reúne esos hilos, de Sumbawa al lago Lemán, como
+  una sola crisis climática que sus víctimas no podían ver entera. La
+  novela la escribió una adolescente que ya había perdido a una hija, y
+  el subtítulo apunta a la época: el moderno Prometeo. El relato de
+  aquella noche lo contó ella misma quince años más tarde, en el prólogo
+  de 1831, y conviene leerlo sabiendo que también es literatura.
+lecturas:
+  - tipo: fuente
+    autor: "Mary Shelley"
+    obra: "Frankenstein, introducción a la edición de 1831"
+    ref: "1831"
+    tesis: >-
+      Fue un verano húmedo que los encerraba en casa. La idea le vino en
+      un duermevela: un estudiante arrodillado junto a lo que había
+      armado.
+    url: https://en.wikisource.org/wiki/Frankenstein,_or_the_Modern_Prometheus_(Revised_Edition,_1831)
+    acceso: directo
+  - tipo: historiografía
+    autor: "Gillen D’Arcy Wood"
+    obra: "Tambora: The Eruption That Changed the World"
+    ref: "Princeton University Press, 2014"
+    tesis: >-
+      La erupción provocó tres años de crisis climática mundial. La
+      literatura de aquel verano es uno de sus testimonios.
+    url: https://doi.org/10.1515/9780691283982
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1815-tambora
+    nota: "El volcán que apagó el verano."
+  - tipo: contexto
+    id: 1769-watt
+    nota: "La época que confía en sus máquinas."
+  - tipo: contexto
+    id: 2022-chatgpt
+    nota: "Criaturas que preguntan por su creador."

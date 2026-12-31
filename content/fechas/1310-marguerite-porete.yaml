@@ -1,0 +1,48 @@
+id: 1310-marguerite-porete
+titulo: "Marguerite Porete, quemada en París por su libro"
+rotulo: "Marguerite Porete"
+fecha: { año: 1310, mes: 6, dia: 1, precision: dia }
+lugar: { nombre: "Place de Grève, París", lat: 48.857, lon: 2.351 }
+region: Europa
+quePaso: >-
+  Marguerite Porete, una beguina de Hainaut, ha escrito en francés un
+  libro sobre el amor a Dios, El espejo de las almas simples. Un obispo
+  lo había hecho quemar y le había prohibido difundirlo; ella siguió.
+  Presa en París, se niega durante más de un año a responder al
+  inquisidor. Es condenada el 31 de mayo como hereje relapsa y quemada
+  al día siguiente.
+porQueEsFecha: >-
+  Su silencio la condenó y su libro la sobrevivió. El Espejo siguió
+  copiándose sin nombre de autora, traducido al latín, al inglés y al
+  italiano, y lo leyeron monjes que no sospechaban su origen; solo en
+  1946 Romana Guarnieri le devolvió la firma. Field explica por qué
+  justo entonces: el inquisidor, Guillermo de París, era el confesor de
+  Felipe IV y dirigía a la vez el proceso contra los templarios, así que
+  la corona necesitaba demostrar su celo. Suele presentarse a Marguerite
+  como la primera mística cristiana quemada por un libro. Aquel libro
+  decía que el alma que ama del todo ya no necesita a la Iglesia como
+  intermediaria.
+lecturas:
+  - tipo: fuente
+    autor: "Marguerite Porete"
+    obra: "El espejo de las almas simples"
+    ref: "Hacia 1290"
+    tesis: >-
+      El alma anonadada en el amor ya no busca a Dios por medio de
+      obras, sermones ni sacramentos.
+  - tipo: historiografía
+    autor: "Sean L. Field"
+    obra: "The Beguine, the Angel, and the Inquisitor: The Trials of Marguerite Porete and Guiard of Cressonessart"
+    ref: "University of Notre Dame Press, 2012"
+    tesis: >-
+      El proceso se entiende dentro de la política de Felipe IV y a la
+      vez que el de los templarios.
+    url: https://muse.jhu.edu/book/13576
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 1429-orleans
+    nota: "Juana de Arco será quemada en 1431."
+  - tipo: contrapunto
+    id: 1517-lutero
+    nota: "Leer a Dios sin intermediarios, dos siglos después."

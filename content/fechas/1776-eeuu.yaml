@@ -1,0 +1,58 @@
+id: 1776-eeuu
+titulo: "Declaración de Independencia de los Estados Unidos"
+rotulo: "Declaración 1776"
+fecha: { año: 1776, mes: 7, dia: 4, precision: dia }
+lugar: { nombre: "Filadelfia", lat: 39.949, lon: -75.15 }
+region: América del Norte
+quePaso: >-
+  Reunido en Filadelfia, el Congreso de las trece colonias británicas
+  aprueba el texto que Thomas Jefferson ha redactado para explicar al
+  mundo por qué se separan de Jorge III. La independencia se había
+  votado dos días antes. La guerra, empezada en 1775, durará hasta 1783.
+porQueEsFecha: >-
+  Lo que hoy se cita es la segunda frase, la de los hombres creados
+  iguales. En 1776 importaba más la última, la que proclama Estados
+  libres con derecho a hacer la guerra y firmar alianzas. Armitage la
+  lee así: el texto inauguró un género, y más de cien declaraciones
+  posteriores, de Haití a Vietnam, copiaron su manera de nacer ante los
+  demás. Quienes la firmaban, en buena parte, poseían esclavos. En 1852
+  Frederick Douglass preguntó qué era para un esclavo el 4 de julio, y
+  desde entonces la frase de la igualdad ha funcionado como una deuda
+  que unos y otros vuelven a presentar al cobro. Las naciones indígenas
+  aparecen en el texto solo como enemigas.
+lecturas:
+  - tipo: fuente
+    autor: "Congreso Continental"
+    obra: "Declaración de Independencia"
+    ref: "4 de julio de 1776"
+    tesis: >-
+      Los gobiernos nacen del consentimiento de los gobernados, que
+      pueden cambiarlos cuando destruyen sus derechos.
+    url: https://en.wikisource.org/wiki/United_States_Declaration_of_Independence
+    acceso: directo
+  - tipo: historiografía
+    autor: "David Armitage"
+    obra: "The Declaration of Independence’s Influence Around the World"
+    ref: "National Constitution Center"
+    tesis: >-
+      Su efecto en el mundo fue otro que en casa: dio la fórmula para
+      que un pueblo se presentase como Estado.
+    url: https://constitutioncenter.org/declaration/essays/the-declaration-of-independences-influence-around-the-world
+    acceso: directo
+  - tipo: fuente
+    autor: "Frederick Douglass"
+    obra: "¿Qué es para el esclavo el Cuatro de Julio?"
+    ref: "Discurso, 5 de julio de 1852"
+    tesis: >-
+      Es el día que más le recuerda la injusticia de la que es víctima.
+      Aun así, los principios de la Declaración pueden salvarse.
+relaciones:
+  - tipo: causa
+    id: 1773-motin-te
+  - tipo: consecuencia
+    id: 1789-bastilla
+  - tipo: consecuencia
+    id: 1804-haiti
+    nota: "La segunda independencia de América, hecha por los esclavizados."
+  - tipo: contrapunto
+    id: 1865-juneteenth

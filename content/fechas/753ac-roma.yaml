@@ -1,0 +1,58 @@
+id: 753ac-roma
+titulo: "Fundación de Roma, según la tradición"
+rotulo: "Fundación de Roma"
+fecha: { año: -752, mes: 4, dia: 21, precision: dia }
+notaFecha: >-
+  Es la fecha de Varrón. En la Antigüedad se manejaron otras.
+lugar: { nombre: "Palatino, Roma", lat: 41.889, lon: 12.487 }
+region: Europa
+quePaso: >-
+  Según el relato que fijaron los propios romanos, Rómulo traza el surco
+  de la nueva ciudad en el Palatino y mata a su hermano Remo, que lo ha
+  saltado. La arqueología cuenta otra cosa: aldeas en las colinas desde
+  siglos antes, que se van uniendo hasta formar una ciudad.
+porQueEsFecha: >-
+  Tiene día, mes y año, y no ocurrió. La fecha es un cálculo del erudito
+  Varrón en el siglo I a. C., uno entre varios que circulaban, y sirvió
+  para contar los años de la ciudad. Feeney muestra lo que había en
+  juego: colocar el origen de Roma era colocarla en el tiempo de los
+  griegos, del lado del mito o del de la historia. En 1988 Carandini
+  desenterró en el Palatino un muro de hacia 730 a. C. y defendió que
+  detrás de la leyenda hay un fundador real; Wiseman y otros lo
+  rechazan. Roma sigue celebrando su cumpleaños cada 21 de abril.
+lecturas:
+  - tipo: fuente
+    autor: "Tito Livio"
+    obra: "Desde la fundación de la ciudad, libro I"
+    ref: "Siglo I a. C."
+    tesis: >-
+      Cuenta la leyenda de Rómulo y Remo y avisa de que ni la confirma
+      ni la refuta: es propia de los poetas.
+    url: https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_1
+    acceso: directo
+  - tipo: historiografía
+    autor: "Denis Feeney"
+    obra: "Caesar's Calendar: Ancient Time and the Beginnings of History"
+    ref: "University of California Press, 2007; reseña de T. P. Wiseman en London Review of Books"
+    tesis: >-
+      Fechar la fundación fue una operación cultural: insertar a Roma en
+      la cronología griega y decidir dónde acaba el mito.
+    url: https://www.lrb.co.uk/v29/n20/tp-wiseman/when-demigods-walked-the-earth
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Andrea Carandini"
+    obra: "Excavaciones del Palatino"
+    ref: "Debate recogido por Archaeology, 2007"
+    tesis: >-
+      El muro y los edificios del siglo VIII a. C. prueban una fundación
+      planificada, y la leyenda conserva un núcleo histórico.
+    url: https://archive.archaeology.org/0707/abstracts/rome.html
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 776ac-juegos-olimpicos
+    nota: "La otra gran fecha desde la que se contaban los años."
+  - tipo: consecuencia
+    id: 509ac-republica-romana
+  - tipo: contexto
+    id: 814ac-cartago

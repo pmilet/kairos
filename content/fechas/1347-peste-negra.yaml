@@ -1,0 +1,63 @@
+id: 1347-peste-negra
+titulo: "La peste negra entra en Europa por los puertos de Sicilia"
+rotulo: "Peste negra"
+fecha: { año: 1347, mes: 10, precision: mes }
+lugar: { nombre: "Mesina", lat: 38.19, lon: 15.55 }
+region: Europa
+quePaso: >-
+  En otoño llegan a Mesina unas galeras genovesas que vienen del mar
+  Negro con enfermos a bordo. En pocos meses la peste está en Italia,
+  Francia y la península ibérica; en pocos años, en casi toda Europa, el
+  norte de África y Oriente Próximo. Muere entre un tercio y más de la
+  mitad de la población europea.
+porQueEsFecha: >-
+  Durante siglos se contó como un hecho europeo que empieza en un
+  puerto. La genética ha movido el principio. Green sostiene, con
+  genomas y crónicas, que la bacteria se había extendido ya en el siglo
+  XIII con los ejércitos mongoles, y que los brotes del XIV salieron de
+  focos locales. Spyrou y su equipo han encontrado el antepasado de la
+  cepa en tumbas de 1338 y 1339 junto al lago Issyk-Kul, en Kirguistán,
+  y sitúan el origen en el siglo XIV. No es lo mismo, y el debate sigue
+  abierto. La enfermedad mató sin preguntar; las matanzas de judíos,
+  acusados de envenenar los pozos, las decidieron los vecinos.
+lecturas:
+  - tipo: fuente
+    autor: "Giovanni Boccaccio"
+    obra: "Decamerón, introducción"
+    ref: "Hacia 1350"
+    tesis: >-
+      El miedo deshizo los lazos: el hermano abandonaba al hermano, y
+      hasta los padres a los hijos.
+    url: https://en.wikisource.org/wiki/The_Decameron
+    acceso: directo
+  - tipo: historiografía
+    autor: "Monica H. Green"
+    obra: "The Four Black Deaths"
+    ref: "American Historical Review, 125 (5), 2020"
+    tesis: >-
+      La peste se dispersó en el siglo XIII con la expansión mongola. Lo
+      que se vio en 1347 fue el desbordamiento de focos ya instalados.
+    url: https://doi.org/10.1093/ahr/rhaa511
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Maria A. Spyrou y otros"
+    obra: "The source of the Black Death in fourteenth-century central Eurasia"
+    ref: "Nature, 2022"
+    tesis: >-
+      Dos genomas de 1338–1339 hallados en Kirguistán son el antepasado
+      común de las cepas de la pandemia, que nació en Eurasia central en
+      ese siglo.
+    url: https://doi.org/10.1038/s41586-022-04800-3
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1206-gengis-kan
+    nota: "La unidad mongola conectó Asia y Europa."
+  - tipo: contexto
+    id: 541-peste-justiniano
+    nota: "La primera pandemia de peste."
+  - tipo: contexto
+    id: 1377-muqaddima
+    nota: "Ibn Jaldún perdió en ella a sus padres."
+  - tipo: contexto
+    id: 2020-pandemia

@@ -1,5 +1,8 @@
 # Escalera de fechas, antes de 600 a. C.: cuatro o más por tramo. Wikipedia es fuente provisional.
 # Años astronómicos (3100 a. C. = -3099). Casi todas son fechas arqueológicas o tradicionales, y van como aproximadas.
+- { id: 18000ac-xianrendong, fecha: { año: -17999, precision: circa }, titulo: "Vasijas de barro en la cueva de Xianren, entre las más antiguas que se conocen", region: China, lat: 28.74, lon: 117.17, fuente: "https://en.wikipedia.org/wiki/Xianren_Cave" }
+- { id: 13000ac-natufiense, fecha: { año: -12999, precision: circa }, titulo: "Cultura natufiense: aldeas estables antes de la agricultura", region: Oriente Próximo, lat: 33.09, lon: 35.58, fuente: "https://en.wikipedia.org/wiki/Natufian_culture" }
+- { id: 12500ac-monte-verde, fecha: { año: -12499, precision: circa }, titulo: "Campamento de Monte Verde, en el sur de Chile", region: América del Sur, lat: -41.5, lon: -73.2, fuente: "https://en.wikipedia.org/wiki/Monte_Verde" }
 - { id: 9800ac-tell-qaramel, fecha: { año: -9799, precision: circa }, titulo: "Torres circulares de piedra en Tell Qaramel, las más antiguas que se conocen", region: Oriente Próximo, lat: 36.38, lon: 37.27, fuente: "https://en.wikipedia.org/wiki/Tell_Qaramel" }
 - { id: 9500ac-nanzhuangtou, fecha: { año: -9499, precision: circa }, titulo: "Cerámica temprana en Nanzhuangtou, en el norte de China", region: China, lat: 39.1, lon: 115.65, fuente: "https://en.wikipedia.org/wiki/Nanzhuangtou" }
 - { id: 9500ac-luzia, fecha: { año: -9499, precision: circa }, titulo: "Vive Luzia, uno de los esqueletos humanos más antiguos de América", region: América del Sur, lat: -19.62, lon: -44.04, fuente: "https://en.wikipedia.org/wiki/Luzia_Woman" }
@@ -54,7 +57,6 @@
 - { id: 1600ac-lapita, fecha: { año: -1599, precision: circa }, titulo: "Los lapita empiezan a poblar las islas de Melanesia", region: Oceanía, lat: -5.5, lon: 150.0, fuente: "https://en.wikipedia.org/wiki/Lapita_culture" }
 - { id: 1500ac-rigveda, fecha: { año: -1499, precision: circa }, titulo: "Se componen los himnos más antiguos del Rigveda", region: Asia del Sur, lat: 31.0, lon: 74.0, fuente: "https://en.wikipedia.org/wiki/Rigveda" }
 - { id: 1400ac-san-lorenzo, fecha: { año: -1399, precision: circa }, titulo: "San Lorenzo, primer gran centro olmeca", region: Mesoamérica, lat: 17.76, lon: -94.76, fuente: "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán" }
-- { id: 1346ac-amarna, fecha: { año: -1345, precision: año }, titulo: "Akenatón funda Ajetatón (Amarna)", region: África, lat: 27.65, lon: 30.9, fuente: "https://en.wikipedia.org/wiki/Amarna" }
 - { id: 1250ac-huesos-oraculares, fecha: { año: -1249, precision: circa }, titulo: "Huesos oraculares de los Shang: la escritura china más antigua", region: China, lat: 36.12, lon: 114.31, fuente: "https://en.wikipedia.org/wiki/Oracle_bone" }
 - { id: 1208ac-estela-merenptah, fecha: { año: -1207, precision: año }, titulo: "Estela de Merenptah: primera mención de Israel fuera de la Biblia", region: África, lat: 25.72, lon: 32.6, fuente: "https://en.wikipedia.org/wiki/Kingdom_of_Israel_(united_monarchy)" }
 - { id: 1200ac-colapso-bronce, fecha: { año: -1199, precision: circa }, titulo: "Colapso de la Edad del Bronce en el Mediterráneo oriental", region: Oriente Próximo, lat: 35.6, lon: 35.78, fuente: "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse" }
@@ -69,7 +71,6 @@
 - { id: 841ac-regencia-gonghe, fecha: { año: -840, precision: año }, titulo: "Regencia Gonghe: el primer año de la historia china con fecha segura", region: China, lat: 34.3, lon: 108.7, fuente: "https://en.wikipedia.org/wiki/Gonghe_Regency" }
 - { id: 814ac-cartago, fecha: { año: -813, precision: circa }, titulo: "Fenicios de Tiro fundan Cartago", region: África, lat: 36.85, lon: 10.32, fuente: "https://en.wikipedia.org/wiki/Ancient_Carthage" }
 - { id: 771ac-zhou-occidental, fecha: { año: -770, precision: año }, titulo: "Cae la capital de los Zhou occidentales", region: China, lat: 34.3, lon: 108.7, fuente: "https://en.wikipedia.org/wiki/Western_Zhou" }
-- { id: 753ac-roma, fecha: { año: -752, precision: circa }, titulo: "Fundación de Roma, según la fecha tradicional", region: Europa, lat: 41.89, lon: 12.485, fuente: "https://en.wikipedia.org/wiki/Founding_of_Rome" }
 - { id: 744ac-dinastia-xxv, fecha: { año: -743, precision: circa }, titulo: "Los reyes de Kush reinan en Egipto: dinastía XXV", region: África, lat: 18.53, lon: 31.83, fuente: "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt" }
 - { id: 685ac-huan-de-qi, fecha: { año: -684, precision: año }, titulo: "El duque Huan sube al trono de Qi, primera potencia hegemónica de China", region: China, lat: 36.87, lon: 118.34, fuente: "https://en.wikipedia.org/wiki/Duke_Huan_of_Qi" }
 - { id: 664ac-psametico, fecha: { año: -663, precision: año }, titulo: "Psamético I funda la dinastía XXVI, saíta", region: África, lat: 30.96, lon: 30.77, fuente: "https://en.wikipedia.org/wiki/Psamtik_I" }

@@ -1,0 +1,58 @@
+id: 221ac-qin
+titulo: "Qin unifica China y su rey se proclama Primer Emperador"
+rotulo: "Primer Emperador"
+fecha: { año: -220, precision: año }
+lugar: { nombre: "Xianyang", lat: 34.33, lon: 108.71 }
+region: China
+quePaso: >-
+  El reino de Qin vence al último de sus rivales, Qi, y pone fin a dos
+  siglos y medio de reinos combatientes. Su rey, Ying Zheng, inventa
+  para sí un título nuevo, huangdi, y pasa a llamarse Primer Emperador.
+  Divide el territorio en circunscripciones con funcionarios nombrados
+  por él y unifica la escritura, los pesos y las medidas.
+porQueEsFecha: >-
+  La dinastía duró quince años y el imperio, con interrupciones, más de
+  dos mil. Casi todo lo que se sabía de ella venía de un solo autor,
+  Sima Qian, que escribía un siglo después para la dinastía que la había
+  derribado: de ahí el tirano que quema libros y entierra vivos a los
+  letrados. Las tablillas de bambú halladas en Shuihudi en 1975 han
+  cambiado las fuentes, y Pines lleva años pidiendo que cambie también
+  el retrato: menos ruptura bárbara y más continuidad con lo anterior y
+  lo posterior. El juicio nunca ha sido inocente. Mao se comparó con él,
+  y para bien.
+lecturas:
+  - tipo: fuente
+    autor: "Sima Qian"
+    obra: "Memorias históricas, anales del Primer Emperador"
+    ref: "Hacia 100 a. C."
+    tesis: >-
+      Fue cruel y desmedido, y por eso su dinastía cayó tan pronto.
+  - tipo: historiografía
+    autor: "Yuri Pines"
+    obra: "Reseña sobre la historia de Qin"
+    ref: "Bulletin of the Jao Tsung-I Academy of Sinology, 1, 2014"
+    tesis: >-
+      La historia de Qin se ha escrito casi solo con Sima Qian, cuya
+      fiabilidad en este punto es discutible. Los textos excavados
+      obligan a revisarla.
+    url: https://jas.hkbu.edu.hk/content/dam/jas-assets/publications/bulletin-of-the-jao-tsung-i-academy-of-sinology/inaugural-issue-april-2014/18.pdf
+    acceso: directo
+  - tipo: historiografía
+    autor: "Yuri Pines y otros (eds.)"
+    obra: "Birth of an Empire: The State of Qin Revisited"
+    ref: "University of California Press, 2014"
+    tesis: >-
+      Qin ha sido un enigma, ensalzado por unos y denigrado por muchos.
+      Los hallazgos recientes permiten estudiarlo por sí mismo.
+    url: https://en.asia.huji.ac.il/node/3135636
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 256ac-fin-zhou
+  - tipo: causa
+    id: 359ac-shang-yang
+  - tipo: consecuencia
+    id: 202ac-han
+  - tipo: contexto
+    id: 1911-wuchang
+    nota: "El final del imperio que empieza aquí."

@@ -1,0 +1,58 @@
+id: 1886-primero-de-mayo
+titulo: "Huelga del 1 de mayo y bomba de Haymarket en Chicago"
+rotulo: "1 de mayo"
+fecha: { año: 1886, mes: 5, dia: 1, precision: dia }
+notaFecha: >-
+  La serie de Boucheron trata el 1 de mayo sin fijar un año. Kairos usa
+  1886, el de la huelga que lo originó.
+lugar: { nombre: "Haymarket, Chicago", lat: 41.885, lon: -87.644 }
+region: América del Norte
+quePaso: >-
+  El 1 de mayo cientos de miles de trabajadores de Estados Unidos paran
+  para exigir la jornada de ocho horas. El día 4, en Chicago, alguien
+  lanza una bomba contra la policía que disuelve un mitin en la plaza
+  Haymarket. Mueren siete policías y al menos cuatro civiles. Ocho
+  anarquistas son condenados sin que se pruebe quién la tiró, y cuatro
+  son ahorcados.
+porQueEsFecha: >-
+  La fiesta del trabajo no nace de una victoria, sino de una huelga
+  reprimida y de un congreso. En 1889, en París, la Internacional
+  socialista convocó para el 1 de mayo siguiente una manifestación por
+  las ocho horas, la fecha que ya había elegido el sindicato
+  estadounidense. Era para una sola vez. Hobsbawm subraya que nadie
+  previó el éxito: más que una tradición inventada, fue una que hizo
+  erupción, y los trabajadores la convirtieron en fiesta. Después cada
+  poder quiso la suya: la Unión Soviética, el nazismo en 1933, la
+  Iglesia con san José Obrero en 1955. El país de Haymarket la celebra
+  en septiembre.
+lecturas:
+  - tipo: fuente
+    autor: "Rosa Luxemburg"
+    obra: "¿Cuáles son los orígenes del Primero de Mayo?"
+    ref: "1894; en el archivo del Primero de Mayo de marxists.org"
+    tesis: >-
+      La idea de una fiesta obrera para lograr las ocho horas nació en
+      Australia. Mientras dure la lucha, el 1 de mayo será su expresión
+      anual.
+    url: https://www.marxists.org/subject/mayday/
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Eric Hobsbawm"
+    obra: "Birth of a Holiday: The First of May"
+    ref: "1990"
+    tesis: >-
+      Quienes lo convocaron pensaban en un acto único. La participación
+      popular lo transformó en rito.
+    url: https://libcom.org/article/birth-holiday-first-may-eric-hobsbawm
+    acceso: directo
+relaciones:
+  - tipo: contexto
+    id: 1871-comuna
+    nota: "El recuerdo que tenían los socialistas de 1889."
+  - tipo: contexto
+    id: 1769-watt
+  - tipo: consecuencia
+    id: 1917-revolucion-octubre
+  - tipo: contexto
+    id: 1819-peterloo
+    nota: "Otro mitin obrero acabado en muertos."
