@@ -1,0 +1,58 @@
+id: 1868-meiji
+titulo: Restauración Meiji
+rotulo: Meiji
+fecha: { año: 1868, mes: 1, dia: 3, precision: dia }
+lugar: { nombre: Palacio Imperial de Kioto, lat: 35.025, lon: 135.762 }
+region: Japón
+quePaso: >-
+  Una alianza encabezada por los dominios de Satsuma y Chōshū toma el
+  palacio de Kioto y proclama restaurado el gobierno del emperador. El
+  shogun Tokugawa Yoshinobu había presentado su renuncia en noviembre. En
+  abril el nuevo gobierno publica el Juramento de la Carta, y en verano
+  cae Edo.
+porQueEsFecha: >-
+  El nombre ya es una lectura: «ishin» se ha traducido como restauración,
+  renovación y revolución. Sus dirigentes no apelaron a un filósofo, como
+  los revolucionarios americanos, sino al pasado japonés: el antiguo
+  gobierno de los reyes. El 3 de enero fue un golpe de palacio, rápido y
+  en buena parte pacífico; lo revolucionario vino en los veinte años
+  siguientes. Por eso Grunow sitúa el peso de la fecha en el «espíritu de
+  1868» más que en el hecho. Y recuerda cómo el 150 aniversario se contó
+  como historia de éxito, dejando fuera a los ainus y el trabajo forzado.
+lecturas:
+  - tipo: fuente
+    autor: Gobierno Meiji
+    obra: Juramento de la Carta
+    ref: "Abril de 1868"
+    tesis: >-
+      Enuncia en términos generales los fines del nuevo gobierno. Da por
+      terminado el gobierno exclusivo del shogunato y apunta a una
+      participación más amplia.
+    url: https://courses.lumenlearning.com/suny-worldhistory/chapter/27-2-4-the-meiji-restoration
+  - tipo: historiografía
+    autor: Robert Hellyer y Harald Fuess
+    obra: "The Meiji Restoration: Japan as a Global Nation"
+    ref: "Cambridge University Press, 2020, introducción"
+    tesis: >-
+      La Restauración empezó casi en privado, dentro del palacio, y sus
+      autores miraron al pasado japonés. Los historiadores discutieron
+      después si era comparable a la Revolución francesa.
+    url: https://assets.cambridge.org/97811087/45475/excerpt/9781108745475_excerpt.pdf
+  - tipo: historiografía
+    autor: Tristan Grunow
+    obra: Japan's Meiji Restoration
+    ref: "Origins, Ohio State University, enero de 2023"
+    tesis: >-
+      El hecho de 1868 fue poco notable; lo decisivo fueron las dos
+      décadas siguientes. Las conmemoraciones oficiales de 2018 usaron
+      ese pasado para fines del presente.
+    url: https://origins.osu.edu/read/japans-meiji-restoration
+relaciones:
+  - tipo: causa
+    id: 1853-perry
+    nota: Quince años después de los barcos negros.
+  - tipo: consecuencia
+    id: 1889-constitucion-meiji
+  - tipo: consecuencia
+    id: 1895-shimonoseki
+    nota: En una generación Japón derrota a China.

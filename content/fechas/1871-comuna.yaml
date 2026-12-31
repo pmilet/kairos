@@ -1,0 +1,64 @@
+id: 1871-comuna
+titulo: Comuna de París
+rotulo: Comuna de París
+fecha: { año: 1871, mes: 3, dia: 18, precision: dia }
+notaFecha: >-
+  El 18 de marzo es el día del levantamiento. La Comuna dura hasta la
+  última semana de mayo.
+lugar: { nombre: "Montmartre, París", lat: 48.8867, lon: 2.3431 }
+region: Europa
+quePaso: >-
+  Con Francia derrotada por Prusia y París recién salida del asedio, el
+  gobierno de Thiers envía tropas a retirar los cañones de la Guardia
+  Nacional. La ciudad se levanta y el gobierno se retira a Versalles.
+  París se gobierna a sí misma durante algo más de dos meses, hasta que
+  el ejército la toma en la Semana Sangrienta.
+porQueEsFecha: >-
+  Marx la escribió casi en directo como la primera revolución de la clase
+  obrera; Engels la llamó después dictadura del proletariado, y Lenin,
+  Mao y Castro la leyeron así. Ese mito fue buena parte de lo que la
+  Comuna legó al movimiento obrero. Tombs la devuelve a su siglo: un movimiento de obreros
+  cualificados, más republicano y patriota que de clase, nacido del
+  asedio y de la guerra. La represión sería el último gran episodio de
+  una violencia política francesa abierta en 1789. La fecha mira a los
+  dos lados: última revolución del XIX para unos, primera del XX para
+  otros.
+lecturas:
+  - tipo: fuente
+    autor: Karl Marx
+    obra: La guerra civil en Francia
+    ref: "Manifiesto de la Asociación Internacional de los Trabajadores, 30 de mayo de 1871"
+    tesis: >-
+      La Comuna fue el gobierno de la clase obrera, la única capaz ya de
+      iniciativa social. Fue Thiers quien abrió la guerra civil al
+      enviar tropas contra París.
+    url: https://www.marxists.org/francais/ait/1871/05/km18710530c.htm
+  - tipo: historiografía
+    autor: Robert Tombs
+    obra: The Paris Commune 1871
+    ref: "Longman, 1999; reseña de Bertrand Guest, La Vie des idées, 11 de marzo de 2015"
+    tesis: >-
+      Ni turba de saqueadores ni puros combatientes de la libertad. Sus
+      raíces están en el París de Haussmann, la tradición de 1789 y el
+      asedio. Revisa a la baja las muertes de la represión sin restarle
+      gravedad.
+    url: https://laviedesidees.fr/La-Commune-loin-des-mythes
+  - tipo: historiografía
+    autor: Jacques Rougerie
+    obra: "La Commune: 1871"
+    ref: "1988"
+    tesis: >-
+      Frente a quienes discutían si fue socialismo revolucionario o un
+      movimiento de artesanos, la explica como una amalgama de las dos
+      cosas.
+    url: https://en.wikipedia.org/wiki/Historiography_of_the_Paris_Commune
+relaciones:
+  - tipo: causa
+    id: 1871-imperio-aleman
+    nota: Dos meses antes, con París sitiada, se proclama el Imperio alemán en Versalles.
+  - tipo: contexto
+    id: 1848-revoluciones
+    nota: París ya se había levantado en 1830 y en 1848.
+  - tipo: consecuencia
+    id: 1917-revolucion-octubre
+    nota: Lenin la tomó como precedente.

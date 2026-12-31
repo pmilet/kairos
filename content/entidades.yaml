@@ -186,3 +186,6 @@
 - { nombre: "Segundo Imperio francés", desde: 1852, hasta: 1870, mapa: ["France"] }
 - { nombre: "Tercera República francesa", desde: 1870, hasta: 1940, mapa: ["France"] }
 - { nombre: "Cuarta República francesa", desde: 1946, hasta: 1958, mapa: ["France"] }
+# Estados que nacen en las fichas de 1860–1880.
+- { nombre: "Imperio del Japón", desde: 1868, hasta: 1947, mapa: ["Imperial Japan", "Empire of Japan"] }
+- { nombre: "Imperio alemán", desde: 1871, hasta: 1918, mapa: ["Germany", "German Empire", "North German Confederation"] }
