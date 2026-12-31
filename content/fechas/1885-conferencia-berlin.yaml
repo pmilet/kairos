@@ -1,0 +1,60 @@
+id: 1885-conferencia-berlin
+titulo: Acta General de la Conferencia de Berlín
+rotulo: Acta de Berlín
+fecha: { año: 1885, mes: 2, dia: 26, precision: dia }
+notaFecha: La conferencia se había abierto el 15 de noviembre de 1884.
+lugar: { nombre: Berlín, lat: 52.52, lon: 13.4 }
+region: Europa
+quePaso: >-
+  Los representantes de catorce Estados cierran en Berlín, tras más de
+  tres meses de conferencia convocada por Bismarck, un acta que declara libres el comercio y la
+  navegación en las cuencas del Congo y del Níger y fija la regla de la
+  ocupación efectiva. Al margen, se reconoce el Congo como propiedad del
+  rey Leopoldo II. Ningún africano se sienta a la mesa.
+porQueEsFecha: >-
+  Se recuerda como el día en que Europa se repartió África; Nyerere
+  hablaba de naciones artificiales trazadas en Berlín. Pero la
+  conferencia no empezó la carrera, que ya estaba en marcha, ni repartió
+  el continente: las únicas fronteras que fijó fueron las del Congo, y la
+  presencia europea sobre el terreno era todavía escasa. Van Beurden la
+  trata por eso como emblema de una época más que como hito, y recuerda
+  que en la cuenca del Congo aquel fue un día cualquiera. Craven añade
+  una paradoja: para los juristas es un símbolo poderoso; los
+  historiadores han dudado a menudo de su importancia.
+lecturas:
+  - tipo: fuente
+    autor: Potencias reunidas en Berlín
+    obra: Acta General de la Conferencia de Berlín sobre África Occidental
+    ref: "26 de febrero de 1885; Archivo Político del Ministerio de Exteriores alemán"
+    tesis: >-
+      Libertad de comercio y de navegación en el Congo y su cuenca. Los
+      artículos 34 y 35 establecen que una posesión en la costa solo vale
+      si se ocupa de hecho y se notifica a las demás potencias.
+    url: https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414
+  - tipo: historiografía
+    autor: Sarah Van Beurden
+    obra: "1885: A European Colonial Dream and an African Nightmare"
+    ref: "Origins, Ohio State University, julio de 2025"
+    tesis: >-
+      La conferencia no formalizó el reparto: lo hizo posible al ordenar
+      la rivalidad entre potencias. Su lenguaje jurídico esconde una
+      historia violenta, la del Estado Libre del Congo.
+    url: https://origins.osu.edu/index.php/read/1885-colonial-dream-african-nightmare
+  - tipo: historiografía
+    autor: Matthew Craven
+    obra: "Between law and history: the Berlin Conference of 1884-1885 and the logic of free trade"
+    ref: "London Review of International Law, 2015"
+    tesis: >-
+      El acta pesa mucho en los relatos del derecho internacional y poco
+      en los de los historiadores. Propone releerla desde la lógica del
+      libre comercio.
+    url: https://soas-repository.worktribe.com/OutputFile/431744
+relaciones:
+  - tipo: contexto
+    id: 1882-egipto
+    nota: La carrera ya había empezado.
+  - tipo: contrapunto
+    id: 1896-adua
+    nota: La excepción, once años después.
+  - tipo: consecuencia
+    id: 1904-herero

@@ -189,3 +189,7 @@
 # Estados que nacen en las fichas de 1860–1880.
 - { nombre: "Imperio del Japón", desde: 1868, hasta: 1947, mapa: ["Imperial Japan", "Empire of Japan"] }
 - { nombre: "Imperio alemán", desde: 1871, hasta: 1918, mapa: ["Germany", "German Empire", "North German Confederation"] }
+# Estados de las fichas de 1880–1900.
+- { nombre: "España de la Restauración", desde: 1874, hasta: 1931, mapa: ["Spain"] }
+- { nombre: "Imperio del Brasil", desde: 1822, hasta: 1889, mapa: ["Kingdom of Brazil"] }
+- { nombre: "Reino de Italia", desde: 1861, hasta: 1946, mapa: ["Italy", "Kingdom of Italy"] }
