@@ -1,7 +1,6 @@
 # Escalera de fechas, 600 a. C.–500: cuatro o más por tramo. Wikipedia es fuente provisional.
 # Años astronómicos (490 a. C. = -489). Como mucho la mitad de las fechas de un tramo caen en Europa e Iberia.
 - { id: 594ac-solon, fecha: { año: -593, precision: año }, titulo: "Solón reforma las leyes de Atenas", region: Europa, lat: 37.97, lon: 23.72, fuente: "https://en.wikipedia.org/wiki/Solon" }
-- { id: 587ac-jerusalen, fecha: { año: -586, precision: año }, titulo: "Nabucodonosor II destruye Jerusalén: empieza el exilio en Babilonia", region: Oriente Próximo, lat: 31.778, lon: 35.23, fuente: "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)" }
 - { id: 585ac-eclipse-tales, fecha: { año: -584, mes: 5, dia: 28, precision: dia }, titulo: "Eclipse de Tales: un eclipse de sol detiene la batalla entre medos y lidios", region: Oriente Próximo, lat: 39.9, lon: 34.0, fuente: "https://en.wikipedia.org/wiki/Eclipse_of_Thales" }
 - { id: 551ac-confucio, fecha: { año: -550, precision: circa }, titulo: "Nace Confucio", region: China, lat: 35.6, lon: 117.0, fuente: "https://en.wikipedia.org/wiki/Confucius" }
 - { id: 525ac-pelusio, fecha: { año: -524, precision: año }, titulo: "Batalla de Pelusio: Cambises conquista Egipto", region: África, lat: 31.04, lon: 32.55, fuente: "https://en.wikipedia.org/wiki/Battle_of_Pelusium" }
@@ -37,7 +36,6 @@
 - { id: 187ac-shunga, fecha: { año: -186, precision: circa }, titulo: "Pushyamitra derroca a los maurya y funda el Imperio shunga", region: Asia del Sur, lat: 25.61, lon: 85.14, fuente: "https://en.wikipedia.org/wiki/Shunga_Empire" }
 - { id: 168ac-pidna, fecha: { año: -167, precision: año }, titulo: "Batalla de Pidna: Roma acaba con el reino de Macedonia", region: Europa, lat: 40.37, lon: 22.58, fuente: "https://en.wikipedia.org/wiki/Battle_of_Pydna" }
 - { id: 167ac-macabeos, fecha: { año: -166, precision: año }, titulo: "Empieza la revuelta de los macabeos contra los seléucidas", region: Oriente Próximo, lat: 31.9, lon: 35.0, fuente: "https://en.wikipedia.org/wiki/Maccabean_Revolt" }
-- { id: 146ac-cartago, fecha: { año: -145, precision: año }, titulo: "Roma destruye Cartago", region: África, lat: 36.85, lon: 10.32, fuente: "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)" }
 - { id: 141ac-emperador-wu, fecha: { año: -140, precision: año }, titulo: "El emperador Wu sube al trono Han", region: China, lat: 34.3, lon: 108.9, fuente: "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han" }
 - { id: 138ac-zhang-qian, fecha: { año: -137, precision: circa }, titulo: "Zhang Qian parte hacia Asia central como enviado del emperador Wu", region: Asia central, lat: 40.0, lon: 68.0, fuente: "https://en.wikipedia.org/wiki/Zhang_Qian" }
 - { id: 133ac-numancia, fecha: { año: -132, precision: año }, titulo: "Escipión Emiliano rinde Numancia", region: Iberia, lat: 41.81, lon: -2.44, fuente: "https://en.wikipedia.org/wiki/Siege_of_Numantia" }
@@ -62,7 +60,6 @@
 - { id: 97-gan-ying, fecha: { año: 97, precision: año }, titulo: "Ban Chao envía a Gan Ying hacia Roma; llega hasta el «mar occidental»", region: Asia central, lat: 39.47, lon: 75.99, fuente: "https://en.wikipedia.org/wiki/Gan_Ying" }
 - { id: 117-trajano, fecha: { año: 117, precision: año }, titulo: "Muere Trajano, con el Imperio romano en su máxima extensión", region: Europa, lat: 41.895, lon: 12.485, fuente: "https://en.wikipedia.org/wiki/Trajan" }
 - { id: 127-kanishka, fecha: { año: 127, precision: circa }, titulo: "Kanishka sube al trono kushán", region: Asia del Sur, lat: 34.0, lon: 71.5, fuente: "https://en.wikipedia.org/wiki/Kanishka" }
-- { id: 132-bar-kojba, fecha: { año: 132, precision: año }, titulo: "Empieza la revuelta de Bar Kojba", region: Oriente Próximo, lat: 31.73, lon: 35.13, fuente: "https://en.wikipedia.org/wiki/Bar_Kokhba_Revolt" }
 - { id: 150-almagesto, fecha: { año: 150, precision: circa }, titulo: "Ptolomeo escribe el Almagesto", region: África, lat: 31.2, lon: 29.92, fuente: "https://en.wikipedia.org/wiki/Almagest" }
 - { id: 165-peste-antonina, fecha: { año: 165, precision: año }, titulo: "Empieza la peste antonina en el Imperio romano", region: Europa, lat: 41.89, lon: 12.49, fuente: "https://en.wikipedia.org/wiki/Antonine_Plague" }
 - { id: 184-turbantes-amarillos, fecha: { año: 184, precision: año }, titulo: "Rebelión de los Turbantes Amarillos contra los Han", region: China, lat: 36.6, lon: 114.5, fuente: "https://en.wikipedia.org/wiki/Yellow_Turban_Rebellion" }
@@ -81,7 +78,6 @@
 - { id: 330-constantinopla, fecha: { año: 330, precision: año }, titulo: "Constantinopla, nueva capital del Imperio romano", region: Bizancio, lat: 41.008, lon: 28.98, fuente: "https://en.wikipedia.org/wiki/Constantinople" }
 - { id: 330-ezana, fecha: { año: 330, precision: circa }, titulo: "El rey Ezana de Aksum adopta el cristianismo", region: África, lat: 14.13, lon: 38.72, fuente: "https://en.wikipedia.org/wiki/Ezana_of_Axum" }
 - { id: 372-budismo-corea, fecha: { año: 372, precision: circa }, titulo: "El budismo llega a Goguryeo, según la tradición", region: Corea, lat: 41.1, lon: 126.2, fuente: "https://en.wikipedia.org/wiki/Korean_Buddhism" }
-- { id: 378-siyaj-kak, fecha: { año: 378, mes: 1, precision: mes }, titulo: "Siyaj Kʼakʼ llega a Tikal: Teotihuacan interviene en el mundo maya", region: Mesoamérica, lat: 17.22, lon: -89.62, fuente: "https://en.wikipedia.org/wiki/Siyaj_Kʼakʼ" }
 - { id: 378-adrianopolis, fecha: { año: 378, mes: 8, dia: 9, precision: dia }, titulo: "Batalla de Adrianópolis: los godos derrotan y matan al emperador Valente", region: Bizancio, lat: 41.68, lon: 26.56, fuente: "https://en.wikipedia.org/wiki/Battle_of_Adrianople" }
 - { id: 380-tesalonica, fecha: { año: 380, mes: 2, dia: 27, precision: dia }, titulo: "Edicto de Tesalónica: el cristianismo niceno, religión del Imperio", region: Bizancio, lat: 40.64, lon: 22.94, fuente: "https://en.wikipedia.org/wiki/Edict_of_Thessalonica" }
 - { id: 383-rio-fei, fecha: { año: 383, precision: año }, titulo: "Batalla del río Fei: los Jin orientales frenan a los Qin anteriores", region: China, lat: 32.6, lon: 116.8, fuente: "https://en.wikipedia.org/wiki/Battle_of_Fei_River" }

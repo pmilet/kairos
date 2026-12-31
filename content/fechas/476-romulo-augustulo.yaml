@@ -1,0 +1,61 @@
+id: 476-romulo-augustulo
+titulo: "El último emperador de Occidente"
+rotulo: "Rómulo Augústulo"
+fecha: { año: 476, mes: 9, dia: 4, precision: dia }
+lugar: { nombre: "Rávena", lat: 44.42, lon: 12.2 }
+region: Europa
+quePaso: >-
+  Odoacro, jefe de las tropas bárbaras al servicio de Roma en Italia,
+  depone al joven Rómulo Augústulo y no nombra sucesor. Devuelve las
+  insignias a Constantinopla y gobierna como rey.
+porQueEsFecha: >-
+  Los manuales cierran aquí la Antigüedad, y casi nadie lo notó
+  entonces. Otro emperador, Julio Nepote, siguió siendo el legítimo
+  hasta 480; el Senado se reunía y el derecho no cambió. Watts señala
+  quién puso la fecha: Marcelino Comes, en Constantinopla y hacia la
+  década de 510, cuando interesaba decir que Occidente se había perdido
+  y había que recuperarlo. Ward-Perkins avisa del exceso contrario. Que
+  el día sea dudoso no quiere decir que no pasara nada: la caída fue
+  violenta y el nivel de vida se hundió. Está en discusión qué terminó,
+  y para quién.
+lecturas:
+  - tipo: fuente
+    autor: "Marcelino Comes"
+    obra: "Crónica"
+    ref: "Década de 510 y siguientes; comentada por Edward Watts"
+    tesis: >-
+      Es el primero que escribe que con Rómulo pereció el Imperio de
+      Occidente.
+    url: https://www.yahoo.com/news/rome-didnt-fall-think-did-201806205.html
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Edward J. Watts"
+    obra: "Rome Didn’t Fall When You Think It Did"
+    ref: "TIME, 6 de octubre de 2021"
+    tesis: >-
+      476 es un punto de inflexión fabricado después. Sirvió para
+      justificar las guerras de Justiniano en Italia, que hicieron más
+      daño que Odoacro.
+    url: https://www.yahoo.com/news/rome-didnt-fall-think-did-201806205.html
+    acceso: directo
+  - tipo: historiografía
+    autor: "Bryan Ward-Perkins"
+    obra: "The Fall of Rome and the End of Civilization"
+    ref: "Oxford University Press, 2005; reseña en BMCR"
+    tesis: >-
+      La caída fue real y violenta. La cerámica, los edificios y el
+      comercio muestran un derrumbe del bienestar material.
+    url: https://bmcr.brynmawr.edu/2005/2005.07.69
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 410-saqueo-roma
+  - tipo: causa
+    id: 439-vandalos-cartago
+    nota: "Occidente pierde África y su grano."
+  - tipo: consecuencia
+    id: 800-carlomagno
+    nota: "Occidente vuelve a tener emperador."
+  - tipo: contrapunto
+    id: 1453-constantinopla
+    nota: "El otro final de Roma."

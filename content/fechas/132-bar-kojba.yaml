@@ -1,0 +1,69 @@
+id: 132-bar-kojba
+titulo: "Revuelta de Bar Kojba"
+rotulo: "Bar Kojba"
+fecha: { año: 132, precision: año }
+lugar: { nombre: "Betar, Judea", lat: 31.73, lon: 35.136 }
+region: Oriente Próximo
+quePaso: >-
+  Judea se levanta contra Adriano bajo el mando de Simón bar Kosiba, a
+  quien sus partidarios llaman Bar Kojba, «hijo de la estrella». Acuña
+  moneda y gobierna unos tres años. Roma trae a su mejor general desde
+  Britania. Betar cae en 135.
+porQueEsFecha: >-
+  Dion Casio habla de 580.000 muertos en combate y de 985 aldeas
+  arrasadas, y dice que Judea quedó casi desierta. Las cifras se
+  discuten, pero Eck muestra desde la parte romana que el imperio se
+  tomó la guerra muy en serio. El jefe pasó siglos entre la leyenda y el
+  reproche. En los años sesenta aparecieron en el desierto cartas suyas,
+  con su nombre real. En Israel ha sido héroe nacional y también
+  advertencia: Harkabi vio en él el ejemplo de una guerra sin cálculo
+  que acaba en catástrofe, y otros, la prueba de que valía la pena
+  resistir.
+lecturas:
+  - tipo: fuente
+    autor: "Dion Casio"
+    obra: "Historia romana, libro LXIX"
+    ref: "Siglo III; resumen bizantino"
+    tesis: >-
+      La causa fue la colonia que Adriano fundó sobre Jerusalén, con un
+      templo a Júpiter. Da las cifras de la destrucción y añade que
+      murieron muchos romanos.
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html
+    acceso: directo
+  - tipo: historiografía
+    autor: "Werner Eck"
+    obra: "The Bar Kokhba Revolt: The Roman Point of View"
+    ref: "Journal of Roman Studies 89, 1999"
+    tesis: >-
+      Las inscripciones romanas confirman la gravedad de la guerra. Las
+      fuentes no exageraron la amenaza.
+    url: https://doi.org/10.2307/300735
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Yehoshafat Harkabi"
+    obra: "Crítica del «síndrome de Bar Kojba»"
+    ref: "Finales de los años setenta; resumida por Dore Gold"
+    tesis: >-
+      Fue un desastre nacional causado por una política sin realismo, y
+      celebrarlo es peligroso.
+    url: https://jcfa.org/article/the-bar-kochba-debate/
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Dore Gold"
+    obra: "The Bar Kochba Debate"
+    ref: "Jerusalem Center for Public Affairs, 2013"
+    tesis: >-
+      Defiende al Bar Kojba héroe frente a Harkabi. El autor es
+      diplomático y fue asesor de Netanyahu: es una lectura política del
+      presente.
+    url: https://jcfa.org/article/the-bar-kochba-debate/
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 70-templo-jerusalen
+    nota: "La primera guerra contra Roma."
+  - tipo: contexto
+    id: 117-trajano
+  - tipo: contrapunto
+    id: 167ac-macabeos
+    nota: "La revuelta que sí triunfó."

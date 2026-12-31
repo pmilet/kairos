@@ -1,0 +1,64 @@
+id: 814ac-cartago
+titulo: "Fundación de Cartago, según la tradición"
+rotulo: "Nace Cartago"
+fecha: { año: -813, precision: circa }
+notaFecha: >-
+  Es la fecha de Timeo. Justino da otra, hacia 825 a. C.
+lugar: { nombre: "Cartago", lat: 36.853, lon: 10.323 }
+region: África
+quePaso: >-
+  Colonos fenicios de Tiro fundan en la costa de la actual Túnez una
+  «ciudad nueva»: eso significa Cartago. La leyenda pone al frente a la
+  princesa Elisa, la Dido de los romanos, que huye de su hermano
+  Pigmalión.
+porQueEsFecha: >-
+  Es una fecha de otros. La da Timeo, un griego de Sicilia que escribe
+  unos quinientos años después, y no hay versión cartaginesa que la
+  confirme. Durante mucho tiempo la arqueología pareció desmentirla,
+  porque lo más antiguo que salía era posterior. En los años noventa el
+  radiocarbono llevó los primeros restos al último cuarto del siglo IX
+  a. C., muy cerca de Timeo. El personaje es otra cuestión: que la fecha
+  sea razonable no convierte a Dido en histórica. Virgilio la enamoró
+  después de Eneas y dio así un origen legendario a las guerras con
+  Roma.
+lecturas:
+  - tipo: fuente
+    autor: "Timeo de Tauromenio"
+    obra: "Historias (obra perdida)"
+    ref: "Siglo III a. C.; citado en Livius"
+    tesis: >-
+      Pone la fundación en 814 u 813 a. C. Justino, mucho después, da
+      825.
+    url: https://www.livius.org/place/carthage/
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Jona Lendering"
+    obra: "Carthage"
+    ref: "Livius.org"
+    tesis: >-
+      Las excavaciones daban fechas más recientes que la tradición. Las
+      dataciones por radiocarbono de los años noventa las acercaron al
+      siglo IX a. C.
+    url: https://www.livius.org/place/carthage/
+    acceso: directo
+  - tipo: historiografía
+    autor: "World History Encyclopedia"
+    obra: "Dido"
+    ref: "Artículo de referencia"
+    tesis: >-
+      Timeo es el primero que cuenta la historia. Lo que hoy se conoce
+      de Dido viene sobre todo de Virgilio.
+    url: https://www.worldhistory.org/Dido/
+    acceso: directo
+relaciones:
+  - tipo: contexto
+    id: 753ac-roma
+    nota: "Timeo hacía a las dos ciudades de la misma edad."
+  - tipo: contexto
+    id: 776ac-juegos-olimpicos
+    nota: "La fecha se cuenta desde la primera olimpiada."
+  - tipo: consecuencia
+    id: 264ac-guerra-punica
+  - tipo: contrapunto
+    id: 146ac-cartago
+    nota: "La destrucción."

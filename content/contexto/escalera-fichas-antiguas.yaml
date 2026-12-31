@@ -1,0 +1,6 @@
+- { id: 609ac-megido, fecha: { año: -608, precision: año }, titulo: "Necao II derrota en Megido a Josías, rey de Judá", region: Oriente Próximo, lat: 32.585, lon: 35.184, fuente: "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)" }
+- { id: 605ac-carquemis, fecha: { año: -604, precision: circa }, titulo: "Nabucodonosor vence a Egipto en Carquemis", region: Oriente Próximo, lat: 36.83, lon: 38.016, fuente: "https://en.wikipedia.org/wiki/Battle_of_Carchemish" }
+- { id: 480ac-himera, fecha: { año: -479, precision: año }, titulo: "Los griegos de Sicilia derrotan a Cartago en Hímera", region: Europa, lat: 37.974, lon: 13.824, fuente: "https://en.wikipedia.org/wiki/Battle_of_Himera_(480_BC)" }
+- { id: 479ac-platea, fecha: { año: -478, mes: 8, precision: mes }, titulo: "Batalla de Platea: acaba la invasión persa de Grecia", region: Europa, lat: 38.22, lon: 23.274, fuente: "https://en.wikipedia.org/wiki/Battle_of_Plataea" }
+- { id: 146ac-corinto, fecha: { año: -145, precision: año }, titulo: "Roma arrasa Corinto y domina Grecia", region: Europa, lat: 37.906, lon: 22.879, fuente: "https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)" }
+- { id: 532-nika, fecha: { año: 532, precision: año }, titulo: "Revuelta de Niká: arde media Constantinopla", region: Bizancio, lat: 41.0063, lon: 28.976, fuente: "https://en.wikipedia.org/wiki/Nika_riots" }
