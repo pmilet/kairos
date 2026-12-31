@@ -11,31 +11,32 @@ quePaso: >-
   al estilo de Teotihuacan.
 porQueEsFecha: >-
   Es una fecha con día exacto escrita por los propios mayas, sobre una
-  ciudad, Teotihuacan, cuya escritura apenas se entiende. Stuart propuso
-  en 2000 leerla como una conquista. No todos lo ven igual: hay quien
-  piensa que fueron las élites mayas las que tomaron imágenes
-  extranjeras para su propio prestigio. Las excavaciones han añadido
-  otra capa, la de un barrio vinculado a Teotihuacan en Tikal y
-  contactos que venían de siglos atrás. La llegada fue un golpe en mitad
-  de una relación larga.
+  ciudad, Teotihuacan, cuya escritura apenas se entiende. Stuart la lee
+  como una intervención de fuera. Otros piensan que las élites mayas
+  imitaron por su cuenta el estilo extranjero, y hay propuestas
+  intermedias. Las excavaciones han añadido otra capa, la de un barrio
+  vinculado a Teotihuacan en Tikal y contactos que venían de siglos
+  atrás. La llegada fue un golpe en mitad de una relación larga.
 lecturas:
   - tipo: fuente
     autor: "Escribas de Tikal"
     obra: "Estela 31"
-    ref: "Siglo V; descrita por la Universidad de Texas"
+    ref: "Siglo V; comentada por David Stuart"
     tesis: >-
       Registra la llegada y, con la misma fecha, la muerte del rey.
-    url: https://art.utexas.edu/news/did-teotihuacan-conquer-tikal-david-stuart-weighs-onscience-article-puzzles-out-current-debate
+    url: https://www.mesoweb.com/pari/publications/news_archive/25/strangers/strangers.html
     acceso: indirecto
   - tipo: historiografía
     autor: "David Stuart"
     obra: "The Arrival of Strangers"
-    ref: "En Mesoamerica’s Classic Heritage, 2000; explicado por la Universidad de Texas"
+    ref: "Extracto de 1996-1998; versión completa de 2000"
     tesis: >-
-      Fue una intervención militar: Teotihuacan derribó a la dinastía de
-      Tikal y puso otra.
-    url: https://art.utexas.edu/news/did-teotihuacan-conquer-tikal-david-stuart-weighs-onscience-article-puzzles-out-current-debate
-    acceso: indirecto
+      Las inscripciones apoyan una intervención externa: Teotihuacan
+      tuvo un papel directo y perturbador en la política maya. Añade que
+      la influencia interna y la externa pudieron pesar en momentos
+      distintos.
+    url: https://www.mesoweb.com/pari/publications/news_archive/25/strangers/strangers.html
+    acceso: directo
   - tipo: historiografía
     autor: "Edwin Román Ramírez"
     obra: "Intraregional Relations in Pre-Columbian Mesoamerica"
@@ -47,11 +48,12 @@ lecturas:
     acceso: directo
   - tipo: historiografía
     autor: "The Posthole"
-    obra: "Teotihuacan y las élites mayas"
-    ref: "Artículo de la revista The Posthole"
+    obra: "Artículo sobre Teotihuacan y los mayas"
+    ref: "Revista The Posthole; la página no da el autor"
     tesis: >-
-      Recoge la hipótesis contraria: las élites mayas adoptaron la
-      imaginería extranjera en su propio beneficio.
+      Propone una vía intermedia: exiliados del culto a la Serpiente
+      Emplumada tomaron Tikal por la fuerza, y las élites mayas copiaron
+      después sus símbolos de guerra.
     url: https://theposthole.org/node/487
     acceso: directo
 relaciones:
