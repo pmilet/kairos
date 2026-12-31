@@ -34,13 +34,14 @@ lecturas:
     url: https://nsarchive2.gwu.edu/NSAEBB/NSAEBB201/
     acceso: directo
   - tipo: historiografía
-    autor: Anuar Israel Ortega Galindo
-    obra: La versión oficial sobre el movimiento estudiantil de 1968 desde la óptica militar
-    ref: "Tesis, Universidad Nacional Autónoma de México; resumida en un artículo de 2018"
+    autor: Pablo Tasso
+    obra: Días de narrar. La prosa oficial de 1968
+    ref: "Historia Mexicana, 66 (2), 2016, pp. 853-903"
     tesis: >-
-      Estudia cómo se construyó la versión oficial: la violencia se
-      justificó como respuesta a una conspiración internacional.
-    url: https://ru.dgb.unam.mx/jspui/bitstream/20.500.14330/TES01000826865/3/0826865.pdf
+      El Gobierno quiso que se olvidara la matanza, pero primero la
+      contó: en los días y meses siguientes sus altos cargos armaron un
+      relato para responder a las críticas y a la incredulidad.
+    url: https://www.redalyc.org/pdf/600/60048433006.pdf
     acceso: directo
 relaciones:
   - tipo: contexto
