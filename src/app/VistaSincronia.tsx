@@ -1,8 +1,8 @@
 import { useState, type ReactNode } from 'react';
-import { VENTANAS, vecinos, type Evento, type Ventana } from '../domain/consultas';
+import { vecinos, type Evento } from '../domain/consultas';
 import { REGIONES, type Region, type Tramo } from '../domain/esquema';
 import { etiquetaAño, etiquetaFecha } from '../domain/fechas';
-import { etiquetaTramo, eventosDelTramo, porRegion } from '../domain/tramos';
+import { etiquetaTramo, eventosDelTramo, porRegion, type NivelVentana } from '../domain/tramos';
 import { atlas, COLOR_REGION } from './atlas';
 
 type Modo = 'ventana' | 'tramo';
@@ -16,13 +16,15 @@ const ORIGEN: Record<Tramo['origen'], string> = {
 interface Props {
   año: number;
   tramo: Tramo | undefined;
-  ventana: Ventana;
+  /** Las tres ventanas que corresponden a la época del año consultado. */
+  ventanas: [number, number, number];
+  nivel: NivelVentana;
   eventos: Evento[];
-  alCambiarVentana: (v: Ventana) => void;
+  alCambiarNivel: (n: NivelVentana) => void;
   alIr: (año: number) => void;
 }
 
-export function VistaSincronia({ año, tramo, ventana, eventos, alCambiarVentana, alIr }: Props) {
+export function VistaSincronia({ año, tramo, ventanas, nivel, eventos, alCambiarNivel, alIr }: Props) {
   const [modo, setModo] = useState<Modo>('ventana');
 
   return (
@@ -37,7 +39,7 @@ export function VistaSincronia({ año, tramo, ventana, eventos, alCambiarVentana
       </div>
 
       {modo === 'ventana' ? (
-        <PorVentana año={año} ventana={ventana} eventos={eventos} alCambiarVentana={alCambiarVentana} alIr={alIr} />
+        <PorVentana año={año} ventanas={ventanas} nivel={nivel} eventos={eventos} alCambiarNivel={alCambiarNivel} alIr={alIr} />
       ) : (
         <PorTramo año={año} tramo={tramo} alIr={alIr} />
       )}
@@ -46,7 +48,8 @@ export function VistaSincronia({ año, tramo, ventana, eventos, alCambiarVentana
 }
 
 /** Lo que ocurre a ±N años, en una sola línea de tiempo. */
-function PorVentana({ año, ventana, eventos, alCambiarVentana, alIr }: Omit<Props, 'tramo'>) {
+function PorVentana({ año, ventanas, nivel, eventos, alCambiarNivel, alIr }: Omit<Props, 'tramo'>) {
+  const ventana = ventanas[nivel];
   // Agrupa por año conservando el orden cronológico que ya trae la sincronía.
   const grupos: { año: number; eventos: Evento[] }[] = [];
   for (const e of eventos) {
@@ -72,8 +75,8 @@ function PorVentana({ año, ventana, eventos, alCambiarVentana, alIr }: Omit<Pro
     <>
       <div className="ventanas" role="group" aria-label="Ventana de años">
         <span>Ventana:</span>
-        {VENTANAS.map((v) => (
-          <button key={v} aria-pressed={v === ventana} onClick={() => alCambiarVentana(v)}>
+        {ventanas.map((v, i) => (
+          <button key={i} aria-pressed={i === nivel} onClick={() => alCambiarNivel(i as NivelVentana)}>
             ±{v}
           </button>
         ))}

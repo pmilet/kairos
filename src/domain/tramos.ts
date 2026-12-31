@@ -38,8 +38,25 @@ export function tramosDesdeCortes(cortes: Cortes): Tramo[] {
 }
 
 /** El tramo al que pertenece un año, o undefined si queda fuera de la división. */
-export function tramoDe(atlas: Atlas, año: number): Tramo | undefined {
+export function tramoDe(atlas: Pick<Atlas, 'tramos'>, año: number): Tramo | undefined {
   return atlas.tramos.find((t) => t.desde <= año && año < t.hasta);
+}
+
+/** Las ventanas de un tramo de medio siglo o menos, en años a cada lado. */
+export const VENTANAS_BASE = [5, 10, 25] as const;
+/** Cuál de las tres ventanas está elegida: corta, media o larga. */
+export type NivelVentana = 0 | 1 | 2;
+
+/**
+ * Las tres ventanas que corresponden a un año. En los tramos de medio siglo o
+ * menos son ±5, ±10 y ±25 años; en los más largos crecen en proporción a su
+ * duración, porque allí los eventos distan siglos o milenios: ±10, ±20 y ±50
+ * en un tramo de un siglo, ±100, ±200 y ±500 en uno de un milenio.
+ */
+export function ventanasPara(atlas: Pick<Atlas, 'tramos'>, año: number): [number, number, number] {
+  const tramo = tramoDe(atlas, año);
+  const escala = tramo ? Math.max(1, (tramo.hasta - tramo.desde) / 50) : 1;
+  return [VENTANAS_BASE[0] * escala, VENTANAS_BASE[1] * escala, VENTANAS_BASE[2] * escala];
 }
 
 /** «1450–1500», «600–550 a. C.», «50 a. C.–1 d. C.». */

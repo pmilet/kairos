@@ -14,9 +14,6 @@ export interface Evento {
   fuente?: string;
 }
 
-export const VENTANAS = [5, 10, 25] as const;
-export type Ventana = (typeof VENTANAS)[number];
-
 export function eventosDe(atlas: Atlas): Evento[] {
   return [
     ...atlas.fichas.map((f) => ({

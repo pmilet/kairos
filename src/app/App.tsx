@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
-import { entidadesVigentes, fichasDe, sincronia, type Ventana } from '../domain/consultas';
+import { entidadesVigentes, fichasDe, sincronia } from '../domain/consultas';
 import { eraDe, etiquetaAño, numeroDeAño } from '../domain/fechas';
-import { etiquetaTramo, tramoDe } from '../domain/tramos';
+import { etiquetaTramo, tramoDe, ventanasPara, type NivelVentana } from '../domain/tramos';
 import { atlas } from './atlas';
 import { Buscador } from './Buscador';
 import { VistaFichas } from './VistaFichas';
@@ -26,7 +26,7 @@ function añoDelHash(): number | null {
 
 export function App() {
   const [año, setAño] = useState(() => añoDelHash() ?? AÑO_INICIAL);
-  const [ventana, setVentana] = useState<Ventana>(10);
+  const [nivel, setNivel] = useState<NivelVentana>(1);
   const [pestaña, setPestaña] = useState<Pestaña>('fichas');
 
   const irA = useCallback((nuevo: number) => {
@@ -45,6 +45,9 @@ export function App() {
   }, []);
 
   const fichas = fichasDe(atlas, año);
+  // La ventana depende de la época: ±10 años no dicen nada en el Neolítico.
+  const ventanas = ventanasPara(atlas, año);
+  const ventana = ventanas[nivel];
   const eventos = sincronia(atlas, año, ventana);
   const entidades = entidadesVigentes(atlas, año);
   const tramo = tramoDe(atlas, año);
@@ -81,7 +84,15 @@ export function App() {
       <section role="tabpanel" id={`panel-${pestaña}`} aria-labelledby={`pestaña-${pestaña}`}>
         {pestaña === 'fichas' && <VistaFichas key={año} año={año} fichas={fichas} alIr={irA} />}
         {pestaña === 'sincronia' && (
-          <VistaSincronia año={año} tramo={tramo} ventana={ventana} eventos={eventos} alCambiarVentana={setVentana} alIr={irA} />
+          <VistaSincronia
+            año={año}
+            tramo={tramo}
+            ventanas={ventanas}
+            nivel={nivel}
+            eventos={eventos}
+            alCambiarNivel={setNivel}
+            alIr={irA}
+          />
         )}
         {pestaña === 'mapa' && <VistaMapa key={año} año={año} eventos={eventos} entidades={entidades} />}
       </section>

@@ -145,7 +145,7 @@ Los cortes atribuidos a Asimov proceden del esquema del libro publicado por un l
 
 ### Dos lecturas de la sincronía
 
-- **Alrededor del año**: ventana de ±5, ±10 o ±25 años, en una sola línea de tiempo. Responde a «qué pasaba cerca de esta fecha». Debajo se ofrece lo más cercano fuera de la ventana, hacia atrás y hacia delante, para que ningún año sea un callejón sin salida.
+- **Alrededor del año**: tres ventanas a elegir, en una sola línea de tiempo. Son ±5, ±10 y ±25 años en los tramos de medio siglo o menos, y crecen en proporción en los más largos: ±10, ±20 y ±50 en un tramo de un siglo; ±100, ±200 y ±500 en uno de un milenio. Responde a «qué pasaba cerca de esta fecha». Debajo se ofrece lo más cercano fuera de la ventana, hacia atrás y hacia delante, para que ningún año sea un callejón sin salida.
 - **Época, por región**: el tramo del año, agrupado por región. Responde a «qué pasaba en esta época» y es la lectura de Asimov.
 
 ### Escalera de fechas
