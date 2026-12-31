@@ -19,10 +19,11 @@ porQueEsFecha: >-
   de cruzadas. Durante mucho tiempo la versión de Roberto tuvo mala
   fama, por parafrasear en vez de traducir. Burman la ha leído de otro
   modo: muchas de sus libertades vienen de haber consultado a los
-  comentaristas musulmanes, y quien hace eso intenta entender. El texto
-  se copió durante siglos, se imprimió en Basilea en 1543 y fue la base
-  de otras versiones europeas. Hostilidad y curiosidad caben en el mismo
-  libro.
+  comentaristas musulmanes, y quien hace eso intenta entender. De la
+  Cruz Palma no lo absuelve: hay pasajes torcidos en la misma dirección,
+  siempre contra los cristianos. El texto se copió durante siglos, se
+  imprimió en Basilea en 1543 y fue la base de otras versiones europeas.
+  Hostilidad y curiosidad caben en el mismo libro.
 lecturas:
   - tipo: fuente
     autor: "Pedro el Venerable"
@@ -49,6 +50,17 @@ lecturas:
       interés filológico real.
     url: https://doi.org/10.9783/9780812200225
     acceso: indirecto
+  - tipo: historiografía
+    autor: "Óscar de la Cruz Palma"
+    obra: "Robert de Ketton, traditore"
+    ref: "En The Latin Qur’an, 1143–1500, De Gruyter, 2021"
+    tesis: >-
+      La traducción deforma el original: preceptos que en árabe se
+      refieren a costumbres judías parecen en latín condenas de las
+      cristianas. El resultado es un Corán más anticristiano de lo que
+      es.
+    url: https://ddd.uab.cat/pub/caplli/2021/269089/DE_LA_CRUZ_10.1515_9783110702712-007_-_publicat.pdf
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1085-toledo

@@ -24,6 +24,16 @@ porQueEsFecha: >-
   intermediaria.
 lecturas:
   - tipo: fuente
+    autor: "Guillermo de París, inquisidor"
+    obra: "Sentencia contra Marguerite Porete"
+    ref: "31 de mayo de 1310; traducción inglesa de Richard Barton"
+    tesis: >-
+      Se negó a jurar y a responder durante año y medio, y siguió
+      difundiendo un libro ya quemado por orden del obispo de Cambrai.
+      Queda declarada hereje y hay que entregar todas las copias.
+    url: https://uncg.edu/~rebarton/margporete
+    acceso: directo
+  - tipo: fuente
     autor: "Marguerite Porete"
     obra: "El espejo de las almas simples"
     ref: "Hacia 1290"

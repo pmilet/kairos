@@ -19,6 +19,16 @@ porQueEsFecha: >-
   el hecho más importante desde la Segunda Guerra Mundial, y cada
   aniversario reabre la disputa sobre qué fue.
 lecturas:
+  - tipo: fuente
+    autor: "Charles de Gaulle"
+    obra: "Alocución radiofónica"
+    ref: "30 de mayo de 1968"
+    tesis: >-
+      No dimite, disuelve la Asamblea y aplaza el referéndum. Culpa a
+      grupos organizados y a un partido totalitario, y advierte de una
+      dictadura comunista.
+    url: https://www.cvce.eu/content/publication/2002/6/24/f5a94578-9ffd-4f81-ab6f-fe05dcdc2624/publishable_fr.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Kristin Ross
     obra: May '68 and Its Afterlives
