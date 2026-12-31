@@ -1,0 +1,56 @@
+id: 1187-hattin
+titulo: "Batalla de Hattin: Saladino derrota a los cruzados"
+rotulo: "Hattin"
+fecha: { año: 1187, mes: 7, dia: 4, precision: dia }
+lugar: { nombre: "Cuernos de Hattin", lat: 32.8, lon: 35.459 }
+region: Islam
+quePaso: >-
+  En pleno verano, el ejército del reino de Jerusalén sale a socorrer
+  Tiberíades y se queda sin agua en una meseta. Saladino lo rodea y lo
+  destruye. Caen presos el rey Guido y la reliquia de la Vera Cruz. Sin
+  guarnición, las ciudades se rinden una tras otra; Jerusalén lo hace el
+  2 de octubre, y Saladino deja marchar a los que pagan rescate.
+porQueEsFecha: >-
+  El caballero musulmán que Europa quiso admirar nació de comparar 1187
+  con 1099. Andrew Ehrenkreutz, en 1972, lo bajó del pedestal: un señor
+  de la guerra que se había pasado la vida peleando contra otros
+  musulmanes, y Hattin, un golpe de suerte. Lyons y Jackson equilibraron
+  la balanza, y Jonathan Phillips separa al hombre de la leyenda y sigue
+  a las dos, desde los cronistas a sueldo hasta Walter Scott y los
+  presidentes árabes del siglo XX. La victoria trajo la tercera cruzada.
+lecturas:
+  - tipo: fuente
+    autor: "Anónimo"
+    obra: "De expugnatione Terrae Sanctae per Saladinum"
+    ref: "Hacia 1187; selección de Fordham"
+    tesis: >-
+      Un testigo del bando cristiano llora la derrota y la caída de las
+      ciudades.
+    url: https://sourcebooks.web.fordham.edu/source/1187saladin.asp
+    acceso: directo
+  - tipo: historiografía
+    autor: "Jonathan Phillips"
+    obra: "The Life and Legend of the Sultan Saladin"
+    ref: "2019; reseña en The Medieval Review"
+    tesis: >-
+      Hay que contar dos veces a Saladino: su vida y cómo se convirtió
+      en una figura tan atractiva.
+    url: https://scholarworks.iu.edu/journals/index.php/tmr/article/view/31344
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Robert Irwin"
+    obra: "A Jihadist & a Gentleman"
+    ref: "Literary Review"
+    tesis: >-
+      Repasa las biografías: la de Ehrenkreutz, audaz y poco
+      convincente; la de Lyons y Jackson, más sólida.
+    url: https://literaryreview.co.uk/a-jihadist-a-gentleman
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1099-jerusalen
+  - tipo: consecuencia
+    id: 1204-saqueo-constantinopla
+  - tipo: consecuencia
+    id: 1291-acre
+    nota: "El final de los Estados cruzados."

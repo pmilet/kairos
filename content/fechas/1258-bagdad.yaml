@@ -1,0 +1,57 @@
+id: 1258-bagdad
+titulo: "Los mongoles de Hulagu saquean Bagdad: fin del califato abasí"
+rotulo: "Bagdad, 1258"
+fecha: { año: 1258, mes: 2, precision: mes }
+lugar: { nombre: "Bagdad", lat: 33.34, lon: 44.401 }
+region: Islam
+quePaso: >-
+  Hulagu, nieto de Gengis Kan, exige sumisión al califa al-Mustásim, que
+  contesta con amenazas y sin ejército. El asedio dura unos días. La
+  ciudad se rinde en febrero y es saqueada; el califa muere, y con él un
+  linaje de cinco siglos. De los muertos hay cifras de todos los
+  tamaños, ninguna fiable.
+porQueEsFecha: >-
+  El Tigris negro de tinta: pocas imágenes han tenido tanto éxito para
+  explicar por qué se apagó la ciencia islámica. Michal Biran fue a
+  mirar qué pasó con las bibliotecas y encontró, bajo los mongoles, una
+  vida intelectual activa. Ya en 1974, Pai-nan Rashid Wu sostenía que el
+  califato llevaba tiempo en ruinas y que Irak se rehízo pronto. Nada de
+  eso quita la matanza. Quita la explicación cómoda. Lo que murió seguro
+  fue una institución, y el centro del islam se fue a El Cairo.
+lecturas:
+  - tipo: fuente
+    autor: "Selección de De Re Militari"
+    obra: "The Mongols besiege and capture Baghdad in 1258"
+    ref: "A partir de las crónicas"
+    tesis: >-
+      Cartas y amenazas entre Hulagu y el califa, el asedio y la muerte
+      de este.
+    url: https://deremilitari.org/RESOURCES/SOURCES/baghdad.htm
+    acceso: directo
+  - tipo: historiografía
+    autor: "Michal Biran"
+    obra: "Libraries, Books, and Transmission of Knowledge in Ilkhanid Baghdad"
+    ref: "Journal of the Economic and Social History of the Orient"
+    tesis: >-
+      La destrucción de las bibliotecas no acabó con la cultura de la
+      ciudad: hubo una comunidad intelectual próspera.
+    url: https://cris.huji.ac.il/en/publications/libraries-books-and-transmission-of-knowledge-in-ilkhanid-baghdad/
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Pai-nan Rashid Wu"
+    obra: "The Fall of Baghdad and the Mongol Rule in al-Iraq, 1258-1335"
+    ref: "Universidad de Utah, 1974"
+    tesis: >-
+      El califato estaba en decadencia desde mucho antes, y los mongoles
+      no fueron los destructores de Irak que se dice.
+    url: https://collections.lib.utah.edu/details?id=2309421
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1206-gengis-kan
+  - tipo: consecuencia
+    id: 1260-ain-jalut
+    nota: "Dos años después, alguien los para."
+  - tipo: contrapunto
+    id: 1453-constantinopla
+    nota: "La otra caída que se usa para cerrar una época."

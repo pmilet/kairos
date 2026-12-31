@@ -1,0 +1,67 @@
+id: 1389-kosovo
+titulo: "Batalla de Kosovo entre serbios y otomanos"
+rotulo: "Kosovo, 1389"
+fecha: { año: 1389, mes: 6, dia: 15, precision: dia }
+notaFecha: >-
+  Calendario juliano. La conmemoración serbia, Vidovdan, cae hoy el 28
+  de junio.
+lugar: { nombre: "Kosovo Polje", lat: 42.71, lon: 21.1 }
+region: Europa oriental
+quePaso: >-
+  El príncipe serbio Lazar, con ayuda bosnia, se enfrenta en el campo de
+  Kosovo al sultán Murad I. Mueren los dos. Los otomanos se retiran para
+  asegurar la sucesión de Bayaceto; la viuda de Lazar, Milica, acaba
+  pagando tributo. Serbia conservó cierta autonomía hasta 1459.
+porQueEsFecha: >-
+  ¿Quién ganó? Thomas Emmert revisó los primeros informes y no hay
+  respuesta: el rey de Bosnia anunció una victoria, Florencia lo
+  felicitó y una crónica de Dubrovnik dijo que nadie. La derrota
+  sublime, con cena, traidor y reino de los cielos, se fue construyendo.
+  Alexander Greenawalt sitúa en el siglo XIX, con Karadžić y Njegoš, su
+  forma nacional. Milošević la usó en 1989. Dejan Djokić avisa contra el
+  atajo: no hay una línea recta de 1389 a las guerras de los noventa.
+lecturas:
+  - tipo: fuente
+    autor: "Tvrtko I de Bosnia y la república de Florencia"
+    obra: "Cartas de 1389"
+    ref: "Recogidas por Thomas A. Emmert"
+    tesis: >-
+      A los pocos meses, en la costa y en Italia se daba por ganada la
+      batalla para los cristianos.
+    url: https://deremilitari.org/?p=1759
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Thomas A. Emmert"
+    obra: "The Battle of Kosovo: Early Reports of Victory and Defeat"
+    ref: "De Re Militari"
+    tesis: >-
+      Las fuentes no permiten fijar el resultado; la batalla pesa mucho
+      más en la leyenda que en la realidad.
+    url: https://deremilitari.org/?p=1759
+    acceso: directo
+  - tipo: historiografía
+    autor: "Alexander Greenawalt"
+    obra: "Kosovo Myths: Karadzic, Njegos, and the Transformation of Serb Memory"
+    ref: "Spaces of Identity, 3"
+    tesis: >-
+      La versión nacional del relato es una transformación moderna de
+      tradiciones anteriores.
+    url: https://www.yorku.ca/soi/Vol_3/_HTML/Greenawalt.html
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Dejan Djokić"
+    obra: "Whose Myth? Which Nation? The Serbian Kosovo Myth Revisited"
+    ref: "Goldsmiths, Universidad de Londres"
+    tesis: >-
+      La historia del mito no enlaza de forma directa 1389 con las
+      guerras de Yugoslavia.
+    url: https://research.gold.ac.uk/id/eprint/3455
+    acceso: indirecto
+relaciones:
+  - tipo: consecuencia
+    id: 1402-ankara
+    nota: "Bayaceto, preso de Tamerlán."
+  - tipo: consecuencia
+    id: 1453-constantinopla
+  - tipo: contrapunto
+    id: 1139-ourique
