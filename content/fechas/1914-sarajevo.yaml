@@ -1,0 +1,69 @@
+id: 1914-sarajevo
+titulo: Atentado de Sarajevo contra el archiduque Francisco Fernando
+rotulo: Sarajevo
+fecha: { año: 1914, mes: 6, dia: 28, precision: dia }
+lugar: { nombre: Sarajevo, lat: 43.858, lon: 18.429 }
+region: Europa oriental
+quePaso: >-
+  Gavrilo Princip, un serbobosnio de diecinueve años, mata a tiros al
+  heredero del trono austrohúngaro, el archiduque Francisco Fernando, y
+  a su esposa Sofía. Ese mismo día otro conjurado había fallado un
+  primer intento. Sigue un mes de decisiones en las cancillerías, la
+  crisis de julio. Treinta y siete días después del atentado, Europa
+  está en guerra.
+porQueEsFecha: >-
+  Entre los disparos y la guerra hay treinta y siete días, y ahí está la
+  discusión. Fischer sostuvo en 1961 que Alemania tuvo la
+  responsabilidad principal, y lo atacaron como a un traidor. Clark
+  renuncia a buscar un culpable: reparte la responsabilidad entre todas
+  las potencias y habla de tragedia, no de crimen. Krumeich le replica
+  que protege demasiado a Berlín y Viena y trata mal a Serbia. Mombauer
+  no da el debate por cerrado, pero sí algo que casi todos comparten:
+  la guerra no era inevitable. El atentado tiene además su propia
+  disputa. En Sarajevo, muchos bosniacos ven en Princip a un terrorista;
+  muchos serbios, a un héroe de la liberación. En el centenario, en
+  2014, los dirigentes serbios no acudieron a los actos de la ciudad.
+lecturas:
+  - tipo: historiografía
+    autor: Fritz Fischer
+    obra: Griff nach der Weltmacht
+    ref: "1961; según Annika Mombauer, en Aus Politik und Zeitgeschichte"
+    tesis: >-
+      Alemania fue la principal responsable de la guerra, aunque no la
+      única.
+    url: https://www.bpb.de/apuz/182558/julikrise-und-kriegsschuld-thesen-und-stand-der-forschung
+  - tipo: historiografía
+    autor: Christopher Clark
+    obra: "The Sleepwalkers: How Europe Went to War in 1914"
+    ref: "Allen Lane, 2012; reseña en The Irish Times"
+    tesis: >-
+      Nadie quería ni preveía lo que iba a desatar. En cada paso había
+      varias salidas, y buscar un solo culpable no ayuda a entenderlo.
+    url: https://www.irishtimes.com/culture/books/the-path-to-catastrophe-1.555467
+  - tipo: historiografía
+    autor: Annika Mombauer
+    obra: "Julikrise und Kriegsschuld: Thesen und Stand der Forschung"
+    ref: "Aus Politik und Zeitgeschichte, bpb"
+    tesis: >-
+      La guerra no era inevitable y las decisiones individuales
+      contaron. La tesis de Clark gustó en Alemania también porque
+      aliviaba la culpa.
+    url: https://www.bpb.de/apuz/182558/julikrise-und-kriegsschuld-thesen-und-stand-der-forschung
+  - tipo: historiografía
+    autor: Alenka Bartulović
+    obra: Representing Gavrilo Princip
+    ref: "Traditiones, 47 (1), 2018"
+    tesis: >-
+      El centenario reavivó en Bosnia-Herzegovina interpretaciones
+      enfrentadas del atentado y de su autor.
+    url: https://ojs.zrc-sazu.si/traditiones/article/download/7204/6736/18447
+relaciones:
+  - tipo: contexto
+    id: 1912-guerra-balcanica
+  - tipo: consecuencia
+    id: 1915-genocidio-armenio
+    nota: La guerra es el marco en que se decide.
+  - tipo: consecuencia
+    id: 1917-revolucion-octubre
+  - tipo: consecuencia
+    id: 1918-armisticio

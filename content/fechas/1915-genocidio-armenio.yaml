@@ -1,0 +1,77 @@
+id: 1915-genocidio-armenio
+titulo: Empieza el genocidio armenio en el Imperio otomano
+rotulo: Genocidio armenio
+fecha: { año: 1915, mes: 4, dia: 24, precision: dia }
+notaFecha: >-
+  Es el día en que se conmemora. Las deportaciones y matanzas se
+  extienden sobre todo durante 1915 y 1916.
+lugar: { nombre: "Constantinopla (Estambul)", lat: 41.01, lon: 28.98 }
+region: Islam
+quePaso: >-
+  En la noche del 23 al 24 de abril las autoridades otomanas detienen en
+  Constantinopla a unos 250 intelectuales y dirigentes armenios. En los
+  meses siguientes el Gobierno de los Jóvenes Turcos ordena deportar a
+  la población armenia hacia el desierto de Siria. Las marchas van
+  acompañadas de matanzas, hambre y conversiones forzosas. Las
+  estimaciones de muertos van de 600.000 a un millón y medio.
+porQueEsFecha: >-
+  La fecha es la de unas detenciones, no la de la primera matanza: se
+  eligió el día en que una comunidad perdió a sus dirigentes. Que fue un
+  genocidio lo sostiene la gran mayoría de los historiadores; lo que
+  estos discuten es cómo se llegó a él. Suny descarta un odio ancestral
+  y un plan antiguo: lo ve como una decisión de dirigentes que, en plena
+  guerra, imaginaron una amenaza armenia que apenas existía. Akçam da
+  más peso a los problemas de fondo del Imperio que al azar de la
+  guerra. El Estado turco rechaza el término: reconoce muertes de
+  armenios inocentes, pero las atribuye a un traslado en zona de guerra,
+  al bandidaje, el hambre y las epidemias, y niega que hubiera intención
+  de exterminio. La palabra misma está ligada a esta historia: Raphael
+  Lemkin, que la acuñó, decía que las noticias sobre los armenios
+  estuvieron en el origen de su idea.
+lecturas:
+  - tipo: historiografía
+    autor: Ronald Grigor Suny
+    obra: "«They Can Live in the Desert but Nowhere Else»: A History of the Armenian Genocide"
+    ref: "Princeton University Press, 2015; conferencia reseñada en Harvard Magazine"
+    tesis: >-
+      No fue el desenlace inevitable de un choque entre pueblos, sino
+      una elección de los dirigentes, movidos por el miedo y el
+      resentimiento en un imperio que se encogía.
+    url: https://www.harvardmagazine.com/node/47787
+  - tipo: historiografía
+    autor: Taner Akçam
+    obra: Tesis sobre las causas del genocidio
+    ref: "Citada en Wikipedia, Causes of the Armenian genocide"
+    tesis: >-
+      Pesaron más los problemas estructurales del Imperio, de largo
+      recorrido, que las contingencias de la guerra.
+    url: https://www.wikipedia.org/wiki/Causes_of_the_Armenian_genocide
+  - tipo: historiografía
+    autor: United States Holocaust Memorial Museum
+    obra: "The Armenian Genocide (1915–16): In Depth"
+    ref: Holocaust Encyclopedia
+    tesis: >-
+      Fue la aniquilación física de los armenios cristianos del Imperio
+      entre la primavera de 1915 y el otoño de 1916. El concepto
+      jurídico de genocidio tiene en ella una de sus raíces.
+    url: https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth
+  - tipo: fuente
+    autor: Ministerio de Asuntos Exteriores de Turquía
+    obra: The Events of 1915 and the Turkish-Armenian Controversy over History
+    ref: Posición oficial del Estado turco
+    tesis: >-
+      Fue una tragedia de guerra que afectó a todos los pueblos del
+      Imperio. No hay pruebas de un plan para matar a los armenios y el
+      término genocidio carece de base jurídica.
+    url: https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa
+relaciones:
+  - tipo: contexto
+    id: 1908-jovenes-turcos
+    nota: El movimiento que gobierna en 1915.
+  - tipo: causa
+    id: 1914-sarajevo
+    nota: La guerra es el marco en que se decide.
+  - tipo: contexto
+    id: 1942-wannsee
+  - tipo: contexto
+    id: 1994-ruanda
