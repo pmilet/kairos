@@ -15,8 +15,9 @@ porQueEsFecha: >-
   Cristo, que promete el reino la víspera, y Camões lo pone en verso. En
   1846 Alexandre Herculano escribió la historia de Portugal sin el
   milagro. Lo que siguió, once años de sermones, folletos e insultos, es
-  un episodio en sí mismo, y Ana Isabel Buescu lo estudió como tal. La
-  batalla importa menos que la necesidad de tenerla.
+  un episodio en sí mismo, y Ana Isabel Buescu lo estudió leyendo los 25
+  folletos de los dos bandos, y no solo los de Herculano. La batalla
+  importa menos que la necesidad de tenerla.
 lecturas:
   - tipo: fuente
     autor: "Luís de Camões"
@@ -32,17 +33,19 @@ lecturas:
     obra: "O Milagre de Ourique e a História de Portugal de Alexandre Herculano. Uma polémica oitocentista"
     ref: "Universidade Nova de Lisboa, 1985"
     tesis: >-
-      La polémica de 1846 a 1857 enfrentó dos maneras de entender la
-      historia y la nación, con Herculano casi solo.
+      La polémica se había leído solo a través de Herculano. Sus rivales
+      defendían la identidad nacional más que atacar al liberalismo, y
+      los ataques del clero lo empujaron a él al anticlericalismo.
     url: https://run.unl.pt/bitstream/10362/119251/1/2700.pdf
-    acceso: indirecto
+    acceso: directo
   - tipo: historiografía
     autor: "Infopédia"
     obra: "Batalha de Ourique"
     ref: "Porto Editora"
     tesis: >-
-      La aparición de Cristo se añade tres siglos después, y el ejército
-      enemigo sería menor de lo que se decía.
+      Fecha la aparición de Cristo en 1485; otros estudiosos la
+      encuentran ya en la crónica de 1419. El ejército enemigo sería
+      menor de lo que se decía.
     url: https://www.infopedia.pt/artigos/$batalha-de-ourique
     acceso: directo
 relaciones:

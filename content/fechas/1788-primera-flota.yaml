@@ -38,13 +38,14 @@ lecturas:
     url: https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/FlagPost/2018/January/Australia_Day_Indigenous_reactions
     acceso: indirecto
   - tipo: historiografía
-    autor: "The Conversation"
+    autor: "Kate Darian-Smith"
     obra: "Australia Day, Invasion Day, Survival Day: a long history of celebration and contestation"
+    ref: "The Conversation, 2017"
     tesis: >-
-      La fiesta y su impugnación tienen las dos una larga historia, y el
-      festivo común a todos los estados es muy reciente.
+      La fecha común a todo el país es de 1935 y la protesta indígena la
+      acompaña desde el principio, con hitos en 1938 y 1988.
     url: https://theconversation.com/australia-day-invasion-day-survival-day-a-long-history-of-celebration-and-contestation-70278
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1770-cook

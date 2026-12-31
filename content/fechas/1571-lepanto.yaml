@@ -16,8 +16,9 @@ porQueEsFecha: >-
   rehicieron la flota en medio año, se quedaron con Chipre y tomaron
   Túnez en 1574. ¿No cambió nada, entonces? Braudel respondió que acabó
   con un complejo de inferioridad. Andrew Hess, desde los archivos
-  turcos, que el poder naval otomano sobrevivió. Onur Yildirim matiza a
-  los dos: reconstruir costó tanto que la recuperación nunca fue
+  turcos, que el poder naval otomano sobrevivió. Geoffrey Parker insiste
+  en lo que evitó: otra campaña en 1572, quizá Creta. Onur Yildirim
+  matiza a todos: reconstruir costó tanto que la recuperación nunca fue
   completa, y lo pagaron los campesinos. El giro de verdad, dice, fue
   Viena en 1683.
 lecturas:
@@ -50,14 +51,15 @@ lecturas:
     url: https://storiamediterranea.it/wp-content/uploads/mediterranea/p2357/The%20Battle%20of%20Lepanto%20and%20its%20impact%20on%20Ottoman%20History%20and%20Historiography.pdf
     acceso: directo
   - tipo: historiografía
-    autor: "Kate Fleet"
+    autor: "Geoffrey Parker, Kate Fleet y otros"
     obra: "How Important was the Battle of Lepanto?"
     ref: "History Today"
     tesis: >-
-      No quebró la fuerza naval otomana ni cambió el equilibrio del
-      Mediterráneo.
+      Fleet: no cambió el equilibrio, y pesó más el fracaso ante Malta
+      en 1565. Parker: sin ella, la flota de 1572 habría podido tomar
+      Creta.
     url: https://www.historytoday.com/archive/head-head/how-important-was-battle-lepanto
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1453-constantinopla

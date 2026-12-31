@@ -5,11 +5,12 @@ fecha: { año: 1793, mes: 1, dia: 21, precision: dia }
 lugar: { nombre: "Plaza de la Revolución, París", lat: 48.8656, lon: 2.3212 }
 region: Europa
 quePaso: >-
-  La Convención ha declarado culpable a «Luis Capeto» casi por
-  unanimidad. La pena divide mucho más: la muerte sale por una mayoría
-  mínima, que varía según se cuenten los votos con condiciones. El 21 de
-  enero, en la plaza que hoy se llama de la Concordia, lo guillotinan.
-  Los redobles tapan sus últimas palabras.
+  La Convención ha declarado culpable a «Luis Capeto» por 642 votos de
+  718. La pena divide mucho más. De 721 diputados, 366 votan la muerte;
+  en un segundo recuento son 361, justo la mayoría, o 387 si se suman
+  los que pedían discutir un aplazamiento. El 21 de enero, en la plaza
+  que hoy se llama de la Concordia, lo guillotinan. Los redobles tapan
+  sus últimas palabras.
 porQueEsFecha: >-
   Para unos, el acto fundador de la República; para otros, su pecado
   original. Jean-Clément Martin quita destino a la escena: no era una
@@ -27,7 +28,7 @@ lecturas:
     tesis: >-
       Muere católico, perdona a sus enemigos y pide a su hijo que no lo
       vengue.
-    url: https://fr.wikisource.org/wiki/Testament_de_Louis_XVI
+    url: https://fr.wikisource.org/wiki/Testament_de_Louis_XVI_(éd._Lallemand)
     acceso: directo
   - tipo: historiografía
     autor: "Jean-Clément Martin"
@@ -42,10 +43,11 @@ lecturas:
     autor: "Ministerio de Justicia de Francia"
     obra: "El proceso de Luis XVI"
     tesis: >-
-      El juicio sigue siendo objeto de debate, y su procedimiento no fue
-      perfectamente legal.
+      La Convención se saltó los tribunales y la inviolabilidad del rey
+      que fijaba la Constitución de 1791. El voto en voz alta aumentó la
+      presión sobre los diputados.
     url: https://www.justice.gouv.fr/actualites/actualite/proces-louis-xvi
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1789-juego-de-pelota

@@ -13,12 +13,13 @@ quePaso: >-
   apoyos.
 porQueEsFecha: >-
   ¿Cuna de la libertad o acuerdo entre señores que duró un verano?
-  Edward Jenks habló de mito en 1904. El juez Jonathan Sumption señala
-  al responsable, sir Edward Coke, que en el siglo XVII la usó contra
-  los Estuardo, y Coke leía la versión de 1225. R. H. Helmholz defiende
-  que no todo es mito: muchas críticas vienen de pedirle a un texto
-  medieval nuestra idea del derecho. Nadie en Runnymede pensaba en la
-  democracia. Los que después la invocaron, sí.
+  Edward Jenks habló de mito en 1904. El juez Jonathan Sumption la
+  describe como un texto conservador y técnico sobre costumbres
+  feudales, y señala al responsable del mito: sir Edward Coke, que en el
+  siglo XVII la usó contra los Estuardo. R. H. Helmholz matiza. Lo que
+  hoy parece fabricar un mito era la manera corriente de interpretar una
+  ley, por su propósito y no por su letra. Nadie en Runnymede pensaba en
+  la democracia. Los que después la invocaron, sí.
 lecturas:
   - tipo: fuente
     autor: "Juan sin Tierra y los barones"
@@ -27,26 +28,27 @@ lecturas:
     tesis: >-
       Ningún hombre libre será preso ni despojado sino por juicio de sus
       iguales o por la ley de la tierra.
-    url: https://en.wikisource.org/wiki/Magna_Carta
+    url: https://en.wikisource.org/wiki/Source_Problems_in_English_History/Appendix/Magna_Carta._1215
     acceso: directo
   - tipo: historiografía
     autor: "Jonathan Sumption"
     obra: "Magna Carta then and now"
     ref: "Conferencia en la British Library, 2015"
     tesis: >-
-      El mito constitucional es sobre todo obra de Coke; los
-      historiadores ven los intereses de los barones.
+      Un documento conservador y casi todo técnico, para que el rey
+      respetara las costumbres feudales. Su importancia hoy es la de un
+      símbolo, y ese símbolo lo hizo sobre todo Coke.
     url: https://supremecourt.uk/speeches/lord-sumption-at-the-friends-of-the-british-library-agm
-    acceso: indirecto
+    acceso: directo
   - tipo: historiografía
     autor: "R. H. Helmholz"
     obra: "The Myth of Magna Carta Revisited"
     ref: "North Carolina Law Review, 94, 2016"
     tesis: >-
-      Es un mito, pero no solo un mito: se la juzga con una idea del
-      derecho que no era la suya.
+      Es un mito solo en parte: Coke y Blackstone la ampliaron con el
+      método que los juristas medievales y modernos usaban de ordinario.
     url: https://core.ac.uk/download/151515467.pdf
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1066-hastings

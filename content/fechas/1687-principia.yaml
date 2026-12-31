@@ -26,17 +26,18 @@ lecturas:
     tesis: >-
       A partir de los movimientos, deducir las fuerzas; y a partir de
       las fuerzas, todos los demás fenómenos.
-    url: https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)
+    url: https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)/Author's_Preface
     acceso: directo
   - tipo: historiografía
     autor: "Daniel Kuehn"
     obra: "Keynes, Newton and the Royal Society: the events of 1942 and 1943"
     ref: "Notes and Records of the Royal Society, 67, 2013"
     tesis: >-
-      Cuenta cómo Keynes llegó a su retrato de Newton como el último de
-      los magos.
+      Keynes compró 39 lotes de manuscritos en la subasta de 1936 y, más
+      que descubrir a otro Newton, reunió lo disperso y divulgó la
+      imagen del último de los magos.
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3645201
-    acceso: indirecto
+    acceso: directo
   - tipo: historiografía
     autor: "Alejandro Jenkins"
     obra: "Isaac Newton's sinister heraldry"

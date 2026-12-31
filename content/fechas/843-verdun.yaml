@@ -17,11 +17,13 @@ porQueEsFecha: >-
   Durante mucho tiempo fue la partida de nacimiento de Francia y de
   Alemania. En 843 no existía ninguna de las dos: había una pelea de
   familia y unos aristócratas que querían saber a quién servir y dónde
-  tenían sus tierras. Los tres hermanos siguieron hablando de un solo
-  reino de los francos. El reparto se retocó varias veces en cuarenta
-  años. Pero la franja de en medio, sin dueño estable, dio de comer a la
-  discordia hasta el siglo XX. Más que un origen, un mapa que otros
-  encontraron útil.
+  tenían sus tierras. Tampoco fue el principio del fin: Mayke de Jong
+  recuerda que la idea de un imperio siempre en decadencia es de los
+  modernos, y que las visiones más ambiciosas de lo que debía ser se
+  escribieron después de 843. El reparto se retocó varias veces en
+  cuarenta años. Pero la franja de en medio, sin dueño estable, dio de
+  comer a la discordia hasta el siglo XX. Más que un origen, un mapa que
+  otros encontraron útil.
 lecturas:
   - tipo: fuente
     autor: "Nitardo"
@@ -34,22 +36,24 @@ lecturas:
     url: https://fr.wikisource.org/wiki/Histoire_des_fils_de_Louis_le_Pieux/Texte_entier
     acceso: directo
   - tipo: historiografía
-    autor: "EBSCO Research Starters"
-    obra: "Treaty of Verdun"
+    autor: "Mayke de Jong"
+    obra: "The Empire that was always Decaying: The Carolingians (800-888)"
+    ref: "Medieval Worlds, 2, 2015"
     tesis: >-
-      Ni Francia ni Alemania existían: fue el arreglo provisional de un
-      pleito familiar.
-    url: https://ebsco.com/research-starters/history/treaty-verdun
-    acceso: indirecto
+      La supuesta decadencia que empieza en 840 fue la época de las
+      visiones más explícitas del imperio; los reinos no eran simples
+      anticipos de Francia y Alemania.
+    url: https://doi.org/10.1553/medievalworlds_no2_2015s6
+    acceso: directo
   - tipo: historiografía
-    autor: "Renée Mussot-Goulard"
-    obra: "La naissance de la France"
-    ref: "Resumen de biblioteca"
+    autor: "Mary Evelyn Jegen y John Quinn Imholte"
+    obra: "Treaty of Verdun"
+    ref: "EBSCO Research Starters, 2022"
     tesis: >-
-      Se dice que Francia nace en 843; la autora retrocede hasta la
-      Galia para buscarle raíces más largas.
-    url: https://bibliotheques-numeriques.defense.gouv.fr/impression/document/4e000ba2-ba0f-4abc-ad74-2a237158179c
-    acceso: indirecto
+      Fue un pleito de familia y no de naciones, pero sus divisiones
+      duraron, salvo el reino de en medio.
+    url: https://ebsco.com/research-starters/history/treaty-verdun
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 800-carlomagno

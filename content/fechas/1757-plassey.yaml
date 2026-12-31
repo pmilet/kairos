@@ -13,12 +13,12 @@ quePaso: >-
 porQueEsFecha: >-
   Una compañía mercantil empieza a gobernar. ¿Fue una conquista o un
   golpe palaciego con ayuda extranjera? Clive escribió que los
-  conjurados acudieron a él, y varios historiadores ven una crisis de la
-  corte bengalí que los británicos aprovecharon. Sushil Chaudhury lee
-  los papeles de la propia Compañía y concluye lo contrario: los
-  ingleses montaron la trama y apretaron a unos cómplices que dudaban.
-  De ahí salió un poder que, trece años después, seguía cobrando
-  impuestos en plena hambruna.
+  conjurados acudieron a él, y Sudeep Chakravarti ve una trama bengalí
+  anterior, que los británicos aprovecharon. Sushil Chaudhury lee los
+  papeles de la propia Compañía y concluye lo contrario: los ingleses
+  montaron la trama y apretaron a unos cómplices que dudaban. De ahí
+  salió un poder que, trece años después, seguía cobrando impuestos en
+  plena hambruna.
 lecturas:
   - tipo: fuente
     autor: "Robert Clive"
@@ -40,13 +40,15 @@ lecturas:
     url: https://www.thedailystar.net/in-focus/news/the-road-plassey-1918161
     acceso: directo
   - tipo: historiografía
-    autor: "The Daily Star"
+    autor: "Sudeep Chakravarti"
     obra: "Plassey: Myths and Reality"
+    ref: "The Daily Star, 2022"
     tesis: >-
-      La conjura es anterior a Clive, que se encontró con el terreno
+      La conjura es anterior a Clive y tuvo actores bengalíes, como Mir
+      Jafar y los banqueros Jagat Seth; Clive se encontró con el terreno
       preparado.
     url: https://www.thedailystar.net/views/in-focus/news/plassey-myths-and-reality-3057051
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1707-aurangzeb

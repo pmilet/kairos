@@ -17,9 +17,12 @@ porQueEsFecha: >-
   respuesta: el rey de Bosnia anunció una victoria, Florencia lo
   felicitó y una crónica de Dubrovnik dijo que nadie. La derrota
   sublime, con cena, traidor y reino de los cielos, se fue construyendo.
-  Alexander Greenawalt sitúa en el siglo XIX, con Karadžić y Njegoš, su
-  forma nacional. Milošević la usó en 1989. Dejan Djokić avisa contra el
-  atajo: no hay una línea recta de 1389 a las guerras de los noventa.
+  Alexander Greenawalt sitúa su forma nacional en el siglo XIX, y separa
+  dos nombres que suelen ir juntos: los cantos que recogió Karadžić
+  hablan todavía de acomodo con los otomanos; es Njegoš quien los
+  convierte en un programa de pureza. Milošević invocó la batalla en
+  1989, ante una multitud. Dejan Djokić avisa contra el atajo: no hay
+  una línea recta de 1389 a las guerras de los noventa.
 lecturas:
   - tipo: fuente
     autor: "Tvrtko I de Bosnia y la república de Florencia"
@@ -42,21 +45,23 @@ lecturas:
   - tipo: historiografía
     autor: "Alexander Greenawalt"
     obra: "Kosovo Myths: Karadzic, Njegos, and the Transformation of Serb Memory"
-    ref: "Spaces of Identity, 3"
+    ref: "Spaces of Identity, vol. 3"
     tesis: >-
-      La versión nacional del relato es una transformación moderna de
-      tradiciones anteriores.
+      El mito moderno es en gran parte una construcción nacionalista del
+      XIX: Njegoš, más que los cantos de Karadžić, lo volvió una
+      justificación de la pureza étnica.
     url: https://www.yorku.ca/soi/Vol_3/_HTML/Greenawalt.html
-    acceso: indirecto
+    acceso: directo
   - tipo: historiografía
     autor: "Dejan Djokić"
     obra: "Whose Myth? Which Nation? The Serbian Kosovo Myth Revisited"
     ref: "Goldsmiths, Universidad de Londres"
     tesis: >-
-      La historia del mito no enlaza de forma directa 1389 con las
-      guerras de Yugoslavia.
+      Los mitos nacionales tienen historia propia y rara vez lineal; el
+      de Kosovo no es distinto en lo esencial de los de otros pueblos, y
+      no explica por sí solo las guerras de los noventa.
     url: https://research.gold.ac.uk/id/eprint/3455
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: consecuencia
     id: 1402-ankara
