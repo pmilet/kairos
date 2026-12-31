@@ -3,7 +3,6 @@
 # 18 entre 1990 y 2010 y 22 desde 2010. Como mucho la mitad de las fechas de un
 # tramo caen en Europa e Iberia.
 - { id: 1978-reformas-deng, fecha: { año: 1978, mes: 12, precision: mes }, titulo: "Tercer pleno del XI Comité Central: Deng Xiaoping abre la era de la reforma y la apertura", region: China, lat: 39.9, lon: 116.4, fuente: "https://en.wikipedia.org/wiki/Third_plenary_session_of_the_11th_Central_Committee_of_the_Chinese_Communist_Party" }
-- { id: 1979-revolucion-irani, fecha: { año: 1979, precision: año }, titulo: "Revolución iraní: cae el sah y nace la República Islámica", region: "Oriente Próximo", lat: 35.69, lon: 51.39, fuente: "https://en.wikipedia.org/wiki/Iranian_Revolution" }
 - { id: 1981-sida, fecha: { año: 1981, precision: año }, titulo: "Se describen en Los Ángeles los primeros casos de lo que se llamará sida", region: "América del Norte", lat: 34.05, lon: -118.24, fuente: "https://en.wikipedia.org/wiki/History_of_HIV/AIDS" }
 - { id: 1983-argentina-democracia, fecha: { año: 1983, mes: 10, dia: 30, precision: dia }, titulo: "Elecciones en Argentina: vuelve el gobierno constitucional tras la dictadura", region: "América del Sur", lat: -34.6, lon: -58.38, fuente: "https://en.wikipedia.org/wiki/1983_Argentine_general_election" }
 - { id: 1984-hambruna-etiopia, fecha: { año: 1984, precision: circa }, titulo: "Hambruna de Etiopía, la peor del país en un siglo", region: África, lat: 12.0, lon: 39.5, fuente: "https://en.wikipedia.org/wiki/1983%E2%80%931985_famine_in_Ethiopia" }

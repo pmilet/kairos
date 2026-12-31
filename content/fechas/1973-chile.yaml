@@ -1,0 +1,64 @@
+id: 1973-chile
+titulo: Golpe de Estado en Chile
+rotulo: Golpe en Chile
+fecha: { año: 1973, mes: 9, dia: 11, precision: dia }
+lugar: { nombre: "La Moneda, Santiago", lat: -33.44, lon: -70.65 }
+region: América del Sur
+quePaso: >-
+  Las Fuerzas Armadas se sublevan contra el Gobierno de Salvador
+  Allende, elegido en 1970. La aviación bombardea el palacio de La
+  Moneda. Poco después de las nueve de la mañana Allende habla por
+  última vez por Radio Magallanes, y muere en el palacio, al parecer por
+  su propia mano. Empieza una dictadura militar, encabezada por Augusto
+  Pinochet, que dura hasta 1990.
+porQueEsFecha: >-
+  Durante décadas se leyó como un golpe de Washington. El Senado de
+  Estados Unidos estableció en 1975 que la intervención encubierta en
+  Chile fue amplia y continua, con ocho millones de dólares contra
+  Allende entre 1970 y 1973 y un intento de provocar un golpe en 1970;
+  no halló pruebas de participación directa en el de 1973. La CIA
+  admitió en 2000 que no lo instigó, pero que conocía la conspiración y
+  trataba con algunos conjurados. Harmer desplaza el foco: fue una
+  batalla interamericana, decidida más por la pugna entre Cuba, Chile,
+  Estados Unidos y Brasil que por la de Moscú y Washington. La fecha
+  tampoco está cerrada en Chile. En 2023, a los cincuenta años, un 36 %
+  decía que los militares tuvieron razón, veinte puntos más que en 2013.
+lecturas:
+  - tipo: fuente
+    autor: Salvador Allende
+    obra: Último discurso
+    ref: "Radio Magallanes, 11 de septiembre de 1973, 9:10"
+    tesis: >-
+      Sabe que la radio será acallada. No renuncia: dice que pagará con
+      su vida la lealtad del pueblo y que otros volverán a abrir el
+      camino hacia una sociedad mejor.
+    url: https://es.wikisource.org/wiki/%C3%9Altima_alocuci%C3%B3n_de_Salvador_Allende
+  - tipo: fuente
+    autor: Senado de Estados Unidos, Comité Church
+    obra: "Covert Action in Chile, 1963–1973"
+    ref: "Informe del personal del comité, diciembre de 1975"
+    tesis: >-
+      La intervención encubierta en Chile fue amplia y continua durante
+      una década. No hay pruebas de participación directa en el golpe de
+      1973.
+    url: https://www.intelligence.senate.gov/sites/default/files/94chile.pdf
+  - tipo: historiografía
+    autor: Tanya Harmer
+    obra: "Allende's Chile and the Inter-American Cold War"
+    ref: "University of North Carolina Press, 2011"
+    tesis: >-
+      La batalla por Chile fue parte de una Guerra Fría interamericana
+      con dinámica propia, no un reflejo del pulso entre las dos
+      superpotencias.
+    url: https://researchonline.lse.ac.uk/id/eprint/41549
+relaciones:
+  - tipo: causa
+    id: 1970-allende
+  - tipo: contexto
+    id: 1959-revolucion-cubana
+  - tipo: contexto
+    id: 1964-brasil
+    nota: Brasil, en dictadura desde 1964, es uno de los actores de Harmer.
+  - tipo: contexto
+    id: 2001-11-s
+    nota: El «otro 11 de septiembre».

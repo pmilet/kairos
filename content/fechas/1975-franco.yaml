@@ -1,0 +1,62 @@
+id: 1975-franco
+titulo: Muere Franco
+rotulo: Muere Franco
+fecha: { año: 1975, mes: 11, dia: 20, precision: dia }
+lugar: { nombre: "Ciudad Sanitaria La Paz, Madrid", lat: 40.48, lon: -3.69 }
+region: Iberia
+quePaso: >-
+  Francisco Franco muere de madrugada en un hospital de Madrid, tras
+  semanas de agonía. A las diez de la mañana el presidente del Gobierno,
+  Carlos Arias Navarro, lo anuncia por televisión y lee su testamento
+  político, que pide apoyo para el futuro rey. Dos días después Juan
+  Carlos I es proclamado ante las Cortes franquistas.
+porQueEsFecha: >-
+  Murió el dictador, no la dictadura. Franco murió en la cama, sin que
+  nadie lo derribara, y dejó intactas las leyes y las instituciones del
+  régimen. Por eso Ysàs niega que el franquismo acabe ese día: el
+  proyecto de continuarlo fracasó en unos dieciocho meses, hasta las
+  elecciones de 1977. Discute también los dos relatos más repetidos, el
+  de una democracia concedida desde arriba por el rey y los reformistas,
+  y el de una modernización que llevaba sola a la democracia. Davis
+  subraya el precio del pacto: se negoció a puerta cerrada, y la
+  amnistía de 1977 liberó a los presos políticos a cambio de impedir que
+  se juzgaran los abusos de la dictadura. El día tiene además su sombra.
+  Coincide con el de la muerte de José Antonio Primo de Rivera en 1936,
+  y se ha especulado con que la agonía se prolongó para hacerlos
+  coincidir. Los historiadores actuales lo ven con escepticismo.
+lecturas:
+  - tipo: fuente
+    autor: Francisco Franco
+    obra: Testamento político
+    ref: "Leído por Carlos Arias Navarro en televisión, 20 de noviembre de 1975"
+    tesis: >-
+      Pide perdón a todos, se declara hijo fiel de la Iglesia y exhorta
+      a apoyar con firmeza al nuevo rey.
+    url: https://es.wikisource.org/wiki/Testamento_de_Francisco_Franco
+  - tipo: historiografía
+    autor: Pere Ysàs
+    obra: "La transición española en la democracia: historia y mitos"
+    ref: "En 30 años de la Ley de Amnistía, pp. 19–40"
+    tesis: >-
+      El franquismo no murió con el dictador. Los reformistas del
+      régimen no eran demócratas de partida: aceptaron cambiarlo cuando
+      vieron que reformarlo no bastaba.
+    url: https://vlex.es/vid/transicion-democracia-historia-mitos-193992673
+  - tipo: historiografía
+    autor: Andrea Davis
+    obra: The Death of Franco
+    ref: "Origins, Ohio State University, noviembre de 2020"
+    tesis: >-
+      La transición se pactó a puerta cerrada entre el régimen y la
+      oposición. La Ley de Amnistía de 1977 sigue en vigor y dificulta
+      investigar los crímenes de la dictadura.
+    url: https://origins.osu.edu/milestones/death-franco-spanish-civil-war
+relaciones:
+  - tipo: causa
+    id: 1936-golpe-julio
+    nota: Treinta y nueve años después del golpe.
+  - tipo: contexto
+    id: 1974-claveles
+    nota: En Portugal la dictadura había caído año y medio antes, por un golpe militar.
+  - tipo: consecuencia
+    id: 1978-constitucion
