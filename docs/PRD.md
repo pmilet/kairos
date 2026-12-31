@@ -196,6 +196,8 @@ Desajustes conocidos de la fuente, que el contenido no corrige:
 - Rotula «Sui Empire» la China de la foto de 700 y «Zhoa» el Estado del río Amarillo ya en la de 1500 a. C. En ambos casos el territorio se atribuye a la entidad que lo ocupaba (Tang, Shang).
 - La foto de 1400 sigue dibujando China y Corea dentro del «Great Khanate» mongol, caído en 1368. La China Ming y la Corea Joseon de esos años quedan sin territorio hasta la foto de 1492.
 - La foto de 1200 rotula Egipto como fatimí cuando ya era ayubí, y la de 2000 a. C. pone «Ur» donde en 1753 a. C. estaba la Babilonia de Hammurabi.
+- La foto de 1930 rotula «White Russia» casi toda la Unión Soviética; ese nombre se atribuye a la URSS, que desde 1922 ocupaba también el territorio de los blancos de la foto de 1920.
+- La foto de 1914 sigue llamando «Manchu Empire» a la China republicana, la de 1938 dibuja Manchuria dentro del Imperio del Japón y la de 1900 no distingue el Estado Libre del Congo, que queda sin territorio.
 
 ## 6. Invariantes que el build hace cumplir
 
