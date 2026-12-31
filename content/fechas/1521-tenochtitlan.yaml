@@ -51,11 +51,13 @@ lecturas:
   - tipo: historiografía
     autor: "Matthew Restall"
     obra: "When Montezuma Met Cortés"
-    ref: "Ecco, 2018; reseña de Susan Kellogg en Ethnohistory, 2019"
+    ref: "Ecco, 2018; reseña de Jorge Cañizares-Esguerra en Not Even Past, Universidad de Texas"
     tesis: >-
-      El encuentro entre los dos no fue una rendición. La versión
-      tradicional sale de la propaganda de Cortés.
-    url: https://doi.org/10.1215/00141801-7518102
+      Moctezuma no se rindió. Los españoles pasaron nueve meses alojados
+      en sus palacios, junto a sus jardines y animales, y las decisiones
+      las tomaban los capitanes, no solo Cortés. La versión tradicional
+      sale de su propaganda.
+    url: https://notevenpast.org/?p=17450
     acceso: indirecto
 relaciones:
   - tipo: causa
