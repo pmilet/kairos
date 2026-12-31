@@ -18,9 +18,9 @@ porQueEsFecha: >-
   los clérigos, siguiendo a san Agustín, tenían motivos para callar unas
   expectativas que condenaban. Detrás hay otra disputa, la de si hacia
   el año mil cambió la sociedad de golpe, con el auge de los señores y
-  los castillos, o si la ruptura es un efecto de los documentos. La
-  pregunta que queda es qué miedos propios proyectamos al contar los
-  suyos.
+  los castillos, o si la ruptura es un efecto de los documentos, como
+  sostiene Barthélemy. La pregunta que queda es qué miedos propios
+  proyectamos al contar los suyos.
 lecturas:
   - tipo: fuente
     autor: "Raúl Glaber"
@@ -34,10 +34,12 @@ lecturas:
   - tipo: historiografía
     autor: "Dominique Barthélemy"
     obra: "Miracles de l'an mil"
-    ref: "Armand Colin; reseña en La Vie des idées"
+    ref: "Armand Colin, 2023; reseña de Valentine Ferreira en La Vie des idées"
     tesis: >-
-      Ni terrores ni anarquía. La violencia de los señores tenía reglas
-      y se ha dramatizado en exceso.
+      No hubo un vuelco hacia 970-1050 con el que se hundiera la
+      justicia pública. La violencia de los señores tenía reglas y se ha
+      dramatizado en exceso, y los relatos de milagros ayudaban a
+      contenerla.
     url: https://laviedesidees.fr/Dominique-Barthelemy-Miracles-de-l-an-mil
     acceso: indirecto
   - tipo: historiografía
