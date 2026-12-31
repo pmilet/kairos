@@ -1,0 +1,61 @@
+id: 1644-caida-ming
+titulo: "Li Zicheng toma Pekín: cae la dinastía Ming"
+rotulo: "Caída de los Ming"
+fecha: { año: 1644, mes: 4, dia: 25, precision: dia }
+lugar: { nombre: "Pekín", lat: 39.924, lon: 116.396 }
+region: China
+quePaso: >-
+  El ejército rebelde de Li Zicheng, antiguo empleado de postas, entra
+  en la capital. El emperador Chongzhen se ahorca en la colina que hay
+  detrás del palacio. Pocas semanas después, el general Wu Sangui abre
+  el paso de Shanhai a los manchúes, que derrotan a Li, ocupan Pekín y
+  ya no se marchan: la dinastía Qing durará hasta 1912.
+porQueEsFecha: >-
+  ¿Qué mató a los Ming? El relato clásico reparte la culpa entre
+  emperadores, eunucos, recaudadores y rebeldes. Timothy Brook sigue el
+  precio del grano y señala al clima: fríos y sequías pesaron más que la
+  invasión. Ka-wai Fan pide cautela. La costa pasó hambre y no se
+  rebeló, el frío no golpeó igual en todo el imperio, y el clima solo
+  tumba dinastías a través de graneros, impuestos y cuarteles que no
+  funcionan. La fecha, además, no es un final limpio: en el sur hubo
+  cortes Ming hasta 1662.
+lecturas:
+  - tipo: fuente
+    autor: "Ji Liuqi"
+    obra: "Mingji beilüe (Crónica del norte en el ocaso de los Ming)"
+    ref: "Siglo XVII"
+    tesis: >-
+      Crónica privada, escrita ya bajo los Qing, de las últimas décadas
+      de la dinastía en el norte.
+    url: https://zh.wikisource.org/wiki/明季北略
+    acceso: directo
+  - tipo: historiografía
+    autor: "Timothy Brook"
+    obra: "The Price of Collapse. The Little Ice Age and the Fall of Ming China"
+    ref: "Princeton University Press, 2023"
+    tesis: >-
+      La crisis climática y la subida del precio del grano explican la
+      caída mejor que la invasión manchú.
+    url: https://mpiwg-berlin.mpg.de/node/16075
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Ka-wai Fan"
+    obra: "Revisión de los estudios sobre clima y caída de los Ming"
+    ref: "Climate, 11 (3), 71, 2023"
+    tesis: >-
+      El clima solo no basta: actuó de forma desigual y a través de
+      fallos fiscales, militares y administrativos.
+    url: https://www.mdpi.com/2225-1154/11/3/71/html
+    acceso: directo
+relaciones:
+  - tipo: contexto
+    id: 1648-westfalia
+    nota: "La otra gran crisis del siglo."
+  - tipo: contexto
+    id: 1592-imjin
+    nota: "Una guerra carísima para los Ming."
+  - tipo: consecuencia
+    id: 1689-nerchinsk
+    nota: "Los manchúes, ya como potencia continental."
+  - tipo: consecuencia
+    id: 1720-tibet

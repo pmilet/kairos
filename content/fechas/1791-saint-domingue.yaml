@@ -1,0 +1,61 @@
+id: 1791-saint-domingue
+titulo: "Insurrección de los esclavos de Saint-Domingue"
+rotulo: "Saint-Domingue"
+fecha: { año: 1791, mes: 8, dia: 22, precision: dia }
+lugar: { nombre: "Llanura del Norte, Cap-Français", lat: 19.68, lon: -72.2 }
+region: Caribe
+quePaso: >-
+  En la noche del 22 al 23 de agosto, los esclavos de la llanura del
+  Norte se levantan en la colonia más rica de Francia. En pocas semanas
+  arden cientos de plantaciones. Boukman, uno de los jefes, muere
+  pronto; lo siguen Jean-François, Biassou y, más tarde, Toussaint
+  Louverture. En 1793 la esclavitud queda abolida en la colonia; en
+  1794, en todas las francesas.
+porQueEsFecha: >-
+  La única gran revuelta de esclavos que acabó en un Estado. El relato
+  nacional la hace nacer en Bois Caïman, con un sacrificio y un
+  juramento. Lo que se sabe viene de testimonios tardíos y de un colono
+  hostil, y no coinciden ni en el lugar. David Geggus defiende que la
+  ceremonia existió, aunque distinta de la reunión donde se decidió
+  todo; otros han dudado de ella. La enciclopedia EHNE pone el acento en
+  otra parte: el fuego prendió porque los amos estaban divididos, y los
+  jefes negociaban en nombre del rey.
+lecturas:
+  - tipo: fuente
+    autor: "Antoine Dalmas"
+    obra: "Primeros relatos de la ceremonia de Bois Caïman"
+    ref: "Escrito en 1793-1794, publicado en 1814"
+    tesis: >-
+      Un médico colono, abiertamente hostil, describe el sacrificio de
+      un cerdo negro en vísperas del levantamiento.
+    url: https://sites.miamioh.edu/empire/files/2026/01/1791-Early-accounts-of-the-Bois-Caiman-ceremony.pdf
+    acceso: directo
+  - tipo: historiografía
+    autor: "Duke University"
+    obra: "Debates about Bois Caïman"
+    ref: "The Black Atlantic"
+    tesis: >-
+      Resume la discusión: Geggus separa la asamblea del 14 de agosto de
+      la ceremonia del 21 y defiende que esta ocurrió.
+    url: https://sites.duke.edu/blackatlantic/sample-page/storytelling-and-representation-of-bois-caiman/genealogy-of-bois-caiman-textual-sources/debates-about-bois-caiman
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Encyclopédie d'histoire numérique de l'Europe"
+    obra: "The Saint-Domingue Revolution (August 1791)"
+    ref: "EHNE"
+    tesis: >-
+      No hubo conspiración secreta, sino revuelta de masas, que se
+      extendió sobre todo por la división de los blancos.
+    url: https://ehne.fr/en/encyclopedia/themes/europe-europeans-and-world/europe-and-colonial-wars/saint-domingue-revolution-august-1791
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1789-juego-de-pelota
+    nota: "La declaración de derechos llegó a la colonia; sus dueños no la aplicaron."
+  - tipo: contexto
+    id: 1760-tacky
+    nota: "El precedente jamaicano."
+  - tipo: consecuencia
+    id: 1794-abolicion
+  - tipo: consecuencia
+    id: 1804-haiti

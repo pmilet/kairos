@@ -1,0 +1,51 @@
+id: 1780-tupac-amaru
+titulo: "Empieza la rebelión de Túpac Amaru II"
+rotulo: "Túpac Amaru II"
+fecha: { año: 1780, mes: 11, dia: 4, precision: dia }
+lugar: { nombre: "Tinta", lat: -14.145, lon: -71.407 }
+region: Andes
+quePaso: >-
+  José Gabriel Condorcanqui, cacique de Tungasuca y descendiente de los
+  incas, apresa al corregidor Antonio de Arriaga y días después lo hace
+  ahorcar en la plaza. Con su mujer, Micaela Bastidas, levanta el sur
+  andino contra los repartos, la mita y las aduanas. En mayo de 1781 la
+  familia es ejecutada en el Cuzco. La guerra sigue hasta 1783.
+porQueEsFecha: >-
+  La mayor sublevación de la América española antes de las
+  independencias, con decenas de miles de muertos. ¿Primer grito de la
+  independencia? Él decía actuar en nombre del rey, contra sus malos
+  funcionarios. Charles Walker desplaza el foco: pone a Micaela Bastidas
+  en la dirección del movimiento, muestra el peso de la excomunión y no
+  se detiene en el cadalso, porque la fase más violenta vino después.
+  Tras la derrota se intentó borrar la cultura inca. Se borró peor de lo
+  que se pretendía.
+lecturas:
+  - tipo: fuente
+    autor: "Pedro de Angelis (ed.)"
+    obra: "Relación histórica de los sucesos de la rebelión de José Gabriel Túpac-Amaru en las provincias del Perú, el año de 1780"
+    ref: "Buenos Aires, 1836"
+    tesis: >-
+      El editor atribuye el levantamiento a las extorsiones de los
+      corregidores y a la impunidad que les daban las audiencias.
+    url: https://www.gutenberg.org/ebooks/10293
+    acceso: directo
+  - tipo: historiografía
+    autor: "Charles F. Walker"
+    obra: "La rebelión de Tupac Amaru"
+    ref: "Instituto de Estudios Peruanos, 2015; reseña en Claves"
+    tesis: >-
+      Quería presentarse como brazo justiciero del rey; Bastidas fue
+      central, y la guerra se alarga y se endurece hasta 1783.
+    url: https://ojs.fhce.edu.uy/index.php/claves/article/download/352/284/943
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1572-tupac-amaru
+    nota: "El nombre viene del último inca de Vilcabamba."
+  - tipo: causa
+    id: 1742-juan-santos
+  - tipo: contexto
+    id: 1776-eeuu
+  - tipo: consecuencia
+    id: 1824-ayacucho
+    nota: "La independencia la harían otros."

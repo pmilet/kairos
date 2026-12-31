@@ -1,0 +1,59 @@
+id: 1793-luis-xvi
+titulo: "Ejecución de Luis XVI"
+rotulo: "Luis XVI"
+fecha: { año: 1793, mes: 1, dia: 21, precision: dia }
+lugar: { nombre: "Plaza de la Revolución, París", lat: 48.8656, lon: 2.3212 }
+region: Europa
+quePaso: >-
+  La Convención ha declarado culpable a «Luis Capeto» casi por
+  unanimidad. La pena divide mucho más: la muerte sale por una mayoría
+  mínima, que varía según se cuenten los votos con condiciones. El 21 de
+  enero, en la plaza que hoy se llama de la Concordia, lo guillotinan.
+  Los redobles tapan sus últimas palabras.
+porQueEsFecha: >-
+  Para unos, el acto fundador de la República; para otros, su pecado
+  original. Jean-Clément Martin quita destino a la escena: no era una
+  etapa obligada, sino el resultado de cálculos y compromisos entre
+  facciones, con la calle y las cortes de Europa apretando, y buscaba
+  sostener un Estado en peligro más que consagrar una idea. El
+  Ministerio de Justicia francés reconoce que el procedimiento no fue
+  del todo legal y que la sentencia se sigue discutiendo. En semanas,
+  media Europa estaba en guerra con Francia.
+lecturas:
+  - tipo: fuente
+    autor: "Luis XVI"
+    obra: "Testamento"
+    ref: "25 de diciembre de 1792"
+    tesis: >-
+      Muere católico, perdona a sus enemigos y pide a su hijo que no lo
+      vengue.
+    url: https://fr.wikisource.org/wiki/Testament_de_Louis_XVI
+    acceso: directo
+  - tipo: historiografía
+    autor: "Jean-Clément Martin"
+    obra: "L'exécution du roi"
+    ref: "Perrin, 2021; reseña de Blake Smith"
+    tesis: >-
+      Una decisión contingente y dificilísima, tomada para reforzar un
+      Estado vulnerable.
+    url: https://ageofrevolutions.com/2021/09/20/the-death-of-louis-xvi/
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Ministerio de Justicia de Francia"
+    obra: "El proceso de Luis XVI"
+    tesis: >-
+      El juicio sigue siendo objeto de debate, y su procedimiento no fue
+      perfectamente legal.
+    url: https://www.justice.gouv.fr/actualites/actualite/proces-louis-xvi
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1789-juego-de-pelota
+  - tipo: contrapunto
+    id: 1649-carlos-i
+    nota: "El precedente que todos citaban."
+  - tipo: consecuencia
+    id: 1799-brumario
+  - tipo: consecuencia
+    id: 1814-viena
+    nota: "Los reyes vuelven, con el recuerdo muy presente."

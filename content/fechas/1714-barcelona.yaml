@@ -1,0 +1,67 @@
+id: 1714-barcelona
+titulo: "Barcelona capitula ante las tropas de Felipe V"
+rotulo: "Barcelona, 1714"
+fecha: { año: 1714, mes: 9, dia: 11, precision: dia }
+lugar: { nombre: "Barcelona", lat: 41.387, lon: 2.183 }
+region: Iberia
+quePaso: >-
+  Después de más de un año de sitio, las tropas francesas y españolas
+  del duque de Berwick asaltan la ciudad. Rafael Casanova, conseller en
+  cap, cae herido en la defensa. Los aliados que habían animado a
+  Cataluña a seguir con el archiduque Carlos ya habían firmado la paz.
+  En 1716, el decreto de Nueva Planta suprime las instituciones propias
+  del Principado.
+porQueEsFecha: >-
+  Fue el final de una guerra por la corona de España en la que hubo
+  españoles, y catalanes, en los dos bandos. La fecha como símbolo llegó
+  después: Pere Anguera la rastrea hasta el catalanismo de finales del
+  XIX, con un funeral en 1886, una estatua de Casanova en 1888 y una
+  policía que, al prohibir los actos, ayudó a consolidarlos. Hoy es la
+  fiesta de Cataluña. La Generalitat recuerda la pérdida de las
+  libertades; Jorge Vilches responde que fue guerra de sucesión y no de
+  secesión. Los hechos se discuten poco. Lo que se discute es de quién
+  son.
+lecturas:
+  - tipo: fuente
+    autor: "Felipe V"
+    obra: "Nueva planta de la Real Audiencia del Principado de Cataluña"
+    ref: "1716"
+    tesis: >-
+      Ordena el gobierno del Principado en torno a un capitán general y
+      una Audiencia nombrados por el rey.
+    url: https://es.wikisource.org/wiki/Nueva_planta_de_la_Real_Audiencia_del_Principado_de_Cataluña
+    acceso: directo
+  - tipo: historiografía
+    autor: "Pere Anguera"
+    obra: "El 11 de septiembre. Orígenes y consolidación de la Diada"
+    ref: "Ayer"
+    tesis: >-
+      La conmemoración nace a finales del XIX, y la represión contribuye
+      a afianzarla.
+    url: https://www.revistasmarcialpons.es/index.php/revistaayer/article/download/anguera-el-11-de-septiembre/2541/6102
+    acceso: directo
+  - tipo: historiografía
+    autor: "Generalitat de Catalunya"
+    obra: "Diada Nacional de Catalunya: la efeméride"
+    ref: "Página institucional"
+    tesis: >-
+      Recuerda la derrota y la pérdida de las libertades, en una guerra
+      que en España fue también civil.
+    url: https://tramits.gencat.cat/en/diada-nacional-de-catalunya/historia/efemeride/
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Jorge Vilches"
+    obra: "Tribuna sobre el 11 de septiembre"
+    ref: "El Español, 2017"
+    tesis: >-
+      Fue una guerra de sucesión, no de secesión; lo demás es un mito
+      nacionalista.
+    url: https://www.elespanol.com/opinion/tribunas/20170911/246095389_12.html
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1713-utrecht
+    nota: "Los aliados firman y se van."
+  - tipo: contrapunto
+    id: 1640-portugal
+    nota: "La otra salida de la monarquía de los Austrias, y esta salió bien."

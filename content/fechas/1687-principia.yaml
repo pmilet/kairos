@@ -1,0 +1,60 @@
+id: 1687-principia
+titulo: "Newton publica los Principia"
+rotulo: "Principia"
+fecha: { año: 1687, mes: 7, precision: mes }
+lugar: { nombre: "Londres", lat: 51.507, lon: -0.128 }
+region: Europa
+quePaso: >-
+  Edmond Halley, que ha insistido, corregido pruebas y pagado la
+  impresión, saca a la luz los «Principios matemáticos de la filosofía
+  natural». Con tres leyes del movimiento y una de gravitación, Newton
+  explica a la vez la caída de los cuerpos, las órbitas, las mareas y
+  los cometas. El libro está en latín y casi nadie puede seguirlo.
+porQueEsFecha: >-
+  Se ha contado como el día en que amanece la razón. Keynes, tras leer
+  los manuscritos que había comprado en subasta, lo giró: Newton no fue
+  el primero de esa edad, sino «el último de los magos». Tampoco esa
+  frase convence a todos: Alejandro Jenkins cree que exagera, porque
+  hasta en la alquimia y la teología Newton buscaba significados
+  precisos y racionales, y que el lazo entre alquimia y gravedad está
+  más repetido que probado. Queda lo que hizo el libro: predecir.
+lecturas:
+  - tipo: fuente
+    autor: "Isaac Newton"
+    obra: "The Mathematical Principles of Natural Philosophy"
+    ref: "1687; traducción inglesa de Andrew Motte, 1729"
+    tesis: >-
+      A partir de los movimientos, deducir las fuerzas; y a partir de
+      las fuerzas, todos los demás fenómenos.
+    url: https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)
+    acceso: directo
+  - tipo: historiografía
+    autor: "Daniel Kuehn"
+    obra: "Keynes, Newton and the Royal Society: the events of 1942 and 1943"
+    ref: "Notes and Records of the Royal Society, 67, 2013"
+    tesis: >-
+      Cuenta cómo Keynes llegó a su retrato de Newton como el último de
+      los magos.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3645201
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Alejandro Jenkins"
+    obra: "Isaac Newton's sinister heraldry"
+    ref: "arXiv:1310.7494, 2013"
+    tesis: >-
+      La etiqueta de mago es exagerada: Newton rechazaba la metafísica
+      separada del experimento.
+    url: https://arxiv.org/pdf/1310.7494
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1543-copernico
+  - tipo: causa
+    id: 1633-galileo
+  - tipo: causa
+    id: 1660-royal-society
+  - tipo: consecuencia
+    id: 1769-watt
+    nota: "Un siglo después, la máquina."
+  - tipo: contexto
+    id: 1688-gloriosa
