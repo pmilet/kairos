@@ -16,32 +16,34 @@ quePaso: >-
 porQueEsFecha: >-
   La palabra ya es la disputa. Rusia rechaza «anexión» y habla de
   reunificación; Putin defendió el referéndum como autodeterminación. La
-  Asamblea General habla de ocupación temporal. Tampoco hay acuerdo en el
-  día: Rusia fecha el hecho en el tratado del 18 de marzo; Ucrania, en la
-  ocupación de febrero, que para ella es el comienzo de la guerra. Sasse
-  desmonta el relato de que Crimea «volvía»: en 2014 no había en la
-  península un movimiento para unirse a Rusia, y el sentimiento prorruso
-  se movilizó después de la ocupación, no antes. Lo que entonces pareció
-  un episodio cerrado se lee desde 2022 como el primer acto.
+  Asamblea General habla de ocupación temporal. Tampoco hay acuerdo en
+  el día: Rusia fecha el hecho en el tratado del 18 de marzo; Ucrania,
+  en la ocupación de febrero, que para ella es el comienzo de la guerra.
+  Sasse desmonta el relato de que Crimea «volvía»: en los años noventa
+  sí hubo un movimiento prorruso, pero en 2014 no lo había, y el
+  sentimiento prorruso se movilizó después de la ocupación, no antes. Lo
+  que entonces pareció un episodio cerrado se lee desde 2022 como el
+  primer acto.
 lecturas:
   - tipo: fuente
     autor: Vladímir Putin
     obra: Discurso sobre Crimea
-    ref: "Kremlin, 18 de marzo de 2014; analizado en Russland-Analysen"
+    ref: "Kremlin, 18 de marzo de 2014"
     tesis: >-
-      Justifica la incorporación con argumentos históricos y presenta el
-      referéndum como un acto de autodeterminación.
-    url: https://www.bpb.de/themen/europa/russland-analysen/202223/analyse-geschichtspolitik-statt-voelkerrecht
-    acceso: indirecto
+      Sostiene que el referéndum respetó la democracia y el derecho
+      internacional, invoca el precedente de Kosovo y la historia común,
+      y atribuye el poder de Kiev a un golpe de Estado.
+    url: https://en.wikisource.org/wiki/Address_by_President_of_the_Russian_Federation_on_the_reunification_of_the_Republic_of_Crimea_and_the_city_of_Sevastopol_with_Russia
+    acceso: directo
   - tipo: fuente
     autor: Asamblea General de las Naciones Unidas
     obra: Resolución 68/262
-    ref: "27 de marzo de 2014; cien votos a favor"
+    ref: "27 de marzo de 2014; cien votos a favor, once en contra y 58 abstenciones"
     tesis: >-
       Afirma la integridad territorial de Ucrania dentro de sus
       fronteras reconocidas y niega validez al referéndum.
-    url: https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea
-    acceso: indirecto
+    url: https://digitallibrary.un.org/record/767883/files/A_RES_68_262-EN.pdf?ln=en
+    acceso: directo
   - tipo: historiografía
     autor: Gwendolyn Sasse
     obra: "Revisiting the 2014 Annexation of Crimea"

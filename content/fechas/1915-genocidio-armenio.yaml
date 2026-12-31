@@ -41,12 +41,14 @@ lecturas:
     acceso: indirecto
   - tipo: historiografía
     autor: Taner Akçam
-    obra: Tesis sobre las causas del genocidio
-    ref: "Citada en Wikipedia, Causes of the Armenian genocide"
+    obra: "The Young Turks’ Crime against Humanity"
+    ref: "Princeton University Press, 2012; reseña en Origins, Ohio State University"
     tesis: >-
-      Pesaron más los problemas estructurales del Imperio, de largo
-      recorrido, que las contingencias de la guerra.
-    url: https://en.wikipedia.org/wiki/Causes_of_the_Armenian_genocide
+      No fue una necesidad militar. Pesaron el empeño de homogeneizar
+      Anatolia, anterior a la guerra, el rencor por el acuerdo de
+      reformas de 1914 y las derrotas, vistas como una amenaza a la
+      seguridad nacional.
+    url: https://origins.osu.edu/review/crime-dare-not-speak-its-name
     acceso: indirecto
   - tipo: historiografía
     autor: United States Holocaust Memorial Museum

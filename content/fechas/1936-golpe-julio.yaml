@@ -62,12 +62,13 @@ lecturas:
   - tipo: historiografía
     autor: Stanley G. Payne
     obra: "El camino al 18 de julio: la erosión de la democracia en España"
-    ref: "Espasa, 2016"
+    ref: "Espasa, 2016; conferencia de presentación, 8 de marzo de 2016"
     tesis: >-
-      La democracia se fue deteriorando entre diciembre de 1935 y julio
-      de 1936. La guerra no fue inevitable hasta casi el último momento.
-    url: https://www.goodreads.com/book/show/29589794
-    acceso: indirecto
+      La democracia se deterioró entre diciembre de 1935, cuando
+      Alcalá-Zamora vetó un Gobierno con mayoría parlamentaria, y julio
+      de 1936. La guerra pudo evitarse hasta el 14 o el 15 de julio.
+    url: https://www.libertaddigital.com/club/ilustracion-liberal/67-68/el-camino-al-18-de-julio-stanley-g-payne.html
+    acceso: directo
   - tipo: historiografía
     autor: Julián Casanova
     obra: "The summer of 1936"
