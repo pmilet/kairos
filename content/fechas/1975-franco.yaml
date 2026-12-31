@@ -11,19 +11,20 @@ quePaso: >-
   político, que pide apoyo para el futuro rey. Dos días después Juan
   Carlos I es proclamado ante las Cortes franquistas.
 porQueEsFecha: >-
-  Murió el dictador, no la dictadura. Franco murió en la cama, sin que
-  nadie lo derribara, y dejó intactas las leyes y las instituciones del
-  régimen. Por eso Ysàs niega que el franquismo acabe ese día: el
-  proyecto de continuarlo fracasó en unos dieciocho meses, hasta las
-  elecciones de 1977. Discute también los dos relatos más repetidos, el
-  de una democracia concedida desde arriba por el rey y los reformistas,
-  y el de una modernización que llevaba sola a la democracia. Davis
-  subraya el precio del pacto: se negoció a puerta cerrada, y la
-  amnistía de 1977 liberó a los presos políticos a cambio de impedir que
-  se juzgaran los abusos de la dictadura. El día tiene además su sombra.
-  Coincide con el de la muerte de José Antonio Primo de Rivera en 1936,
-  y se ha especulado con que la agonía se prolongó para hacerlos
-  coincidir. Los historiadores actuales lo ven con escepticismo.
+  Murió el dictador, no la dictadura. Las leyes y las instituciones del
+  régimen seguían en pie. «Franco murió en la cama» es cierto, pero Ysàs
+  avisa de que la frase engaña, porque sugiere una dictadura fuerte:
+  estaba ya en crisis profunda, y el proyecto de continuarla fracasó en
+  unos dieciocho meses, hasta las elecciones de 1977. Discute también
+  los dos relatos más repetidos, el de una democracia concedida desde
+  arriba por el rey y los reformistas, y el de una modernización que
+  llevaba sola a la democracia. Davis subraya el precio del pacto: se
+  negoció a puerta cerrada, y la amnistía de 1977 liberó a los presos
+  políticos a cambio de impedir que se juzgaran los abusos de la
+  dictadura. El día tiene además su sombra. Coincide con el de la muerte
+  de José Antonio Primo de Rivera en 1936, y se ha especulado con que la
+  agonía se prolongó para hacerlos coincidir. Los historiadores actuales
+  lo ven con escepticismo.
 lecturas:
   - tipo: fuente
     autor: Francisco Franco
@@ -39,11 +40,11 @@ lecturas:
     obra: "La transición española en la democracia: historia y mitos"
     ref: "En 30 años de la Ley de Amnistía, pp. 19–40"
     tesis: >-
-      El franquismo no murió con el dictador. Los reformistas del
-      régimen no eran demócratas de partida: aceptaron cambiarlo cuando
-      vieron que reformarlo no bastaba.
+      El franquismo estaba ya en crisis profunda cuando murió el
+      dictador, y por eso fracasó el intento de continuarlo. Los
+      reformistas del régimen no eran demócratas de partida.
     url: https://vlex.es/vid/transicion-democracia-historia-mitos-193992673
-    acceso: directo
+    acceso: indirecto
   - tipo: historiografía
     autor: Andrea Davis
     obra: The Death of Franco

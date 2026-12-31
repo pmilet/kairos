@@ -13,9 +13,10 @@ quePaso: >-
 porQueEsFecha: >-
   Sigue sin saberse cuántos murieron. El recuento oficial no pasa de 54.
   En 2005 los organismos de la ONU atribuyeron al accidente menos de
-  cincuenta muertes directas y previeron hasta cuatro mil a largo plazo.
-  Kate Brown desconfía de esas cifras: nunca hubo un estudio de largo
-  plazo, y Ucrania paga prestaciones a unas 35.000 personas cuyos cónyuges
+  cincuenta muertes directas y previeron hasta cuatro mil a largo plazo,
+  contando solo a las 600.000 personas más expuestas. Kate Brown
+  desconfía de esas cifras: nunca hubo un estudio de largo plazo, y
+  Ucrania paga prestaciones a unas 35.000 personas cuyos cónyuges
   murieron de enfermedades atribuidas a Chernóbil. Otras estimaciones
   llegan a 200.000. La segunda disputa es política. Gorbachov escribió
   en 2006 que Chernóbil, más que la perestroika, fue quizá la verdadera
@@ -29,9 +30,9 @@ lecturas:
     ref: "2005"
     tesis: >-
       Menos de cincuenta muertes atribuidas directamente a la radiación
-      hasta 2005. Hasta 4.000 personas podrían morir a la larga. Unos
-      4.000 casos de cáncer de tiroides, sobre todo en quienes eran
-      niños.
+      hasta 2005. Hasta 4.000 personas podrían morir a la larga entre
+      las 600.000 más expuestas. Unos 4.000 casos de cáncer de tiroides,
+      sobre todo en quienes eran niños.
     url: https://www.who.int/news/item/05-09-2005-chernobyl-the-true-scale-of-the-accident
     acceso: indirecto
   - tipo: fuente
