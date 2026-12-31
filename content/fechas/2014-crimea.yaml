@@ -1,0 +1,61 @@
+id: 2014-crimea
+titulo: Rusia se anexiona Crimea
+rotulo: Crimea
+fecha: { año: 2014, mes: 3, dia: 18, precision: dia }
+notaFecha: >-
+  El 18 de marzo se firma en Moscú el tratado de adhesión. La ocupación
+  había empezado en febrero y el referéndum fue el 16 de marzo.
+lugar: { nombre: "Simferópol, Crimea", lat: 44.95, lon: 34.1 }
+region: Europa oriental
+quePaso: >-
+  Fuerzas especiales rusas ocupan la península en febrero. El 16 de
+  marzo se celebra bajo ese control un referéndum que no ofrece mantener
+  el estatus vigente, y dos días después Putin firma en Moscú el tratado
+  de adhesión con los dirigentes de Crimea. El 27 de marzo la Asamblea
+  General de la ONU declara inválido el referéndum.
+porQueEsFecha: >-
+  La palabra ya es la disputa. Rusia rechaza «anexión» y habla de
+  reunificación; Putin defendió el referéndum como autodeterminación. La
+  Asamblea General habla de ocupación temporal. Tampoco hay acuerdo en el
+  día: Rusia fecha el hecho en el tratado del 18 de marzo; Ucrania, en la
+  ocupación de febrero, que para ella es el comienzo de la guerra. Sasse
+  desmonta el relato de que Crimea «volvía»: en 2014 no había en la
+  península un movimiento para unirse a Rusia, y el sentimiento prorruso
+  se movilizó después de la ocupación, no antes. Lo que entonces pareció
+  un episodio cerrado se lee desde 2022 como el primer acto.
+lecturas:
+  - tipo: fuente
+    autor: Vladímir Putin
+    obra: Discurso sobre Crimea
+    ref: "Kremlin, 18 de marzo de 2014; analizado en Russland-Analysen"
+    tesis: >-
+      Justifica la incorporación con argumentos históricos y presenta el
+      referéndum como un acto de autodeterminación.
+    url: https://www.bpb.de/themen/europa/russland-analysen/202223/analyse-geschichtspolitik-statt-voelkerrecht
+  - tipo: fuente
+    autor: Asamblea General de las Naciones Unidas
+    obra: Resolución 68/262
+    ref: "27 de marzo de 2014; cien votos a favor"
+    tesis: >-
+      Afirma la integridad territorial de Ucrania dentro de sus
+      fronteras reconocidas y niega validez al referéndum.
+    url: https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea
+  - tipo: historiografía
+    autor: Gwendolyn Sasse
+    obra: "Revisiting the 2014 Annexation of Crimea"
+    ref: "ZOiS y Carnegie Europe, 15 de marzo de 2017"
+    tesis: >-
+      Fue una violación del derecho internacional preparada de antemano
+      para crear hechos consumados. La historia de Crimea es multiétnica,
+      con el kanato y los tártaros deportados en 1944, y no se reduce a
+      su vínculo con Rusia desde 1783.
+    url: https://carnegieendowment.org/posts/2017/03/revisiting-the-2014-annexation-of-crimea
+relaciones:
+  - tipo: causa
+    id: 2013-euromaidan
+    nota: La caída de Yanukóvich abre la ocasión.
+  - tipo: consecuencia
+    id: 2022-invasion-ucrania
+    nota: Ocho años después, la invasión a gran escala.
+  - tipo: contexto
+    id: 1991-fin-urss

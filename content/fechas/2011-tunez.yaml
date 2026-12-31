@@ -1,0 +1,49 @@
+id: 2011-tunez
+titulo: Ben Ali huye de Túnez
+rotulo: Túnez, 14 de enero
+fecha: { año: 2011, mes: 1, dia: 14, precision: dia }
+notaFecha: La otra fecha de la revolución es el 17 de diciembre de 2010.
+lugar: { nombre: Túnez, lat: 36.8, lon: 10.18 }
+region: África
+quePaso: >-
+  Tras cuatro semanas de protestas, el presidente Zine el Abidine Ben Ali
+  huye a Arabia Saudí y terminan sus veintitrés años en el poder. Todo
+  había empezado el 17 de diciembre en Sidi Bouzid, cuando el vendedor
+  ambulante Mohamed Bouazizi se prendió fuego. La revuelta se contagia al
+  resto del mundo árabe.
+porQueEsFecha: >-
+  Los tunecinos discuten cuál de las dos es la fecha. Desde 2011 la
+  fiesta nacional fue el 14 de enero, salvo en Sidi Bouzid, que siempre
+  celebró el 17 de diciembre. La Constitución de 2014 buscó un arreglo y
+  habla de la revolución «del 17 de diciembre al 14 de enero». En 2021 el
+  presidente Saied trasladó la fiesta al 17 de diciembre: el 14 de enero,
+  dijo, la revolución fue secuestrada. Elegir día es elegir entre el
+  interior y la capital, entre el estallido y el desenlace. También se
+  discute el nombre. «Revolución de los jazmines» vino de fuera y no
+  cuajó; en Túnez se habla de la revolución de la dignidad.
+lecturas:
+  - tipo: fuente
+    autor: Kais Saied
+    obra: Declaración ante el Consejo de Ministros
+    ref: "Palacio de Cartago, 2 de diciembre de 2021"
+    tesis: >-
+      El día de la revolución es el 17 de diciembre y no el 14 de enero.
+      La explosión empezó en Sidi Bouzid, y la revolución sigue abierta.
+    url: https://www.africanews.com/2021/12/03/tunisia-president-saied-changes-revolution-commemoration-date-to-december-17/
+  - tipo: historiografía
+    autor: Guillaume Mazeau
+    obra: Revolutionary Roundup
+    ref: "Books and Ideas (La Vie des idées), 27 de junio de 2013"
+    tesis: >-
+      Muchos comentaristas occidentales la leyeron como una repetición
+      de 1789 o de 1848. Fue un hecho híbrido, moldeado por la historia
+      local, que muchos tunecinos vivieron como una segunda
+      independencia.
+    url: https://mail.laviedesidees.fr/Revolutionary-Roundup
+relaciones:
+  - tipo: consecuencia
+    id: 2011-guerra-siria
+    nota: La oleada llega a Siria en marzo.
+  - tipo: contexto
+    id: 1848-revoluciones
+    nota: «Primavera árabe» toma el nombre de la de 1848.
