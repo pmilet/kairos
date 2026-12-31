@@ -33,7 +33,7 @@
 - { nombre: Estados Pontificios, desde: 756, hasta: 1870, mapa: ["Papal States"] }
 - { nombre: República de Venecia, desde: 697, hasta: 1797, mapa: ["Venice"] }
 - { nombre: República de Florencia, desde: 1115, hasta: 1532, mapa: ["Florence"] }
-- { nombre: Imperio otomano, desde: 1299, hasta: 1922, mapa: ["Ottoman Empire"] }
+- { nombre: Imperio otomano, desde: 1299, hasta: 1922, mapa: ["Ottoman Empire", "Ottoman Sultanate"] }
 - { nombre: Sultanato mameluco de Egipto, desde: 1250, hasta: 1517, mapa: ["Mamluke Sultanate"] }
 - { nombre: Gran Principado de Moscú, desde: 1283, hasta: 1547, mapa: ["Grand Duchy of Moscow"] }
 - { nombre: Unión de Polonia y Lituania bajo los Jagellones, desde: 1386, hasta: 1569, mapa: ["Poland-Lithuania"] }
@@ -51,7 +51,7 @@
 - { nombre: Reino Unido, desde: 1801, mapa: ["United Kingdom", "United Kingdom of Great Britain and Ireland"] }
 - { nombre: República Federal de Alemania (occidental), desde: 1949, hasta: 1990, mapa: ["West Germany"] }
 - { nombre: República Democrática Alemana, desde: 1949, hasta: 1990, mapa: ["East Germany"] }
-- { nombre: Unión Soviética, desde: 1922, hasta: 1991, mapa: ["USSR"] }
+- { nombre: Unión Soviética, desde: 1922, hasta: 1991, mapa: ["USSR", "White Russia", "Far Eastern SSR"] }
 - { nombre: Checoslovaquia, desde: 1918, hasta: 1992, mapa: ["Czechoslovakia"] }
 - { nombre: República Popular de Polonia, desde: 1947, hasta: 1989, mapa: ["Poland"] }
 - { nombre: Yugoslavia socialista, desde: 1945, hasta: 1992, mapa: ["Yugoslavia"] }
@@ -172,7 +172,7 @@
 - { nombre: "Imperio de Malí", desde: 1235, hasta: 1600, mapa: ["Mali"] }
 - { nombre: "Horda de Oro", desde: 1242, hasta: 1502, mapa: ["Khanate of the Golden Horde", "Blue Horde", "Golden Horde"] }
 - { nombre: "Ilkanato", desde: 1256, hasta: 1335, mapa: ["Ilkhanate"] }
-- { nombre: "Etiopía salomónica", desde: 1270, hasta: 1974, mapa: ["Ethiopia"] }
+- { nombre: "Etiopía salomónica", desde: 1270, hasta: 1974, mapa: ["Ethiopia", "Abyssinia", "Ethiopia (Italy)"] }
 - { nombre: "China Yuan", desde: 1271, hasta: 1368, mapa: ["Great Khanate"] }
 - { nombre: "Imperio de Vijayanagara", desde: 1336, hasta: 1646, mapa: ["Vijayanagara"] }
 - { nombre: "Imperio timúrida", desde: 1370, hasta: 1507, mapa: ["Timurid Empire"] }
@@ -187,9 +187,63 @@
 - { nombre: "Tercera República francesa", desde: 1870, hasta: 1940, mapa: ["France"] }
 - { nombre: "Cuarta República francesa", desde: 1946, hasta: 1958, mapa: ["France"] }
 # Estados que nacen en las fichas de 1860–1880.
-- { nombre: "Imperio del Japón", desde: 1868, hasta: 1947, mapa: ["Imperial Japan", "Empire of Japan"] }
+- { nombre: "Imperio del Japón", desde: 1868, hasta: 1947, mapa: ["Imperial Japan", "Empire of Japan", "Japan (USA)"] }
 - { nombre: "Imperio alemán", desde: 1871, hasta: 1918, mapa: ["Germany", "German Empire", "North German Confederation"] }
 # Estados de las fichas de 1880–1900.
 - { nombre: "España de la Restauración", desde: 1874, hasta: 1931, mapa: ["Spain"] }
 - { nombre: "Imperio del Brasil", desde: 1822, hasta: 1889, mapa: ["Kingdom of Brazil"] }
 - { nombre: "Reino de Italia", desde: 1861, hasta: 1946, mapa: ["Italy", "Kingdom of Italy"] }
+# Entidades de 1870–1945 y sus vecinas: el periodo estaba casi vacío.
+- { nombre: "Sexenio Democrático español", desde: 1868, hasta: 1874, mapa: ["Spain"] }
+- { nombre: "Segunda República española", desde: 1931, hasta: 1939, mapa: ["Spain"] }
+- { nombre: "Imperio austrohúngaro", desde: 1867, hasta: 1918, mapa: ["Austria Hungary", "Austro-Hungarian Empire"] }
+- { nombre: "República de Weimar", desde: 1918, hasta: 1933, mapa: ["Germany"] }
+- { nombre: "Alemania nazi", desde: 1933, hasta: 1945, mapa: ["Germany"] }
+- { nombre: "Alemania ocupada por los Aliados", desde: 1945, hasta: 1949, mapa: ["Germany (France)", "Germany (Soviet)", "Germany (UK)", "Germany (USA)"] }
+- { nombre: "Francia de Vichy", desde: 1940, hasta: 1944, mapa: ["France"] }
+- { nombre: "Gobierno Provisional de la República Francesa", desde: 1944, hasta: 1946, mapa: ["France"] }
+- { nombre: "República Portuguesa", desde: 1910, mapa: ["Portugal"] }
+- { nombre: "República de Turquía", desde: 1923, mapa: ["Turkey", "Republic of Turkey"] }
+- { nombre: "Rusia soviética", desde: 1917, hasta: 1922, mapa: ["USSR"] }
+- { nombre: "Segunda República polaca", desde: 1918, hasta: 1939, mapa: ["Poland"] }
+- { nombre: "Reino de Yugoslavia", desde: 1918, hasta: 1941, mapa: ["Yugoslavia"] }
+- { nombre: "Serbia independiente", desde: 1878, hasta: 1918, mapa: ["Serbia"] }
+- { nombre: "Reino de Grecia", desde: 1832, hasta: 1924, mapa: ["Greece"] }
+- { nombre: "Austria de entreguerras", desde: 1918, hasta: 1938, mapa: ["Austria"] }
+- { nombre: "Reino de los Países Bajos", desde: 1839, mapa: ["Netherlands"] }
+- { nombre: "República Italiana", desde: 1946, mapa: ["Italy"] }
+- { nombre: "México independiente", desde: 1821, hasta: 1876, mapa: ["Mexico"] }
+- { nombre: "México del Porfiriato", desde: 1876, hasta: 1911, mapa: ["Mexico"] }
+- { nombre: "México de la Revolución", desde: 1911, hasta: 1929, mapa: ["Mexico"] }
+- { nombre: "Primera República brasileña", desde: 1889, hasta: 1930, mapa: ["Brazil"] }
+- { nombre: "Brasil de Vargas", desde: 1930, hasta: 1945, mapa: ["Brazil"] }
+- { nombre: "Cuarta República brasileña", desde: 1946, hasta: 1964, mapa: ["Brazil"] }
+- { nombre: "República Argentina", desde: 1862, mapa: ["Argentina"] }
+- { nombre: "República de Cuba", desde: 1902, hasta: 1959, mapa: ["Cuba"] }
+- { nombre: "Canadá", desde: 1867, mapa: ["Canada"] }
+- { nombre: "República de China", desde: 1912, hasta: 1949, mapa: ["Chinese Warlords", "Chinese warlords", "China", "Manchu Empire"] }
+- { nombre: "Manchukuo", desde: 1932, hasta: 1945, mapa: ["Manchuria"] }
+- { nombre: "Raj británico", desde: 1858, hasta: 1947, mapa: ["British Raj", "India"] }
+- { nombre: "Imperio de Corea", desde: 1897, hasta: 1910, mapa: ["Korea"] }
+- { nombre: "Corea bajo dominio japonés", desde: 1910, hasta: 1945 }
+- { nombre: "Siam, reino de Rattanakosin", desde: 1782, hasta: 1939, mapa: ["Rattanakosin Kingdom", "Siam"] }
+- { nombre: "Tailandia", desde: 1939, mapa: ["Thailand", "Siam"] }
+- { nombre: "Persia kayar", desde: 1789, hasta: 1925, mapa: ["Persia", "Iran"] }
+- { nombre: "Irán pahlaví", desde: 1925, hasta: 1979, mapa: ["Iran"] }
+- { nombre: "Indias Orientales Neerlandesas", desde: 1800, hasta: 1949, mapa: ["Dutch East Indies", "Netherlands Indies", "Indonesia"] }
+- { nombre: "Indochina francesa", desde: 1887, hasta: 1954, mapa: ["French Indochina", "French Indo-China", "Tonkin", "Annam", "Cochin China"] }
+- { nombre: "Arabia Saudí", desde: 1932, mapa: ["Saudi Arabia"] }
+- { nombre: "Japón de posguerra", desde: 1947, mapa: ["Japan", "Japan (USA)"] }
+- { nombre: "Filipinas bajo administración estadounidense", desde: 1898, hasta: 1946, mapa: ["Philippines"] }
+- { nombre: "Estado Libre del Congo", desde: 1885, hasta: 1908 }
+- { nombre: "Congo Belga", desde: 1908, hasta: 1960, mapa: ["Belgian Congo", "Zaire (Belgium)", "Zaire"] }
+- { nombre: "Unión Sudafricana", desde: 1910, hasta: 1961, mapa: ["Union of South Africa", "South Africa"] }
+- { nombre: "Egipto bajo ocupación británica", desde: 1882, hasta: 1922, mapa: ["Egypt"] }
+- { nombre: "Reino de Egipto", desde: 1922, hasta: 1953, mapa: ["Egypt"] }
+- { nombre: "Liberia", desde: 1847, mapa: ["Liberia"] }
+- { nombre: "África Occidental Francesa", desde: 1895, hasta: 1958, mapa: ["French West Africa"] }
+- { nombre: "Argelia francesa", desde: 1830, hasta: 1962, mapa: ["Algeria", "Algeria (FR)", "Algeria (France)"] }
+- { nombre: "Sultanato de Marruecos (alauí)", desde: 1666, hasta: 1912, mapa: ["Morocco"] }
+- { nombre: "Protectorado francés de Marruecos", desde: 1912, hasta: 1956, mapa: ["Morocco", "Morocco (France)"] }
+- { nombre: "Mancomunidad de Australia", desde: 1901, mapa: ["Australia"] }
+- { nombre: "Nueva Zelanda", desde: 1841, mapa: ["New Zealand"] }
