@@ -1,0 +1,54 @@
+id: 1898-tratado-paris
+titulo: Tratado de París entre España y Estados Unidos
+rotulo: Tratado de París
+fecha: { año: 1898, mes: 12, dia: 10, precision: dia }
+lugar: { nombre: París, lat: 48.86, lon: 2.32 }
+region: Iberia
+quePaso: >-
+  España y Estados Unidos firman la paz. España renuncia a Cuba y cede
+  Puerto Rico, Guam y las Filipinas, estas a cambio de veinte millones de
+  dólares. Las negociaciones habían empezado el 1 de octubre. Cubanos,
+  puertorriqueños, guameños y filipinos no participan.
+porQueEsFecha: >-
+  Un tratado y tres fechas. Para España es «el Desastre», pero ese nombre
+  lo pusieron políticos e intelectuales: la mayoría de la población
+  reaccionó con alivio o indiferencia. La historiografía reciente ha
+  desdramatizado la derrota. El régimen de la Restauración sobrevivió, la
+  economía siguió creciendo, y la crisis se lee como cambio y no como
+  fracaso en todos los órdenes. Para Estados Unidos es el arranque de un
+  imperio de ultramar. Para Cuba y Filipinas, un cambio de metrópoli
+  decidido sin ellas.
+lecturas:
+  - tipo: fuente
+    autor: España y Estados Unidos
+    obra: Tratado de paz
+    ref: "París, 10 de diciembre de 1898; en vigor el 11 de abril de 1899"
+    tesis: >-
+      España renuncia a su soberanía sobre Cuba y cede a Estados Unidos
+      Puerto Rico, Guam y el archipiélago filipino.
+    url: https://www.ruhr-uni-bochum.de/gna/Quellensammlung/07/07_treatyofpeacewithspain_1898.htm
+  - tipo: historiografía
+    autor: María Dolores Elizalde Pérez-Grueso
+    obra: "Balance del 98. Un punto de inflexión en la modernización de España… o la desdramatización de una derrota"
+    tesis: >-
+      El 98 no es ya solo «el Desastre». Fue una construcción de las
+      élites, y hoy se lee como punto de inflexión en una modernización
+      que comparte rasgos con la de otros países europeos.
+    url: https://www.cepc.es/sites/default/files/2023-04/26601mariadoloreselizaldeperez-grueso.pdf
+  - tipo: historiografía
+    autor: Juan Pan-Montojo (coord.)
+    obra: "Más se perdió en Cuba. España, 1898 y la crisis de fin de siglo"
+    ref: "1998; reseña de Rafael Núñez Florencio, «Menos se perdió en Cuba», Revista de Libros, 1 de septiembre de 1998"
+    tesis: >-
+      Estudia el 98 como crisis de fin de siglo: sus antecedentes y sus
+      consecuencias ocupan casi todo el libro, y la guerra colonial, unas
+      pocas páginas.
+    url: https://www.revistadelibros.com/la-guerra-de-cuba-1898/?pdf=6366
+relaciones:
+  - tipo: causa
+    id: 1895-guerra-cuba
+  - tipo: contrapunto
+    id: 1824-ayacucho
+    nota: El imperio continental se había perdido en 1824; el nombre de Desastre quedó para 1898.
+  - tipo: contexto
+    id: 1823-monroe

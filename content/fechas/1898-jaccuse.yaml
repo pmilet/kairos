@@ -1,0 +1,51 @@
+id: 1898-jaccuse
+titulo: Zola publica «J'accuse…!»
+rotulo: J'accuse
+fecha: { año: 1898, mes: 1, dia: 13, precision: dia }
+lugar: { nombre: "Redacción de L'Aurore, rue Montmartre, París", lat: 48.8686, lon: 2.3437 }
+region: Europa
+quePaso: >-
+  El diario L'Aurore publica en primera página la carta abierta de Émile
+  Zola al presidente Félix Faure sobre la condena del capitán Alfred
+  Dreyfus. Zola señala por su nombre a los responsables. Es procesado y
+  se refugia en Inglaterra. Dreyfus no será rehabilitado hasta 1906;
+  Zola había muerto en 1902.
+porQueEsFecha: >-
+  Es fecha por lo que hizo nacer más que por lo que consiguió. Charle
+  mostró que la palabra «intelectuales», como nombre de un grupo que
+  interviene en política en nombre de valores universales, aparece
+  entonces: un neologismo que se esperaba pasajero y que se quedó. Nació
+  entre insultos, como etiqueta de combate. Y la fecha tiene su reverso:
+  en los dos meses siguientes hubo disturbios antisemitas en París y en
+  muchas ciudades de provincias. El 13 de enero funda a la vez la figura
+  del escritor comprometido y la Francia partida en dos del caso Dreyfus.
+lecturas:
+  - tipo: fuente
+    autor: Émile Zola
+    obra: "J'accuse…! Lettre au président de la République"
+    ref: "L'Aurore, 13 de enero de 1898"
+    tesis: >-
+      Acusa uno por uno a los militares que condenaron a un inocente y
+      encubrieron al culpable, y asume que lo procesarán por decirlo.
+    url: https://www.gutenberg.org/ebooks/76045
+  - tipo: historiografía
+    autor: Christophe Charle
+    obra: "Naissance des « intellectuels », 1880-1900"
+    ref: "Éditions de Minuit, 1990; edición inglesa revisada, Polity, 2015"
+    tesis: >-
+      El término «intelectuales» surge con el caso Dreyfus para nombrar a
+      una vanguardia que desafía el orden establecido. Las ambigüedades
+      del concepto venían de antes.
+    url: https://www.ihmc.ens.psl.eu/Birth-of-the-Intellectuals-1880-1900
+  - tipo: historiografía
+    autor: Joseph Jurt
+    obra: "Au nom de la vérité et de la justice. Les valeurs littéraires dans le champ politique au moment de l'affaire Dreyfus"
+    tesis: >-
+      Los valores del campo literario, verdad y justicia, entran en el
+      político. A la vez, 1898 empieza con disturbios antisemitas, y Zola
+      reprocha al gobierno no hacer nada contra quienes los alientan.
+    url: https://freidok.uni-freiburg.de/dnb/download/10667
+relaciones:
+  - tipo: contexto
+    id: 1871-imperio-aleman
+    nota: Dreyfus era alsaciano, y la derrota de 1871 pesa sobre todo el caso.

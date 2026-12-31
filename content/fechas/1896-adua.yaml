@@ -1,0 +1,57 @@
+id: 1896-adua
+titulo: Batalla de Adua
+rotulo: Adua
+fecha: { año: 1896, mes: 3, dia: 1, precision: dia }
+lugar: { nombre: "Adua, en el Tigré", lat: 14.17, lon: 38.9 }
+region: África
+quePaso: >-
+  El ejército del emperador Menelik II derrota cerca de Adua a la fuerza
+  italiana que invadía Etiopía; por la tarde los italianos se retiran en
+  desbandada hacia Eritrea. La guerra venía del tratado de Wuchale, cuya
+  versión italiana hacía de Etiopía un protectorado. En Italia cae el
+  gobierno.
+porQueEsFecha: >-
+  Adua tiene dos fechas dentro. Hacia fuera, es el día en que se rompe
+  una certeza de la época: que tarde o temprano todos los africanos
+  quedarían bajo dominio europeo. Jonas la llama un mundo vuelto del
+  revés y la lee como anuncio del siglo que venía. Hacia dentro, Bahru
+  Zewde la presenta como hito en la creación de la Etiopía moderna, que
+  la conmemora desde su séptimo aniversario. Etiopía pasó de anomalía en
+  la era del reparto a precedente de la liberación africana, medio siglo
+  antes de que esta llegara.
+lecturas:
+  - tipo: fuente
+    autor: Menelik de Shewa y Pietro Antonelli
+    obra: Tratado de Wuchale, artículo 17
+    ref: "2 de mayo de 1889"
+    tesis: >-
+      En la versión italiana, el emperador queda obligado a llevar sus
+      asuntos exteriores a través de Italia. Las dos versiones no dicen
+      lo mismo, y de ahí sale la guerra.
+    url: https://en.wikipedia.org/wiki/Battle_of_Adwa
+  - tipo: historiografía
+    autor: Raymond Jonas
+    obra: "The Battle of Adwa: African Victory in the Age of Empire"
+    ref: "Harvard University Press, 2011"
+    tesis: >-
+      Al defender su independencia, Etiopía reabrió cuestiones de raza e
+      imperio que se daban por cerradas.
+    url: https://history.washington.edu/research/books/battle-adwa-african-victory-age-empire
+  - tipo: historiografía
+    autor: Bahru Zewde
+    obra: "Adwa: «A Milestone in the Creation of Modern Ethiopia»"
+    ref: "Reseña del libro de Jonas, Africa Review of Books, CODESRIA"
+    tesis: >-
+      Pocos hechos han marcado tanto el rumbo posterior de Etiopía como
+      esta victoria.
+    url: https://journals.codesria.org/index.php/arb/article/download/4865/5165
+relaciones:
+  - tipo: causa
+    id: 1885-conferencia-berlin
+    nota: Italia llega al reparto cuando casi todo está tomado.
+  - tipo: contrapunto
+    id: 1879-isandlwana
+    nota: Los zulúes también vencieron una batalla, pero perdieron la guerra.
+  - tipo: consecuencia
+    id: 1935-etiopia
+    nota: Italia vuelve casi cuarenta años después.
