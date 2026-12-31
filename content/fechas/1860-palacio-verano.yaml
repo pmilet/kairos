@@ -1,5 +1,5 @@
 id: 1860-palacio-verano
-titulo: "Tropas británicas y francesas saquean y queman el Palacio de Verano"
+titulo: "Un ejército anglofrancés saquea el Palacio de Verano y los británicos lo incendian"
 rotulo: "Palacio de Verano"
 fecha: { año: 1860, mes: 10, dia: 18, precision: dia }
 lugar: { nombre: "Yuanmingyuan, Pekín", lat: 40.008, lon: 116.298 }
@@ -9,7 +9,8 @@ quePaso: >-
   a Pekín y saquea durante días el Yuanmingyuan, el conjunto de jardines
   y palacios del emperador. El 18 de octubre lord Elgin manda
   incendiarlo, en represalia por la tortura y muerte de varios
-  prisioneros. Arde durante días. China firma el tratado que le imponen.
+  prisioneros. Lo hacen los británicos, en dos días. China firma el
+  tratado que le imponen.
 porQueEsFecha: >-
   Pocas fechas pesan tanto en China y se conocen tan poco en Europa.
   Ringmar se pregunta cómo pudieron hacerlo quienes decían llevar la

@@ -33,11 +33,11 @@ lecturas:
   - tipo: historiografía
     autor: "Denis Feeney"
     obra: "Caesar's Calendar: Ancient Time and the Beginnings of History"
-    ref: "University of California Press, 2007; reseña de T. P. Wiseman en London Review of Books"
+    ref: "University of California Press, 2007"
     tesis: >-
       Fechar la fundación fue una operación cultural: insertar a Roma en
       la cronología griega y decidir dónde acaba el mito.
-    url: https://www.lrb.co.uk/v29/n20/tp-wiseman/when-demigods-walked-the-earth
+    url: https://doi.org/10.1525/9780520933767
     acceso: indirecto
   - tipo: historiografía
     autor: "Andrea Carandini"
@@ -48,6 +48,17 @@ lecturas:
       planificada, y la leyenda conserva un núcleo histórico.
     url: https://archive.archaeology.org/0707/abstracts/rome.html
     acceso: indirecto
+  - tipo: historiografía
+    autor: "T. P. Wiseman"
+    obra: "When Demigods Walked the Earth"
+    ref: "London Review of Books, 29 (20), 2007"
+    tesis: >-
+      Los muros del Palatino, de hacia 730 a. C., muestran que los
+      primeros núcleos seguían separados. Los propios romanos no se
+      ponían de acuerdo: Nevio situaba la fundación hacia 1130 a. C. y
+      Fabio Píctor en 747.
+    url: https://www.lrb.co.uk/v29/n20/tp-wiseman/when-demigods-walked-the-earth
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 776ac-juegos-olimpicos

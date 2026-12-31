@@ -16,9 +16,9 @@ porQueEsFecha: >-
   detestaba, le dedica una frase: decía honrarlos, pero buscaba que
   pagaran los impuestos de los ciudadanos. El texto solo se conserva en
   un papiro roto de Giessen, publicado en 1910, donde el emperador habla
-  de dar gracias a los dioses. Imrie cree que la razón fiscal no debe
-  descartarse, y la une a otras: el asesinato reciente de su hermano
-  Geta, la imitación de Alejandro, el ejército. La lectura moderna, un
+  de dar gracias a los dioses. Imrie cree que Dion acierta en parte y
+  busca la razón de fondo en otro sitio: Caracalla acababa de matar a su
+  hermano Geta y tenía que rehacer la dinastía. La lectura moderna, un
   paso hacia la igualdad universal, es la que menos se apoya en los
   textos.
 lecturas:
@@ -41,11 +41,13 @@ lecturas:
     acceso: directo
   - tipo: historiografía
     autor: "Alex Imrie"
-    obra: "The Antonine Constitution: An Edict for the Caracallan Empire"
-    ref: "Tesis de la Universidad de Edimburgo; publicada por Brill, 2018"
+    obra: "Constitutio Antoniniana: An Edict for the Caracallan Empire"
+    ref: "Tesis de la Universidad de Edimburgo, 2015; publicada por Brill en 2018"
     tesis: >-
-      No hubo una sola causa. El motivo fiscal es verosímil y se suma a
-      la necesidad de legitimarse y a la emulación de Alejandro.
+      Tras asesinar a su hermano Geta, Caracalla rehízo la imagen de la
+      dinastía, y el edicto fue una herramienta de ese programa. El
+      motivo fiscal que da Dion también es real, aunque sus detalles
+      sean dudosos.
     url: https://era.ed.ac.uk/handle/1842/33299
     acceso: directo
 relaciones:
