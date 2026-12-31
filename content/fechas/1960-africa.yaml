@@ -1,0 +1,77 @@
+id: 1960-africa
+titulo: "Año de África: diecisiete países se independizan"
+rotulo: Año de África
+fecha: { año: 1960, precision: año }
+notaFecha: >-
+  No tiene día: las independencias van de enero a noviembre. El lugar es
+  el del Congo, independiente el 30 de junio y en crisis a las pocas
+  semanas.
+lugar: { nombre: "Léopoldville (hoy Kinshasa)", lat: -4.32, lon: 15.31 }
+region: África
+quePaso: >-
+  Diecisiete países africanos alcanzan la independencia en un solo año:
+  la mayoría eran colonias francesas, y con ellas el Congo belga,
+  Nigeria y Somalia. En febrero el primer ministro británico Macmillan
+  habla ante el Parlamento sudafricano de un «viento de cambio». El 30
+  de junio se independiza el Congo, con Patrice Lumumba como primer
+  ministro. El 14 de diciembre la Asamblea General de la ONU aprueba la
+  declaración sobre la independencia de los pueblos coloniales por 89
+  votos a cero y nueve abstenciones, entre ellas las de Francia, Reino
+  Unido, Bélgica, Portugal y España.
+porQueEsFecha: >-
+  Es un año, no un día, y eso ya es una tesis. Everett propone leerlo
+  como proceso y no como momento: una independencia ganada con lucha, no
+  «concedida», y todavía inacabada. El rótulo es de enero de 1960, antes
+  de que ocurriera casi nada. Macmillan no pretendía anunciar la
+  descolonización; le preocupaban las críticas al dominio británico y la
+  influencia soviética y china. Cooper discute el resultado: un
+  continente de Estados nación no era el único desenlace posible.
+  Todavía en 1960 la mayoría de los dirigentes del África Occidental
+  Francesa buscaba una alternativa tanto al imperio como a los Estados
+  pequeños y pobres, en forma de federación. Y el año contiene su
+  reverso: el Congo entra en crisis a las pocas semanas, y Lumumba es
+  asesinado en enero de 1961.
+lecturas:
+  - tipo: fuente
+    autor: Asamblea General de las Naciones Unidas
+    obra: Declaración sobre la concesión de la independencia a los países y pueblos coloniales
+    ref: "Resolución 1514 (XV), 14 de diciembre de 1960"
+    tesis: >-
+      Afirma el derecho de los pueblos colonizados a la libre
+      determinación y pide poner fin al colonialismo sin demora.
+    url: https://digitallibrary.un.org/record/206145
+  - tipo: fuente
+    autor: Harold Macmillan
+    obra: Discurso del «viento de cambio»
+    ref: "Parlamento de Sudáfrica, 3 de febrero de 1960"
+    tesis: >-
+      La conciencia nacional africana es un hecho político, guste o no,
+      y hay que contar con él.
+    url: https://origins.osu.edu/article/year-of-africa-1960-rumba-pan-africanism-Kariba
+  - tipo: historiografía
+    autor: Katherine Everett
+    obra: "Reframing the Year of Africa: Independence as a Process"
+    ref: "Origins, Ohio State University, diciembre de 2020"
+    tesis: >-
+      La independencia fue un proceso y no un momento. Conviene estudiar
+      juntas las luchas de liberación, no país por país.
+    url: https://origins.osu.edu/article/year-of-africa-1960-rumba-pan-africanism-Kariba
+  - tipo: historiografía
+    autor: Frederick Cooper
+    obra: "Africa in the World: Capitalism, Empire, Nation-State"
+    ref: "Harvard University Press, 2014; reseña en La Vie des idées"
+    tesis: >-
+      Los imperios coloniales pudieron haberse transformado en
+      federaciones de iguales. Un continente de Estados nación no era el
+      resultado inevitable de la descolonización.
+    url: https://laviedesidees.fr/African-Independence-Reconsidered
+relaciones:
+  - tipo: contexto
+    id: 1885-conferencia-berlin
+    nota: Setenta y cinco años después del reparto.
+  - tipo: causa
+    id: 1955-bandung
+  - tipo: contexto
+    id: 1962-argelia
+  - tipo: consecuencia
+    id: 1967-biafra

@@ -1,0 +1,73 @@
+id: 1949-china-popular
+titulo: Mao proclama la República Popular China
+rotulo: China Popular
+fecha: { año: 1949, mes: 10, dia: 1, precision: dia }
+lugar: { nombre: "Puerta de Tiananmén, Pekín", lat: 39.9, lon: 116.4 }
+region: China
+quePaso: >-
+  A las tres de la tarde, desde lo alto de la puerta de Tiananmén, Mao
+  Zedong anuncia que queda constituido el Gobierno Popular Central. La
+  víspera había sido elegido su presidente. Los comunistas han ganado
+  una guerra civil que venía, con interrupciones, de 1927. En diciembre
+  el Gobierno nacionalista de la República de China se retira a Taiwán.
+porQueEsFecha: >-
+  En China se la llama Liberación y parte el siglo en dos, la «vieja
+  sociedad» y la «nueva». Desde los años noventa los historiadores liman
+  ese corte. Esherick pide romper la barrera de 1949 y cuestiona que la
+  revolución fuera inevitable; en su obra posterior la cuenta como una
+  cadena de contingencias. Cohen subraya la continuidad: mucho de lo
+  que lograron los comunistas en los primeros años era un programa que
+  compartían con sus rivales nacionalistas. Westad devuelve el peso a la
+  guerra misma, de 1946 a 1950, que antes se despachaba como desenlace
+  casi forzoso. Hasta la frase del día está desplazada: «el pueblo chino
+  se ha puesto en pie» no se dijo en Tiananmén, sino diez días antes,
+  ante la Conferencia Consultiva.
+lecturas:
+  - tipo: fuente
+    autor: Mao Zedong
+    obra: Proclamación del Gobierno Popular Central de la República Popular China
+    ref: "Pekín, 1 de octubre de 1949"
+    tesis: >-
+      Este Gobierno es el único legítimo de todo el pueblo de China, y
+      está dispuesto a establecer relaciones diplomáticas con otros
+      gobiernos.
+    url: https://www.marxists.org/reference/archive/mao/works/1949/10/01.htm
+  - tipo: historiografía
+    autor: Joseph W. Esherick
+    obra: Ten Theses on the Chinese Revolution
+    ref: "Modern China, 21 (1), 1995"
+    tesis: >-
+      Hay que romper la barrera de 1949 y dejar de escribir la
+      revolución como si hubiera sido inevitable.
+    url: https://fairbank.fas.harvard.edu/events/joseph-esherick-rethinking-the-chinese-revolution/
+  - tipo: historiografía
+    autor: Paul A. Cohen
+    obra: The 1949 Divide in Chinese History
+    ref: "En Twentieth-Century China: New Approaches, Routledge, 2003"
+    tesis: >-
+      La palabra «Liberación» oculta tanta continuidad como la que
+      revela. Buena parte de la obra inicial de la República Popular
+      respondía a una agenda china compartida con los nacionalistas.
+    url: https://muse.jhu.edu/journals/journal_of_colonialism_and_colonial_history/v005/5.1hershatter.html
+  - tipo: historiografía
+    autor: Odd Arne Westad
+    obra: "Decisive Encounters: The Chinese Civil War, 1946–1950"
+    ref: "Stanford University Press, 2003"
+    tesis: >-
+      La victoria comunista se decidió en la guerra civil, en lo
+      militar, lo político y lo diplomático. No estaba escrita de
+      antemano.
+    url: https://muse.jhu.edu/article/171166
+relaciones:
+  - tipo: causa
+    id: 1927-shanghai
+    nota: La guerra civil venía de 1927.
+  - tipo: contexto
+    id: 1911-wuchang
+  - tipo: consecuencia
+    id: 1950-guerra-corea
+  - tipo: consecuencia
+    id: 1966-revolucion-cultural
+  - tipo: contexto
+    id: 1989-tiananmen
+    nota: El mismo lugar, cuarenta años después.

@@ -1,0 +1,79 @@
+id: 1948-israel
+titulo: Se proclama el Estado de Israel; para los palestinos, la Nakba
+rotulo: Israel y la Nakba
+fecha: { año: 1948, mes: 5, dia: 14, precision: dia }
+notaFecha: >-
+  Israel lo celebra según el calendario hebreo, el 5 de iyar. Los
+  palestinos conmemoran la Nakba, «catástrofe», el 15 de mayo.
+lugar: { nombre: Tel Aviv, lat: 32.07, lon: 34.77 }
+region: Oriente Próximo
+quePaso: >-
+  La tarde del 14 de mayo, horas antes de que expire el Mandato
+  británico, David Ben-Gurión lee en Tel Aviv la declaración que funda
+  el Estado de Israel. Al día siguiente entran en Palestina los
+  ejércitos de Egipto, Transjordania, Siria e Irak. La guerra había
+  empezado meses antes, como guerra civil entre judíos y árabes del
+  Mandato, tras el plan de partición de la ONU. Durante el conflicto
+  unos 700.000 árabes palestinos huyen o son expulsados de sus casas.
+porQueEsFecha: >-
+  Es un mismo día con dos nombres: independencia para unos, catástrofe
+  para otros. Lo que más se discute es la causa del éxodo. La versión
+  israelí tradicional sostuvo que los palestinos se fueron por voluntad
+  propia o a instancias de sus dirigentes; la palestina, que fue una
+  expulsión planificada. Morris, con los archivos israelíes abiertos en
+  los años ochenta, documentó expulsiones y matanzas que Israel negaba,
+  y concluyó que el problema nació de la guerra y no de un designio,
+  judío o árabe. Pappé sostiene que los dirigentes sionistas sí se
+  proponían desplazar a la mayoría de los árabes y habla de limpieza
+  étnica. Karsh responde a ambos: culpa a los dirigentes palestinos y
+  árabes, que rechazaron la partición y dejaron sola a su gente. La
+  disputa no es solo académica: muchos palestinos siguen siendo hoy
+  refugiados.
+lecturas:
+  - tipo: fuente
+    autor: Consejo del Pueblo, leída por David Ben-Gurión
+    obra: Declaración de Independencia de Israel
+    ref: "Tel Aviv, 14 de mayo de 1948"
+    tesis: >-
+      Proclama un Estado judío en la Tierra de Israel, abierto a la
+      inmigración judía, y promete igualdad de derechos a todos sus
+      habitantes.
+    url: https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence
+  - tipo: historiografía
+    autor: Benny Morris
+    obra: The Birth of the Palestinian Refugee Problem Revisited
+    ref: "Cambridge University Press, 2004; primera edición de 1988"
+    tesis: >-
+      Hubo expulsiones y matanzas, pero no una política oficial de
+      traslado. El problema de los refugiados nació de la guerra, no de
+      un plan.
+    url: https://www.cambridge.org/core/books/birth-of-the-palestinian-refugee-problem-revisited/8AE72A6813CEA7DDDE8F9386313F0D97
+  - tipo: historiografía
+    autor: Ilan Pappé
+    obra: The Ethnic Cleansing of Palestine
+    ref: "Oneworld, 2006"
+    tesis: >-
+      Los dirigentes sionistas se proponían desplazar a la mayor parte
+      de los árabes palestinos. Fue una limpieza étnica.
+    url: https://www.wikipedia.org/wiki/Causes_of_the_1948_Palestinian_exodus
+  - tipo: historiografía
+    autor: Efraim Karsh
+    obra: Palestine Betrayed
+    ref: "Yale University Press, 2010"
+    tesis: >-
+      La responsabilidad es de los dirigentes palestinos y de los
+      Estados árabes, que no aceptaron soberanía judía en ninguna parte
+      del territorio. La sociedad árabe palestina empezó a hundirse
+      antes del fin del Mandato.
+    url: https://yalebooks.yale.edu/9780300172348/palestine-betrayed
+relaciones:
+  - tipo: contexto
+    id: 1942-wannsee
+    nota: El Holocausto había terminado tres años antes.
+  - tipo: contexto
+    id: 1947-particion-india
+    nota: Nueve meses antes, otra retirada británica y otra partición.
+  - tipo: consecuencia
+    id: 1967-seis-dias
+  - tipo: consecuencia
+    id: 1987-primera-intifada
