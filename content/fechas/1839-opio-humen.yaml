@@ -1,0 +1,42 @@
+id: 1839-opio-humen
+titulo: Lin Zexu destruye el opio en Humen
+rotulo: Opio de Humen
+fecha: { año: 1839, mes: 6, dia: 3, precision: dia }
+notaFecha: El 3 de junio es el día en que empieza la destrucción.
+lugar: { nombre: "Humen, en el río de las Perlas", lat: 22.82, lon: 113.67 }
+region: China
+quePaso: >-
+  El comisario imperial Lin Zexu hace destruir a orillas del río de las
+  Perlas unas mil toneladas de opio incautado a comerciantes británicos.
+  En octubre el gobierno británico decide ir a la guerra; Lin será
+  destituido y desterrado.
+porQueEsFecha: >-
+  Lin había escrito a la reina Victoria una carta que, según la mayoría
+  de los estudiosos, nunca le llegó; lo que llegó fue la guerra. Pero la
+  fecha la hizo el siglo siguiente: fue el nacionalismo chino del siglo XX
+  el que puso en 1839 el arranque del «siglo de humillación». Lovell
+  muestra cómo sucesivos gobiernos han usado esa guerra para legitimarse.
+  La fecha dice tanto de quien la conmemora como de lo que pasó en Humen.
+lecturas:
+  - tipo: fuente
+    autor: Lin Zexu
+    obra: Carta a la reina Victoria
+    ref: "1839"
+    tesis: >-
+      Pregunta con qué razón envían los extranjeros a China, a cambio de
+      sus productos, una droga venenosa, y pide a la reina que ponga fin
+      al tráfico.
+    url: https://sourcebooks.web.fordham.edu/mod/1839lin2.asp
+  - tipo: historiografía
+    autor: Julia Lovell
+    obra: "The Opium War: Drugs, Dreams and the Making of China"
+    ref: "Picador, 2011; reseña de Xavier Paulès, China Perspectives 2012/1"
+    tesis: >-
+      Lo que fue una sucesión de equívocos y torpezas pasó a ser, con el
+      tiempo, el relato de origen del nacionalismo chino, y todavía cumple
+      esa función.
+    url: https://journals.openedition.org/chinaperspectives/5833
+relaciones:
+  - tipo: consecuencia
+    id: 1842-nankin
+    nota: La guerra que sigue termina con el primero de los tratados desiguales.

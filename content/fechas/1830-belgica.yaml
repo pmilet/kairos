@@ -1,0 +1,62 @@
+id: 1830-belgica
+titulo: La noche de la ópera en Bruselas
+rotulo: Revolución belga
+fecha: { año: 1830, mes: 8, dia: 25, precision: dia }
+lugar: { nombre: "Teatro de la Monnaie, Bruselas", lat: 50.8497, lon: 4.3539 }
+region: Europa
+quePaso: >-
+  Tras una representación de La Muette de Portici en la Monnaie, dada por
+  el cumpleaños del rey Guillermo I, parte del público se une a los
+  disturbios que estallan en Bruselas. La revuelta se extiende y el 4 de
+  octubre un gobierno provisional proclama la independencia de Bélgica.
+porQueEsFecha: >-
+  Una revolución que empieza al salir de la ópera es casi demasiado buena
+  como fecha, y por eso ha servido a todos. Para Pirenne, la noche de
+  agosto solo destapó una nación que llevaba siglos formándose. Stengers,
+  sin querer ser un nuevo Pirenne, sostuvo que antes del Estado belga ya
+  había un sentimiento nacional belga. Otros, como Perin, dudan de que
+  hubiera nación alguna antes de 1830. Lo que la fecha no dice es que la
+  primera petición de los sublevados fue una separación administrativa, no
+  la independencia, ni que esta dependió de que las potencias la
+  aceptaran.
+lecturas:
+  - tipo: fuente
+    autor: "Daniel Auber, Eugène Scribe y Germain Delavigne"
+    obra: La Muette de Portici
+    ref: "Ópera estrenada en París en 1828; representada en la Monnaie el 25 de agosto de 1830"
+    tesis: >-
+      La ópera cuenta la revuelta de los napolitanos contra el dominio
+      español. Su dúo patriótico fue coreado por el público de Bruselas.
+    url: https://en.wikipedia.org/wiki/La_muette_de_Portici
+  - tipo: historiografía
+    autor: Henri Pirenne
+    obra: Histoire de Belgique
+    ref: "Siete volúmenes, 1900–1932"
+    tesis: >-
+      Bélgica no nace en 1830: una vida económica y una civilización
+      comunes habían hecho de flamencos y valones una nación mucho antes
+      de tener Estado.
+  - tipo: historiografía
+    autor: Jean Stengers
+    obra: "Les racines de la Belgique. Jusqu'à la Révolution de 1830"
+    ref: "Histoire du sentiment national en Belgique des origines à 1918, vol. 1, Racine, 2000"
+    tesis: >-
+      Antes de que existiera una nacionalidad belga ya había un
+      sentimiento nacional belga. No hay que confundir el nacimiento del
+      Estado con el del sentimiento.
+    url: https://dbnl.org/tekst/_sep001200101_01/_sep001200101_01_0096.php
+  - tipo: historiografía
+    autor: François Perin
+    obra: "Y a-t-il une nation belge ?"
+    ref: "En Belgitude et crise de l'État belge, Presses de l'Université Saint-Louis"
+    tesis: >-
+      Es dudoso que hubiera una nación belga antes de 1830. Esa nación no
+      ha existido siempre ni existirá siempre.
+    url: https://orbi.uliege.be/bitstream/2268/248357/1/pusl-5559.pdf
+relaciones:
+  - tipo: causa
+    id: 1814-viena
+    nota: El Congreso de Viena había unido Bélgica y Holanda en un solo reino.
+  - tipo: causa
+    id: 1830-julio
+    nota: La revolución de París, un mes antes, dio el ejemplo.

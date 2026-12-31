@@ -176,3 +176,6 @@
 - { nombre: "China Yuan", desde: 1271, hasta: 1368, mapa: ["Great Khanate"] }
 - { nombre: "Imperio de Vijayanagara", desde: 1336, hasta: 1646, mapa: ["Vijayanagara"] }
 - { nombre: "Imperio timúrida", desde: 1370, hasta: 1507, mapa: ["Timurid Empire"] }
+# Estados nacidos en el siglo XIX.
+- { nombre: "República del Perú", desde: 1821, mapa: ["Peru"] }
+- { nombre: "Reino de Bélgica", desde: 1830, mapa: ["Belgium"] }

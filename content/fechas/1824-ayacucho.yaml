@@ -1,0 +1,53 @@
+id: 1824-ayacucho
+titulo: Batalla y capitulación de Ayacucho
+rotulo: Ayacucho
+fecha: { año: 1824, mes: 12, dia: 9, precision: dia }
+lugar: { nombre: "Pampa de Ayacucho, junto a Quinua", lat: -13.04, lon: -74.13 }
+region: Andes
+quePaso: >-
+  El ejército independentista de Antonio José de Sucre derrota al realista
+  del virrey La Serna, que cae herido. Esa misma jornada el general
+  Canterac firma la capitulación: el ejército español se retira del Perú.
+porQueEsFecha: >-
+  Ayacucho es fecha por un papel tanto como por una batalla: la
+  capitulación convierte una victoria en el final de una guerra, y sus
+  términos dejan a los vencidos marcharse a España. Durante
+  siglo y medio se la celebró como el día en que se selló la independencia
+  de América del Sur. Bonilla y Spalding rompieron ese relato en 1972: la
+  independencia del Perú habría llegado de fuera, con ejércitos de San
+  Martín y Bolívar, más concedida que conseguida. El bicentenario de 2024
+  reabrió la discusión por el otro lado, el de las regiones y la gente de
+  Huamanga que el relato nacional dejó fuera.
+lecturas:
+  - tipo: fuente
+    autor: José de Canterac y Antonio José de Sucre
+    obra: Capitulación de Ayacucho
+    ref: 9 de diciembre de 1824
+    tesis: >-
+      Quien se marche a España no tomará las armas contra América mientras
+      dure la guerra, y los empleados que el gobierno confirme siguen en
+      sus puestos.
+    url: https://es.wikisource.org/wiki/Capitulaci%C3%B3n_de_Ayacucho
+  - tipo: historiografía
+    autor: Heraclio Bonilla y Karen Spalding
+    obra: "La independencia en el Perú: las palabras y los hechos"
+    ref: "En La independencia en el Perú, Instituto de Estudios Peruanos, 1972"
+    tesis: >-
+      La independencia del Perú fue más concedida que conseguida: la
+      trajeron ejércitos venidos de fuera, y la élite criolla la aceptó sin
+      haberla buscado.
+  - tipo: historiografía
+    autor: Ricardo Pinto-Bazurco Mendoza
+    obra: "Valoración histórica de la participación de Ayacucho en la gesta de la independencia en su bicentenario (1824–2024)"
+    ref: Acta Herediana
+    tesis: >-
+      La batalla y la capitulación son un hito de la historia sudamericana,
+      pero el papel de la ciudad, de su gente y de las regiones no se ha
+      valorado en su medida.
+    url: https://revistas.upch.edu.pe/index.php/AH/article/download/4266/4838/11878
+relaciones:
+  - tipo: causa
+    id: 1819-boyaca
+    nota: La victoria de Bolívar en Nueva Granada libera el ejército que después bajará al Perú.
+  - tipo: contexto
+    id: 1823-monroe
