@@ -17,12 +17,13 @@ porQueEsFecha: >-
   y sigue sin aclararse quién lo derribó: unos acusan a la guerrilla
   tutsi y otros a los propios extremistas hutus. El 7 empiezan las
   matanzas. Lo que se discute es si el atentado disparó un plan o lo
-  creó. Des Forges documentó una campaña organizada desde arriba, y Human
-  Rights Watch tituló su relato de ese día «el plan funciona». Straus, tras entrevistar a
-  más de doscientos condenados, niega que el genocidio estuviera
-  decidido antes del 6 de abril y pone el peso en la guerra, en la
-  inseguridad que siguió al atentado y en el poder del Estado sobre
-  gente corriente. También la cifra de muertos sigue en disputa.
+  creó. Des Forges documentó una campaña organizada desde arriba, y
+  Human Rights Watch tituló su relato de ese día «el plan funciona».
+  Straus, tras entrevistar a más de doscientos condenados, cree que no
+  tuvo por qué estar planeado al detalle de antemano y pone el peso en
+  la guerra, en la inseguridad que siguió al atentado y en el poder del
+  Estado sobre gente corriente. También la cifra de muertos sigue en
+  disputa.
 lecturas:
   - tipo: historiografía
     autor: Alison Des Forges
@@ -38,14 +39,14 @@ lecturas:
   - tipo: historiografía
     autor: Scott Straus
     obra: "The Order of Genocide: Race, Power, and War in Rwanda"
-    ref: "Cornell University Press, 2006; reseña de Martin Shaw"
+    ref: "Cornell University Press, 2006; el autor lo resume en Genocide Studies and Prevention, 2 (3), 2007"
     tesis: >-
-      Sin guerra no habría habido genocidio: dio la razón de seguridad
-      para matar y creó la inseguridad en que se mató. Los ejecutores
-      eran en su mayoría campesinos corrientes, y los movió más el miedo
-      a otros hutus que el odio.
-    url: https://martinshaw.org/2009/12/12/review-of-straus-the-order-of-genocide-in-world-politics-2007/
-    acceso: indirecto
+      No hizo falta un plan minucioso: tras el atentado, los extremistas
+      se hicieron con el Estado y la violencia se extendió de forma
+      desigual. Mataron sobre todo hombres corrientes, por presión de
+      otros hutus y por miedo a la guerrilla, más que por odio étnico.
+    url: https://digitalcommons.usf.edu/gsp/vol2/iss3/6
+    acceso: directo
   - tipo: fuente
     autor: Naciones Unidas
     obra: Informe de la investigación independiente sobre la actuación de la ONU en Ruanda
