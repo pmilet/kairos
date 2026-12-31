@@ -1,0 +1,63 @@
+id: 843-verdun
+titulo: "Tratado de Verdún: se reparte el Imperio carolingio"
+rotulo: "Verdún, 843"
+fecha: { año: 843, mes: 8, precision: mes }
+notaFecha: >-
+  El 10 de agosto que suele darse es la fecha límite que se deduce de
+  una carta de la época.
+lugar: { nombre: "Verdún", lat: 49.16, lon: 5.385 }
+region: Europa
+quePaso: >-
+  Tres nietos de Carlomagno, después de tres años de guerra y más de uno
+  de negociación, se reparten el Imperio. Carlos el Calvo se queda el
+  oeste; Luis el Germánico, el este; Lotario, el título de emperador y
+  una franja que va del mar del Norte a Italia. El texto del tratado no
+  se ha conservado.
+porQueEsFecha: >-
+  Durante mucho tiempo fue la partida de nacimiento de Francia y de
+  Alemania. En 843 no existía ninguna de las dos: había una pelea de
+  familia y unos aristócratas que querían saber a quién servir y dónde
+  tenían sus tierras. Los tres hermanos siguieron hablando de un solo
+  reino de los francos. El reparto se retocó varias veces en cuarenta
+  años. Pero la franja de en medio, sin dueño estable, dio de comer a la
+  discordia hasta el siglo XX. Más que un origen, un mapa que otros
+  encontraron útil.
+lecturas:
+  - tipo: fuente
+    autor: "Nitardo"
+    obra: "Historia de los hijos de Luis el Piadoso"
+    ref: "Hacia 841-843"
+    tesis: >-
+      Nieto de Carlomagno y combatiente de Carlos el Calvo, cuenta la
+      guerra y copia los juramentos de Estrasburgo en las dos lenguas de
+      los soldados.
+    url: https://fr.wikisource.org/wiki/Histoire_des_fils_de_Louis_le_Pieux/Texte_entier
+    acceso: directo
+  - tipo: historiografía
+    autor: "EBSCO Research Starters"
+    obra: "Treaty of Verdun"
+    tesis: >-
+      Ni Francia ni Alemania existían: fue el arreglo provisional de un
+      pleito familiar.
+    url: https://ebsco.com/research-starters/history/treaty-verdun
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Renée Mussot-Goulard"
+    obra: "La naissance de la France"
+    ref: "Resumen de biblioteca"
+    tesis: >-
+      Se dice que Francia nace en 843; la autora retrocede hasta la
+      Galia para buscarle raíces más largas.
+    url: https://bibliotheques-numeriques.defense.gouv.fr/impression/document/4e000ba2-ba0f-4abc-ad74-2a237158179c
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 800-carlomagno
+  - tipo: consecuencia
+    id: 962-oton
+    nota: "El título imperial pasa al este."
+  - tipo: consecuencia
+    id: 987-capeto
+  - tipo: contrapunto
+    id: 1648-westfalia
+    nota: "Otro tratado al que se le pidió fundar un mundo."
