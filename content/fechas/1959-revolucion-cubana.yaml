@@ -1,0 +1,69 @@
+id: 1959-revolucion-cubana
+titulo: "Triunfa la Revolución cubana: Batista huye"
+rotulo: Revolución cubana
+fecha: { año: 1959, mes: 1, dia: 1, precision: dia }
+notaFecha: Castro no entra en La Habana hasta el 8 de enero.
+lugar: { nombre: La Habana, lat: 23.13, lon: -82.38 }
+region: Caribe
+quePaso: >-
+  En la madrugada de Año Nuevo el dictador Fulgencio Batista huye a la
+  República Dominicana. Fidel Castro está en el otro extremo de la isla,
+  y la huida lo coge por sorpresa: ese día habla ante una multitud en
+  Santiago, convoca una huelga general y emprende una marcha de una
+  semana hasta La Habana, donde entra el 8 de enero. Las columnas de Che
+  Guevara y Camilo Cienfuegos habían llegado el día 2.
+porQueEsFecha: >-
+  Ese día nadie sabía aún qué revolución era. Castro había reclamado
+  restaurar la Constitución de 1940 y prometía un gobierno civil; el
+  carácter socialista no se proclamó hasta abril de 1961, en los días de
+  Bahía de Cochinos. La fecha pesa tanto que ha deformado lo anterior:
+  Whitney advierte de que la historia de Cuba se ha escrito para
+  explicar 1959, pasando por alto todo lo demás. Ferrer la inserta en
+  cinco siglos de historia, como culminación de un deseo de
+  descolonización sin resolver y no solo como rebelión contra un
+  dictador apoyado por Estados Unidos. Jennische, desde una organización
+  de derechos humanos, le reprocha que así se pierde de vista el otro
+  conflicto, el del Gobierno con los propios cubanos: a su juicio, la
+  revolución nunca se legitimó en unas elecciones democráticas.
+lecturas:
+  - tipo: fuente
+    autor: Fidel Castro
+    obra: Alocución por Radio Rebelde
+    ref: "1 de enero de 1959"
+    tesis: >-
+      No aceptará otra solución que un gobierno civil.
+    url: https://www.historytoday.com/miscellanies/fidel-castro%E2%80%99s-march-victory
+  - tipo: historiografía
+    autor: Ada Ferrer
+    obra: "Cuba: An American History"
+    ref: "Scribner, 2021; reseña en The Nation"
+    tesis: >-
+      La revolución de 1959 culmina un deseo de descolonización que
+      venía de lejos. La historia de Cuba no se entiende sin la de su
+      relación con Estados Unidos.
+    url: https://www.thenation.com/article/world/ada-ferrer-cuba/
+  - tipo: historiografía
+    autor: Erik Jennische
+    obra: "A Review of Cuba: An American History"
+    ref: "ReVista, Harvard Review of Latin America, noviembre de 2023"
+    tesis: >-
+      Leerla solo como resistencia a Estados Unidos deja sin explicar el
+      sistema económico y de partido único creado después, y por qué los
+      cubanos protestan y emigran.
+    url: https://revista.drclas.harvard.edu/?p=45951
+  - tipo: historiografía
+    autor: Robert Whitney
+    obra: "History or Teleology? Recent Scholarship on Cuba before 1959"
+    ref: "Latin American Research Review"
+    tesis: >-
+      La bibliografía sobre la Cuba del siglo XX está tan volcada en
+      explicar 1959 que pasa por alto lo que no conduce a esa fecha.
+    url: https://cambridge.org/core/services/aop-cambridge-core/content/view/CDDAE9264A63502CF8D7A0C72B7532E9/S0023879100019087a.pdf/history-or-teleology-recent-scholarship-on-cuba-before-1959.pdf
+relaciones:
+  - tipo: contexto
+    id: 1898-tratado-paris
+    nota: Seis décadas después del 98.
+  - tipo: consecuencia
+    id: 1962-misiles
+  - tipo: consecuencia
+    id: 1967-che

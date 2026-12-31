@@ -1,0 +1,73 @@
+id: 1947-particion-india
+titulo: "Partición de la India: nacen India y Pakistán"
+rotulo: Partición
+fecha: { año: 1947, mes: 8, dia: 15, precision: dia }
+notaFecha: >-
+  Pakistán celebra su independencia el 14 de agosto e India el 15. El
+  trazado de la frontera no se publicó hasta el 17.
+lugar: { nombre: Nueva Delhi, lat: 28.61, lon: 77.21 }
+region: Asia del Sur
+quePaso: >-
+  A medianoche termina el dominio británico y el Raj se divide en dos
+  Estados, India y Pakistán, este de mayoría musulmana y en dos mitades
+  separadas. El virrey Mountbatten había anunciado el plan el 3 de
+  junio, adelantando casi un año la retirada. Las comisiones de límites
+  parten Punyab y Bengala; sus mapas, listos el día 12, no se hacen
+  públicos hasta el 17, dos días después de la independencia.
+porQueEsFecha: >-
+  Es a la vez fiesta nacional y catástrofe. Entre doce y veinte millones
+  de personas cruzaron la nueva frontera. Las estimaciones de muertos van
+  de varios cientos de miles a un millón o más, sin cifra segura. Khan niega que fuera inevitable
+  o una ruptura limpia: se hizo con prisa temeraria, casi nadie sabía
+  qué supondría en la práctica y quienes más sufrieron no decidieron
+  nada. Jalal discute el origen mismo: sostiene que Jinnah usaba la
+  exigencia de Pakistán como baza para ganar poder musulmán en una India
+  unida, tesis que otros autores discuten. Zamindar alarga la
+  fecha: la Partición siguió durante años en los permisos, los
+  pasaportes y las propiedades incautadas a las minorías.
+lecturas:
+  - tipo: fuente
+    autor: Jawaharlal Nehru
+    obra: Discurso «Cita con el destino»
+    ref: "Asamblea Constituyente, Nueva Delhi, noche del 14 al 15 de agosto de 1947"
+    tesis: >-
+      Al dar la medianoche, mientras el mundo duerme, la India despierta
+      a la vida y a la libertad.
+  - tipo: historiografía
+    autor: Yasmin Khan
+    obra: "The Great Partition: The Making of India and Pakistan"
+    ref: "Yale University Press, 2007; reseña en London Review of Books"
+    tesis: >-
+      La Partición no fue inevitable ni un corte limpio. Los británicos
+      tenían prisa por irse, se barajaron otras salidas, y la violencia
+      la sufrieron quienes no habían decidido nada.
+    url: https://www.lrb.co.uk/v31/n01/siddhartha-deb/enemy-citizens
+  - tipo: historiografía
+    autor: Ayesha Jalal
+    obra: "The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan"
+    ref: "Cambridge University Press, 1985"
+    tesis: >-
+      Jinnah dejó Pakistán sin definir a propósito. La exigencia era una
+      baza de negociación; la Partición fue menos una necesidad política
+      que una tragedia.
+    url: https://www.dawn.com/news/2032205
+  - tipo: historiografía
+    autor: Vazira Zamindar
+    obra: The Long Partition and the Making of Modern South Asia
+    ref: "Columbia University Press, 2007; reseña en London Review of Books"
+    tesis: >-
+      India y Pakistán se hicieron Estados gestionando la incertidumbre
+      de después: burocracia, fronteras y una ciudadanía que acabó atada
+      a la religión.
+    url: https://www.lrb.co.uk/v31/n01/siddhartha-deb/enemy-citizens
+relaciones:
+  - tipo: contexto
+    id: 1857-rebelion-india
+    nota: Noventa años después de la rebelión.
+  - tipo: causa
+    id: 1930-marcha-sal
+  - tipo: contexto
+    id: 1948-israel
+    nota: Nueve meses después, otra retirada británica y otra partición.
+  - tipo: consecuencia
+    id: 1998-pokhran

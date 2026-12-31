@@ -1,7 +1,6 @@
 # Eventos de contexto en torno a 1968. Wikipedia es fuente provisional.
 - { id: 1954-dien-bien-phu, fecha: { año: 1954, mes: 5, dia: 7, precision: dia }, titulo: "Dien Bien Phu: Francia pierde Indochina", region: Sudeste asiático, lat: 21.39, lon: 103.02, fuente: "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu" }
 - { id: 1956-hungria, fecha: { año: 1956, mes: 10, dia: 23, precision: dia }, titulo: "Revolución húngara, aplastada por tropas soviéticas", region: Europa oriental, lat: 47.5, lon: 19.04, fuente: "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956" }
-- { id: 1960-africa, fecha: { año: 1960, precision: año }, titulo: "Año de África: diecisiete países se independizan", region: África, lat: -4.27, lon: 15.28, fuente: "https://en.wikipedia.org/wiki/Year_of_Africa" }
 - { id: 1961-gagarin, fecha: { año: 1961, mes: 4, dia: 12, precision: dia }, titulo: "Yuri Gagarin, primer ser humano en órbita", region: Asia central, lat: 45.92, lon: 63.34, fuente: "https://en.wikipedia.org/wiki/Vostok_1" }
 - { id: 1961-muro, fecha: { año: 1961, mes: 8, dia: 13, precision: dia }, titulo: "Empieza la construcción del Muro de Berlín", region: Europa, lat: 52.52, lon: 13.4, fuente: "https://en.wikipedia.org/wiki/Berlin_Wall" }
 - { id: 1962-argelia, fecha: { año: 1962, mes: 7, dia: 5, precision: dia }, titulo: "Argelia se independiza de Francia", region: África, lat: 36.75, lon: 3.06, fuente: "https://en.wikipedia.org/wiki/Algerian_War" }
