@@ -93,6 +93,9 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
   const lienzo = useRef<HTMLCanvasElement>(null);
   const marco = useRef<HTMLDivElement>(null);
 
+  const { lat0, lat1 } = ENCUADRES.mundo;
+  const fueraDelMundo = eventos.filter((e) => e.lat < lat0 || e.lat > lat1);
+
   const foto = fotoPara(atlas.fronteras, año);
 
   // El mapa solo representa las entidades de la lista: el resto de la foto no se dibuja.
@@ -323,6 +326,10 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
           </>
         )}
       </div>
+
+      {fueraDelMundo.length > 0 && (
+        <p className="nota">Fuera del mapa, por su latitud: {fueraDelMundo.map((e) => e.titulo).join(' · ')}.</p>
+      )}
 
       {foto !== undefined && !sinFronteras && (
         <div className="territorio" aria-live="polite">

@@ -1,0 +1,54 @@
+id: 1812-borodino
+titulo: "Batalla de Borodinó, a las puertas de Moscú"
+rotulo: "Borodinó"
+fecha: { año: 1812, mes: 9, dia: 7, precision: dia }
+notaFecha: >-
+  7 de septiembre en el calendario gregoriano; 26 de agosto en el
+  juliano que usaba Rusia.
+lugar: { nombre: "Borodinó", lat: 55.52, lon: 35.82 }
+region: Europa oriental
+quePaso: >-
+  Napoleón alcanza por fin al ejército ruso, que Kutúzov ha detenido a
+  unos ciento veinte kilómetros de Moscú. Se enfrentan unos doscientos
+  cincuenta mil soldados y caen, entre muertos y heridos, alrededor de
+  setenta mil. Los rusos se retiran en orden. Una semana después
+  Napoleón entra en un Moscú casi vacío que empieza a arder.
+porQueEsFecha: >-
+  ¿Quién ganó? Los dos lo dijeron. Francia se quedó con el terreno y
+  Rusia con el ejército, y lo segundo resultó decisivo. Tolstói hizo de
+  la batalla el centro de Guerra y paz y de su tesis: los generales
+  creen mandar, pero lo que pasa lo hacen miles de voluntades sin plan.
+  Lieven le reprocha que su genio haya tapado lo demás: la preparación
+  del Estado ruso, su diplomacia y la larga marcha hasta París en 1814,
+  que la novela apenas cuenta. En la memoria rusa Borodinó es un
+  sacrificio fundacional, y se volvió a invocar en 1941, cuando se
+  combatió en el mismo campo.
+lecturas:
+  - tipo: fuente
+    autor: "Lev Tolstói"
+    obra: "Guerra y paz, libro III"
+    ref: "1865–1869"
+    tesis: >-
+      Ni Napoleón ni Kutúzov dirigieron la batalla. La decidió el ánimo
+      de los hombres.
+    url: https://en.wikisource.org/wiki/War_and_Peace
+    acceso: directo
+  - tipo: historiografía
+    autor: "Dominic Lieven"
+    obra: "Tolstoy on War, Russia, and Empire"
+    ref: "En Tolstoy on War, Cornell University Press, 2012"
+    tesis: >-
+      La novela ha fijado un mito nacional que oculta el papel del
+      Estado, del ejército y de sus dirigentes en la victoria.
+    url: https://doi.org/10.7591/cornell/9780801448980.003.0002
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1812-rusia
+  - tipo: consecuencia
+    id: 1813-leipzig
+  - tipo: consecuencia
+    id: 1814-viena
+  - tipo: contexto
+    id: 1943-stalingrado
+    nota: "Otro asedio que Rusia recuerda como sacrificio."

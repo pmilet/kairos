@@ -1,0 +1,48 @@
+id: 1789-juego-de-pelota
+titulo: "Juramento del Juego de Pelota"
+rotulo: "Juego de Pelota"
+fecha: { año: 1789, mes: 6, dia: 20, precision: dia }
+lugar: { nombre: "Versalles", lat: 48.801, lon: 2.124 }
+region: Europa
+quePaso: >-
+  Tres días antes, los diputados del tercer estado se han proclamado
+  Asamblea Nacional. Al encontrar cerrada su sala en Versalles, se meten
+  en un frontón cubierto cercano y juran no separarse hasta dar una
+  Constitución al reino. De los presentes, solo uno se opone por
+  escrito.
+porQueEsFecha: >-
+  La Bastilla se llevó la fiesta nacional, pero la soberanía cambió de
+  sitio aquí, sin sangre y en una pista de deporte. Unos hombres
+  elegidos para aconsejar al rey se atribuyen el derecho a representar a
+  la nación. ¿Venían ya decididos? Tackett ha leído cientos de sus
+  cartas y diarios y cree que no: la mayoría eran juristas prudentes, y
+  se hicieron revolucionarios en aquellas semanas, por lo que les fue
+  ocurriendo. David empezó un cuadro gigantesco del juramento y no pudo
+  acabarlo: en pocos años varios de sus héroes habían pasado por la
+  guillotina.
+lecturas:
+  - tipo: fuente
+    autor: "Asamblea Nacional"
+    obra: "Juramento del Juego de Pelota"
+    ref: "20 de junio de 1789"
+    tesis: >-
+      Allí donde estén reunidos sus miembros, está la Asamblea Nacional.
+    url: https://en.wikisource.org/wiki/Tennis_Court_Oath
+    acceso: directo
+  - tipo: historiografía
+    autor: "Timothy Tackett"
+    obra: "Becoming a Revolutionary: The Deputies of the French National Assembly and the Emergence of a Revolutionary Culture (1789–1790)"
+    ref: "Princeton University Press, 1996"
+    tesis: >-
+      Los diputados no llegaron con un programa revolucionario. La
+      experiencia de la Asamblea los transformó.
+    url: https://doi.org/10.1515/9781400864317
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 1776-eeuu
+  - tipo: consecuencia
+    id: 1789-bastilla
+    nota: "Tres semanas después entra París en escena."
+  - tipo: consecuencia
+    id: 1793-luis-xvi

@@ -1,0 +1,53 @@
+id: 1990-mandela-libre
+titulo: "Nelson Mandela sale de la cárcel tras 27 años"
+rotulo: "Mandela, libre"
+fecha: { año: 1990, mes: 2, dia: 11, precision: dia }
+lugar: { nombre: "Prisión Victor Verster, Paarl", lat: -33.78, lon: 19.0 }
+region: África
+quePaso: >-
+  Nueve días después de que el presidente De Klerk legalice el Congreso
+  Nacional Africano, Nelson Mandela, de setenta y un años, sale andando
+  de la cárcel de la mano de Winnie. Lo ven en directo en todo el mundo.
+  Por la tarde habla en Ciudad del Cabo ante una multitud que lleva
+  horas esperando.
+porQueEsFecha: >-
+  La imagen quedó como el final del apartheid, y era el principio de
+  cuatro años de negociación y de una violencia política que mató a
+  miles. El discurso decepcionó a quien esperaba al reconciliador:
+  Mandela se presentó como militante disciplinado, pidió mantener las
+  sanciones y dijo que la lucha armada seguía teniendo motivos. Lodge
+  explica cómo se hizo el mito: nadie había visto su cara en un cuarto
+  de siglo, la campaña por su libertad lo había vuelto un icono, y él
+  ayudó a construir ese liderazgo casi mesiánico y supo usarlo. Llevaba
+  años hablando en secreto con el gobierno, sin que muchos de sus
+  compañeros lo supieran.
+lecturas:
+  - tipo: fuente
+    autor: "Nelson Mandela"
+    obra: "Discurso en Ciudad del Cabo"
+    ref: "11 de febrero de 1990"
+    tesis: >-
+      Se declara miembro leal y disciplinado del ANC, no profeta, y
+      repite lo que dijo en su juicio de 1964 sobre una sociedad libre
+      para todos.
+    url: https://static.un.org/en/events/mandeladay/speech_on_his_release_from_prison.shtml
+    acceso: directo
+  - tipo: historiografía
+    autor: "Tom Lodge"
+    obra: "Mandela: A Critical Life"
+    ref: "Oxford University Press, 2006; reseña en Reviews in History"
+    tesis: >-
+      Su autoridad nació tanto de su lugar en el movimiento como de un
+      trabajo consciente sobre su propia imagen.
+    url: https://reviews.history.ac.uk/review/638/print
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1948-apartheid
+  - tipo: causa
+    id: 1912-anc
+  - tipo: causa
+    id: 1989-muro
+    nota: "El fin de la Guerra Fría quitó al apartheid su coartada."
+  - tipo: consecuencia
+    id: 1994-mandela

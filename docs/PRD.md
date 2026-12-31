@@ -128,6 +128,7 @@ El fichero lista los años en que empieza cada tramo. Un tramo va desde su corte
 
 | Época | División | Procedencia |
 | --- | --- | --- |
+| 20000 – 10000 a. C. | Un solo tramo | Propia: abierto para la ficha de Lascaux |
 | Antes de 600 a. C. | Milenios desde 10000 a. C. hasta 4000 a. C., medios milenios hasta 1000 a. C., siglos después | Aproximada: los cortes del libro están sin comprobar |
 | 600 a. C. – 1700 | Cada 50 años | Asimov |
 | 1700 – 1800 | Cada 25 años | Asimov |

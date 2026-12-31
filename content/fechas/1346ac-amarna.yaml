@@ -1,0 +1,59 @@
+id: 1346ac-amarna
+titulo: "Akenatón funda Ajetatón y pone a Atón por encima de todos los dioses"
+rotulo: "Akenatón"
+fecha: { año: -1345, precision: circa }
+notaFecha: >-
+  Las cronologías varían en unos años. La serie de Boucheron usa 1348 a.
+  C.
+lugar: { nombre: "Amarna", lat: 27.65, lon: 30.9 }
+region: África
+quePaso: >-
+  El faraón Amenhotep IV, que ha cambiado su nombre por el de Akenatón,
+  traslada la corte de Tebas a una ciudad nueva levantada en el
+  desierto, Ajetatón. El culto oficial se concentra en Atón, el disco
+  solar. A su muerte la capital vuelve a Tebas, los dioses antiguos se
+  restauran y su nombre se borra de las listas de reyes.
+porQueEsFecha: >-
+  Es una fecha que los egipcios quisieron borrar y que el siglo XX
+  convirtió en una de las más famosas de su historia. Akenatón ha sido
+  el inventor del monoteísmo, el primer individuo, el maestro de Moisés
+  para Freud. Montserrat dedica su libro a esos usos: sostiene que la
+  imagen que tenemos de él nunca ha dependido solo de los datos, sino de
+  los deseos occidentales sobre Egipto y de luchas modernas por la
+  legitimidad. Hornung sí ve en él al fundador de una religión, pero una
+  más compleja de lo que se creyó. Lo que duró una generación pesa hoy
+  más que muchos reinados largos.
+lecturas:
+  - tipo: fuente
+    autor: "Atribuido a Akenatón"
+    obra: "Gran himno a Atón"
+    ref: "Tumba de Ay, Amarna"
+    tesis: >-
+      Atón es el dios único que crea y sostiene la vida de todos los
+      pueblos y animales. Solo el rey lo conoce.
+    url: https://en.wikisource.org/wiki/Great_Hymn_to_Aten
+    acceso: directo
+  - tipo: historiografía
+    autor: "Dominic Montserrat"
+    obra: "Akhenaten: History, Fantasy and Ancient Egypt"
+    ref: "Routledge, 2000"
+    tesis: >-
+      El Akenatón que conocemos es en buena parte una invención moderna,
+      que ha servido para defender causas muy distintas.
+    url: https://www.routledge.com/Akhenaten-History-Fantasy-and-Ancient-Egypt/Montserrat/p/book/9780415301862
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Erik Hornung"
+    obra: "Akhenaten and the Religion of Light"
+    ref: "Cornell University Press, 1999; reseña en Eras"
+    tesis: >-
+      Fundó una religión, con una doctrina de la luz más compleja de lo
+      que se había supuesto.
+    url: https://www.monash.edu/arts/philosophical-historical-indigenous-studies/eras/past-editions/edition-one-june-2001/review-of-akhenaten-and-the-religion-of-light-translated-from-the-german-by-david-lorton-by-erik-hornung
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 1274ac-qadesh
+    nota: "Setenta años después, el Egipto de Ramsés II."
+  - tipo: contexto
+    id: 2600ac-gran-piramide

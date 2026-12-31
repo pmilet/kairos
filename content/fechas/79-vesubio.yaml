@@ -1,0 +1,56 @@
+id: 79-vesubio
+titulo: "El Vesubio sepulta Pompeya y Herculano"
+rotulo: "Pompeya"
+fecha: { año: 79, precision: año }
+notaFecha: >-
+  La fecha tradicional es el 24 de agosto. Parte de los indicios apunta
+  a finales de octubre.
+lugar: { nombre: "Pompeya", lat: 40.751, lon: 14.487 }
+region: Europa
+quePaso: >-
+  El Vesubio entra en erupción y lanza una columna de ceniza de decenas
+  de kilómetros. Durante horas llueve piedra pómez sobre Pompeya;
+  después, nubes ardientes bajan por la ladera y matan a quienes no han
+  huido. Pompeya y Herculano quedan enterradas y se olvida hasta su
+  emplazamiento.
+porQueEsFecha: >-
+  Un desastre que destruyó dos ciudades medianas es hoy la ventana más
+  abierta a la vida romana. Ni siquiera se sabe el día. Las copias de la
+  carta de Plinio dan el 24 de agosto, pero algunos manuscritos traen
+  otros meses, y en las ruinas hay frutos de otoño y vino recién
+  guardado. En 2018 apareció un grafito a carbón fechado en octubre, y
+  el parque arqueológico anunció que había que corregir los libros;
+  después, una nueva revisión ha vuelto a defender agosto. Lo que hace
+  la fecha es otra cosa: la ciudad quedó parada en un instante, y desde
+  el siglo XVIII cada época ha ido a mirarse en ella.
+lecturas:
+  - tipo: fuente
+    autor: "Plinio el Joven"
+    obra: "Cartas a Tácito, VI, 16 y 20"
+    ref: "Escritas unos veinticinco años después"
+    tesis: >-
+      Describe la nube, con forma de pino, la muerte de su tío y su
+      propia huida a oscuras entre la multitud.
+  - tipo: historiografía
+    autor: "Getty Museum"
+    obra: "When Did Vesuvius Erupt? The Evidence for and against August 24"
+    tesis: >-
+      Repasa textos, monedas, ropa y restos de plantas. El balance se
+      inclina hacia el otoño, sin prueba definitiva.
+    url: https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/
+    acceso: directo
+  - tipo: historiografía
+    autor: "Parque Arqueológico de Pompeya"
+    obra: "Revisión de la fecha de la erupción"
+    ref: "Recogida por The New York Times y New Zealand Herald"
+    tesis: >-
+      El grafito de octubre no basta. La fecha mejor apoyada por los
+      manuscritos sigue siendo el 24 de agosto.
+    url: https://nzherald.co.nz/lifestyle/dating-disaster-vesuvius-erupted-but-when-exactly/CURZ4OQKFVFUPL3J5Q3B2ZX3TI
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 64-incendio-roma
+  - tipo: contexto
+    id: 1755-lisboa
+    nota: "Otra catástrofe que obligó a pensar."

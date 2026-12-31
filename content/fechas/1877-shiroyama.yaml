@@ -1,0 +1,49 @@
+id: 1877-shiroyama
+titulo: "Shiroyama: muere Saigō Takamori y acaba la rebelión de Satsuma"
+rotulo: "Shiroyama"
+fecha: { año: 1877, mes: 9, dia: 24, precision: dia }
+lugar: { nombre: "Kagoshima", lat: 31.597, lon: 130.55 }
+region: Japón
+quePaso: >-
+  Saigō Takamori, uno de los hombres que habían hecho la Restauración
+  Meiji, se ha rebelado contra el gobierno que ayudó a crear. Cercado en
+  la colina de Shiroyama con unos cientos de samuráis, hace frente a
+  decenas de miles de soldados del nuevo ejército de reclutas. Lo
+  alcanza una bala y muere. Es la última guerra de los samuráis.
+porQueEsFecha: >-
+  Se cuenta como el choque entre la espada y el fusil, y no lo fue: los
+  rebeldes también tenían armas de fuego mientras les duró la munición.
+  Lo que se decidió es si el Estado podía prescindir de una casta de
+  guerreros. Ravina ha seguido el final. Un informe de la época dice que
+  Saigō, herido en la cadera, no podía moverse, y que uno de los suyos
+  le cortó la cabeza; el suicidio ritual, sereno y de cara al palacio,
+  se impuso a principios del siglo XX, cuando se inventaba el bushidō
+  como alma de la nación. El gobierno perdonó al rebelde en 1889. Hay
+  algo cómodo en admirar a los samuráis cuando ya no pueden volver.
+lecturas:
+  - tipo: historiografía
+    autor: "Mark J. Ravina"
+    obra: "The Apocryphal Suicide of Saigō Takamori: Samurai, Seppuku, and the Politics of Legend"
+    ref: "Journal of Asian Studies, 69 (3), 2010"
+    tesis: >-
+      Saigō no se suicidó. La leyenda se fijó hacia 1900 y sirvió para
+      dar a la nación un héroe conforme al bushidō.
+    url: https://doi.org/10.1017/s0021911810001518
+    acceso: indirecto
+  - tipo: fuente
+    autor: "Saigō Takamori"
+    obra: "Manifiesto de la marcha"
+    ref: "Febrero de 1877"
+    tesis: >-
+      No se alza contra el emperador: va a Tokio a pedir explicaciones
+      al gobierno.
+relaciones:
+  - tipo: causa
+    id: 1868-meiji
+    nota: "La revolución que se vuelve contra uno de los suyos."
+  - tipo: contexto
+    id: 1853-perry
+  - tipo: consecuencia
+    id: 1889-constitucion-meiji
+  - tipo: contexto
+    id: 1876-little-bighorn

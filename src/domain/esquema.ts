@@ -11,7 +11,7 @@ const slug = z
   .string()
   .regex(/^-?[a-z0-9]+(-[a-z0-9]+)*$/, 'el id debe ser un slug en minúsculas, p. ej. 751-talas');
 
-const año = z.number().int().min(-10000).max(3000);
+const año = z.number().int().min(-20000).max(3000);
 
 export const PRECISIONES = ['dia', 'mes', 'año', 'circa'] as const;
 

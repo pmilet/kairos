@@ -1,0 +1,62 @@
+id: 30-crucifixion
+titulo: "Crucifixión de Jesús en Jerusalén"
+rotulo: "Crucifixión"
+fecha: { año: 30, precision: circa }
+notaFecha: >-
+  Los años más defendidos son el 30 y el 33. La serie de Boucheron usa
+  el 33.
+lugar: { nombre: "Jerusalén", lat: 31.778, lon: 35.23 }
+region: Oriente Próximo
+quePaso: >-
+  Poncio Pilato, prefecto romano de Judea, manda crucificar en
+  Jerusalén, por la Pascua, a Jesús de Nazaret, un predicador galileo.
+  Es el castigo que Roma reserva a esclavos y rebeldes. Poco después sus
+  seguidores empiezan a decir que ha resucitado.
+porQueEsFecha: >-
+  En su momento no hizo fecha para casi nadie: un ajusticiado más en una
+  provincia menor. Que ocurrió es de lo poco sobre Jesús que casi ningún
+  historiador discute, entre otras razones porque era un final
+  vergonzoso que nadie habría inventado para un mesías. El año, en
+  cambio, no se sabe. Humphreys y Waddington lo calcularon en 1983 con
+  la astronomía, buscando en qué años la Pascua cayó en viernes, y se
+  inclinaron por el 3 de abril del 33; otros prefieren el 30. Queda una
+  paradoja: el calendario cristiano cuenta desde el nacimiento, pero lo
+  que da sentido a ese tiempo es esta muerte.
+lecturas:
+  - tipo: fuente
+    autor: "Evangelio de Marcos"
+    obra: "Capítulo 15"
+    ref: "Hacia el año 70"
+    tesis: >-
+      Pilato lo entrega para que lo crucifiquen. Muere gritando que Dios
+      lo ha abandonado, y un centurión romano lo reconoce.
+    url: https://en.wikisource.org/wiki/Bible_(World_English)/Mark
+    acceso: directo
+  - tipo: fuente
+    autor: "Tácito"
+    obra: "Anales, XV, 44"
+    ref: "Hacia el año 116"
+    tesis: >-
+      Cristo fue ejecutado bajo Tiberio por el procurador Poncio Pilato.
+      La superstición, reprimida un momento, volvió a brotar.
+    url: https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15
+    acceso: directo
+  - tipo: historiografía
+    autor: "Colin J. Humphreys y W. G. Waddington"
+    obra: "Dating the Crucifixion"
+    ref: "Nature, 306, 1983"
+    tesis: >-
+      El cálculo astronómico de la Pascua judía deja muy pocas fechas
+      posibles. La más probable es el viernes 3 de abril del 33.
+    url: https://doi.org/10.1038/306743a0
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 63ac-pompeyo-jerusalen
+    nota: "Desde entonces Judea está bajo Roma."
+  - tipo: consecuencia
+    id: 70-templo-jerusalen
+  - tipo: consecuencia
+    id: 325-nicea
+  - tipo: consecuencia
+    id: 525-anno-domini

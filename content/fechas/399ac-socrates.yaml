@@ -1,0 +1,51 @@
+id: 399ac-socrates
+titulo: "Juicio y muerte de Sócrates"
+rotulo: "Sócrates"
+fecha: { año: -398, precision: año }
+lugar: { nombre: "Atenas", lat: 37.975, lon: 23.722 }
+region: Europa
+quePaso: >-
+  Un tribunal popular de Atenas juzga a Sócrates, de unos setenta años,
+  por no reconocer a los dioses de la ciudad, introducir otros nuevos y
+  corromper a los jóvenes. Lo declara culpable y lo condena a muerte.
+  Sócrates no huye, aunque puede, y bebe la cicuta.
+porQueEsFecha: >-
+  Se ha contado como el pecado original de la democracia: la ciudad más
+  libre mata al más justo. Ismard desmonta el cuadro. El juicio no se
+  entiende fuera de aquellos años: cuatro antes, la dictadura de los
+  Treinta había dejado Atenas ensangrentada, y entre sus jefes había
+  discípulos de Sócrates. Tampoco sirve separar religión y política, que
+  en una ciudad griega eran lo mismo. Lo que siguió es otra historia:
+  cada época ha hecho su Sócrates, mártir de la razón para los
+  ilustrados, casi un Cristo pagano para los cristianos. No escribió
+  nada; sabemos de su defensa por Platón y Jenofonte, que no cuentan lo
+  mismo.
+lecturas:
+  - tipo: fuente
+    autor: "Platón"
+    obra: "Apología de Sócrates"
+    ref: "Siglo IV a. C."
+    tesis: >-
+      Su misión es examinar a los demás y a sí mismo, y no va a
+      abandonarla por miedo a la muerte.
+    url: https://en.wikisource.org/wiki/Apology_(Plato)
+    acceso: directo
+  - tipo: historiografía
+    autor: "Paulin Ismard"
+    obra: "L'Événement Socrate"
+    ref: "Flammarion, 2013; reseña en La Vie des idées"
+    tesis: >-
+      El proceso es una instantánea de los conflictos de la democracia
+      ateniense. Ni absuelve a Sócrates ni justifica la condena: la
+      devuelve a su contexto y sigue su recepción.
+    url: https://laviedesidees.fr/Socrate-l-inculpe
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 431ac-peloponeso
+    nota: "La derrota ante Esparta y la dictadura de los Treinta."
+  - tipo: consecuencia
+    id: 387ac-academia
+  - tipo: contexto
+    id: 30-crucifixion
+    nota: "Dos condenados con los que se los ha comparado muchas veces."

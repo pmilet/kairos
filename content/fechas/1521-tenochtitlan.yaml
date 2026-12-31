@@ -1,0 +1,68 @@
+id: 1521-tenochtitlan
+titulo: "Cae Tenochtitlan ante Cortés y sus aliados indígenas"
+rotulo: "Tenochtitlan"
+fecha: { año: 1521, mes: 8, dia: 13, precision: dia }
+lugar: { nombre: "Tenochtitlan", lat: 19.435, lon: -99.131 }
+region: Mesoamérica
+quePaso: >-
+  Tras un asedio de casi tres meses, con el agua cortada y la viruela
+  dentro, Tenochtitlan se rinde y su último tlatoani, Cuauhtémoc, es
+  capturado. Junto a unos cientos de castellanos combaten decenas de
+  miles de tlaxcaltecas y otros pueblos sometidos o enemigos de los
+  mexicas. La ciudad queda destruida y sobre ella se levanta México.
+porQueEsFecha: >-
+  Se contó como la hazaña de un puñado de hombres a quienes los
+  indígenas tomaron por dioses. Townsend ha seguido esa historia hasta
+  su origen y no la encuentra en 1519: aparece décadas después, en
+  textos escritos bajo influencia de los frailes. Los mexicas vieron
+  hombres extraños con armas de metal, y calcularon. Restall desmonta la
+  otra mitad, el relato de Cortés, compuesto para justificarse ante el
+  rey. Sin la viruela y sin Tlaxcala no hay conquista, y muchos de los
+  vencedores hablaban náhuatl. En 2021, a los quinientos años, el
+  Gobierno mexicano la llamó «resistencia indígena»: la fecha sigue
+  eligiendo bando.
+lecturas:
+  - tipo: fuente
+    autor: "Hernán Cortés"
+    obra: "Tercera carta de relación"
+    ref: "1522"
+    tesis: >-
+      Cuenta el asedio como obra suya y servicio al emperador, y admite
+      que no podía contener la matanza que hacían sus aliados.
+  - tipo: fuente
+    autor: "Bernardino de Sahagún y colaboradores nahuas"
+    obra: "Códice Florentino, libro XII"
+    ref: "Hacia 1577"
+    tesis: >-
+      La conquista contada en náhuatl: los presagios, la matanza del
+      Templo Mayor, la epidemia y el hambre del sitio.
+  - tipo: historiografía
+    autor: "Camilla Townsend"
+    obra: "Burying the White Gods: New Perspectives on the Conquest of Mexico"
+    ref: "American Historical Review, 108 (3), 2003"
+    tesis: >-
+      Los mexicas no tomaron a los españoles por dioses. Es una
+      invención posterior que hace innecesario explicar la diferencia
+      técnica.
+    url: https://doi.org/10.1086/ahr/108.3.659
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Matthew Restall"
+    obra: "When Montezuma Met Cortés"
+    ref: "Ecco, 2018; reseña de Susan Kellogg en Ethnohistory, 2019"
+    tesis: >-
+      El encuentro entre los dos no fue una rendición. La versión
+      tradicional sale de la propaganda de Cortés.
+    url: https://doi.org/10.1215/00141801-7518102
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1492-guanahani
+  - tipo: causa
+    id: 1428-triple-alianza
+    nota: "El dominio que le había creado tantos enemigos."
+  - tipo: contexto
+    id: 1325-tenochtitlan
+  - tipo: consecuencia
+    id: 1532-cajamarca
+    nota: "Pizarro repetirá la captura del soberano."

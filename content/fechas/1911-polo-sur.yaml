@@ -1,0 +1,64 @@
+id: 1911-polo-sur
+titulo: "Amundsen llega al Polo Sur"
+rotulo: "Polo Sur"
+fecha: { año: 1911, mes: 12, dia: 14, precision: dia }
+notaFecha: >-
+  La Antártida no tiene región propia en Kairos. Se lee dentro de
+  Oceanía.
+lugar: { nombre: "Polo Sur", lat: -90, lon: 0 }
+region: Oceanía
+quePaso: >-
+  El noruego Roald Amundsen y cuatro compañeros llegan al Polo Sur con
+  esquís y trineos de perros, plantan la bandera y dejan una carta para
+  el rey de Noruega. El británico Robert F. Scott llega cinco semanas
+  después y encuentra la tienda. Él y sus cuatro hombres mueren en el
+  regreso.
+porQueEsFecha: >-
+  Ganó uno y durante medio siglo se recordó más al otro. Scott dejó un
+  diario, y con él un relato de sacrificio que el Imperio británico leyó
+  en vísperas de la guerra. Jones ha estudiado aquel duelo como un
+  espejo de la época, sin entrar en si Scott era un héroe o un inepto.
+  Huntford sí entró, en 1979: para él Scott fue un incompetente y
+  Amundsen un profesional. Desde entonces la reputación de ambos sube y
+  baja con cada generación. Los perros, la mayoría sacrificados por el
+  camino para alimentar a los demás, no salían en las conferencias. Fue
+  uno de los últimos huecos del mapa, y no había nadie a quien
+  conquistar.
+lecturas:
+  - tipo: fuente
+    autor: "Roald Amundsen"
+    obra: "El Polo Sur"
+    ref: "1912; traducción inglesa"
+    tesis: >-
+      Nunca nadie llegó a una meta tan opuesta a su deseo: lo que había
+      soñado desde niño era el Polo Norte.
+    url: https://www.gutenberg.org/ebooks/4229
+    acceso: directo
+  - tipo: historiografía
+    autor: "Max Jones"
+    obra: "The Last Great Quest: Captain Scott’s Antarctic Sacrifice"
+    ref: "Oxford University Press, 2003; reseña en Times Higher Education"
+    tesis: >-
+      Lo que interesa es por qué el fracaso de Scott conmovió tanto a la
+      sociedad británica de 1913.
+    url: https://www.timeshighereducation.com/node/84610
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Roland Huntford"
+    obra: "Scott and Amundsen"
+    ref: "Hodder & Stoughton, 1979; reseña de Chauncey Loomis en London Review of Books"
+    tesis: >-
+      La diferencia fue la preparación. La leyenda de Scott oculta sus
+      errores.
+    url: https://www.lrb.co.uk/v01/n04/chauncey-loomis/great-scott-debunked
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 1911-wuchang
+    nota: "Ese otoño cae el Imperio chino."
+  - tipo: contexto
+    id: 1912-titanic
+    nota: "Otro desastre británico contado como lección de dignidad."
+  - tipo: contrapunto
+    id: 1969-apolo-11
+    nota: "Otra carrera por plantar una bandera."

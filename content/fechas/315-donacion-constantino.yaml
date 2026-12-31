@@ -1,0 +1,62 @@
+id: 315-donacion-constantino
+titulo: "La Donación de Constantino, un documento que nunca existió"
+rotulo: "Donación"
+fecha: { año: 315, precision: circa }
+notaFecha: >-
+  Es la fecha que se atribuye al documento, no la de su redacción.
+lugar: { nombre: "Roma", lat: 41.886, lon: 12.506 }
+region: Europa
+quePaso: >-
+  No pasó nada. Un documento fechado a comienzos del siglo IV cuenta que
+  el emperador Constantino, curado de la lepra por el papa Silvestre, le
+  cede Roma y el poder sobre Occidente y se retira a su nueva capital.
+  El texto se escribió unos cuatro siglos después, seguramente en el
+  entorno de los papas, y se usó durante la Edad Media para defender su
+  poder temporal.
+porQueEsFecha: >-
+  Es una fecha falsa con consecuencias verdaderas. En 1440 Lorenzo Valla
+  probó la falsificación con las armas del filólogo: palabras, títulos y
+  costumbres que no podían ser del siglo IV. Se suele contar como el
+  nacimiento de la crítica histórica, aunque ya se había dudado del
+  texto desde el año 1001. Fried discute qué se falsificó: el escrito
+  original no pretendía entregar Occidente al papa, y la «donación»
+  sería una lectura posterior, del siglo XI en adelante. La lección vale
+  para todo el atlas: un hecho que no ocurrió también puede hacer
+  historia.
+lecturas:
+  - tipo: fuente
+    autor: "Anónimo"
+    obra: "Constitutum Constantini"
+    ref: "Probablemente siglo VIII; conservado en las decretales pseudoisidorianas"
+    tesis: >-
+      Constantino entrega al papa Silvestre y a sus sucesores el palacio
+      de Letrán, Roma y las provincias de Occidente.
+    url: https://en.wikisource.org/wiki/Select_Historical_Documents_of_the_Middle_Ages/Book_III/The_Donation_of_Constantine
+    acceso: directo
+  - tipo: fuente
+    autor: "Lorenzo Valla"
+    obra: "Sobre la donación de Constantino, falsamente creída y mentirosa"
+    ref: "1440"
+    tesis: >-
+      El latín del documento lo delata: usa términos que no existían en
+      tiempos de Constantino.
+    url: https://en.wikipedia.org/wiki/Donation_of_Constantine
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Johannes Fried"
+    obra: "«Donation of Constantine» and «Constitutum Constantini»"
+    ref: "De Gruyter, 2007"
+    tesis: >-
+      Hay que separar el texto primitivo de la interpretación medieval
+      que hizo de él una cesión del Imperio.
+    url: https://doi.org/10.1515/9783110902235
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 330-constantinopla
+  - tipo: consecuencia
+    id: 756-donacion
+    nota: "La donación que sí existió, la de Pipino."
+  - tipo: contrapunto
+    id: 1517-lutero
+    nota: "La Reforma hizo de la falsificación un arma contra Roma."

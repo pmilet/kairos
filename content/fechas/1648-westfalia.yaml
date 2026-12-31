@@ -1,0 +1,53 @@
+id: 1648-westfalia
+titulo: "Paz de Westfalia: acaba la guerra de los Treinta Años"
+rotulo: "Westfalia"
+fecha: { año: 1648, mes: 10, dia: 24, precision: dia }
+lugar: { nombre: "Münster", lat: 51.962, lon: 7.628 }
+region: Europa
+quePaso: >-
+  En Münster y Osnabrück, dos ciudades de Westfalia, se firman los
+  tratados que cierran la guerra de los Treinta Años. Han hecho falta
+  años de negociación y más de cien delegaciones. Dentro del Imperio se
+  reconoce a los calvinistas junto a católicos y luteranos, y Francia y
+  Suecia ganan territorios. Atrás quedan varios millones de muertos.
+porQueEsFecha: >-
+  Para generaciones de estudiantes de relaciones internacionales es el
+  año cero del mundo de Estados soberanos. Osiander fue a leer los
+  tratados y no lo encontró: no proclaman ninguna soberanía general, y
+  tratan sobre todo del Sacro Imperio, que siguió funcionando siglo y
+  medio con leyes comunes y jueces por encima de los príncipes. El
+  «sistema de Westfalia» sería una proyección de los siglos XIX y XX. La
+  fecha merece recordarse por lo otro: se aprendió a negociar entre
+  muchos y a dejar la verdad religiosa fuera de la mesa. El papa
+  protestó. No le hicieron caso.
+lecturas:
+  - tipo: fuente
+    autor: "El emperador, el rey de Francia y sus aliados"
+    obra: "Tratado de Münster"
+    ref: "24 de octubre de 1648"
+    tesis: >-
+      Paz cristiana y perpetua, y olvido de todo lo cometido durante la
+      guerra.
+    url: https://avalon.law.yale.edu/17th_century/westphal.asp
+    acceso: directo
+  - tipo: historiografía
+    autor: "Andreas Osiander"
+    obra: "Sovereignty, International Relations, and the Westphalian Myth"
+    ref: "International Organization, 55 (2), 2001"
+    tesis: >-
+      El vínculo entre 1648 y la soberanía moderna es un mito, nacido de
+      la fijación de los siglos XIX y XX con ese concepto.
+    url: https://doi.org/10.1162/00208180151140577
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1517-lutero
+  - tipo: consecuencia
+    id: 1713-utrecht
+    nota: "El siguiente gran congreso europeo."
+  - tipo: consecuencia
+    id: 1806-sacro-imperio
+    nota: "Muere el orden que Westfalia había reformado."
+  - tipo: contexto
+    id: 1644-caida-ming
+    nota: "La otra gran crisis del siglo."

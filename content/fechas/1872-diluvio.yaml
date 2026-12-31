@@ -1,0 +1,63 @@
+id: 1872-diluvio
+titulo: "George Smith lee en Londres un diluvio anterior al de la Biblia"
+rotulo: "El Diluvio"
+fecha: { año: 1872, mes: 12, dia: 3, precision: dia }
+notaFecha: >-
+  La serie de Boucheron dedica un episodio al Diluvio sin fecharlo.
+  Kairos lo sitúa el día en que se dio a conocer la versión babilonia.
+lugar: { nombre: "Londres", lat: 51.51, lon: -0.135 }
+region: Europa
+quePaso: >-
+  George Smith, antiguo grabador de billetes y ayudante del Museo
+  Británico, presenta ante la Sociedad de Arqueología Bíblica una
+  tablilla de Nínive que acaba de descifrar. Cuenta un diluvio enviado
+  por los dioses, un hombre que construye un barco y un ave que sale a
+  buscar tierra. En la sala está el primer ministro Gladstone.
+porQueEsFecha: >-
+  El Diluvio no tiene fecha, pero sí la tiene el día en que dejó de ser
+  solo de la Biblia. Unos vieron en la tablilla la prueba de que el
+  Génesis decía la verdad; otros, la de que era una versión más de un
+  relato mesopotámico más viejo. Cregan-Reid estudia cómo el hallazgo
+  cayó en plena discusión victoriana sobre la edad de la Tierra, trece
+  años después de Darwin. Un periódico pagó a Smith un viaje a Nínive
+  para buscar lo que faltaba, y encontró un trozo. El poema resultó ser
+  el de Gilgamesh, y con él cambió la pregunta: ya no cuándo ocurrió el
+  Diluvio, sino desde cuándo se cuenta.
+lecturas:
+  - tipo: fuente
+    autor: "George Smith"
+    obra: "The Chaldean Account of the Deluge"
+    ref: "Leído el 3 de diciembre de 1872"
+    tesis: >-
+      El relato babilonio coincide con el bíblico en lo principal y
+      difiere en muchos detalles. Procede de una tradición más antigua
+      que la copia de Nínive.
+    url: https://en.wikisource.org/wiki/The_Chaldean_Account_of_the_Deluge
+    acceso: directo
+  - tipo: fuente
+    autor: "Anónimo babilonio"
+    obra: "Poema de Gilgamesh, tablilla XI"
+    ref: "Copia de Nínive, siglo VII a. C."
+    tesis: >-
+      Utnapishtim cuenta cómo un dios lo avisó, cómo soltó una paloma,
+      una golondrina y un cuervo, y cómo los dioses se arrepintieron.
+  - tipo: historiografía
+    autor: "Vybarr Cregan-Reid"
+    obra: "Discovering Gilgamesh: Geology, Narrative and the Historical Sublime in Victorian Culture"
+    ref: "Manchester University Press, 2013"
+    tesis: >-
+      La lectura de Smith alteró el sentido victoriano del tiempo, ya
+      sacudido por la geología.
+    url: https://doi.org/10.7765/9781526102379.00008
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 650ac-biblioteca-asurbanipal
+    nota: "La biblioteca de donde salió la tablilla."
+  - tipo: contexto
+    id: 1859-origen-especies
+  - tipo: contexto
+    id: 2100ac-ur-nammu
+    nota: "La época en que se empiezan a escribir los relatos de Gilgamesh."
+  - tipo: contexto
+    id: 6200ac-storegga

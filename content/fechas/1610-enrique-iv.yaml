@@ -1,0 +1,57 @@
+id: 1610-enrique-iv
+titulo: "Ravaillac asesina a Enrique IV"
+rotulo: "Enrique IV"
+fecha: { año: 1610, mes: 5, dia: 14, precision: dia }
+lugar: { nombre: "Rue de la Ferronnerie, París", lat: 48.8606, lon: 2.3475 }
+region: Europa
+quePaso: >-
+  El coche de Enrique IV de Francia queda atascado en una calle estrecha
+  de París. François Ravaillac, un católico de Angulema que cree que el
+  rey va a hacer la guerra al papa, se sube a la rueda y lo apuñala.
+  Torturado, repite que actuó solo. Trece días después es descuartizado.
+porQueEsFecha: >-
+  Dos puñaladas acabaron con un rey al que muchos odiaban y lo
+  convirtieron en el más querido de Francia. Cassan ha estudiado las
+  semanas siguientes en las ciudades de provincias: cundió el miedo a
+  que volvieran las guerras de religión, se cerraron puertas y se
+  armaron guardias, y no pasó nada. Que no pasara es la noticia.
+  Mousnier sacó la consecuencia más paradójica: el cuchillo ayudó,
+  contra su intención, al triunfo del absolutismo, porque después de
+  aquello atacar al rey era atacar a todos. La sospecha de un complot no
+  ha muerto nunca, aunque los principales historiadores se inclinan por
+  el asesino solitario.
+lecturas:
+  - tipo: fuente
+    autor: "François Ravaillac"
+    obra: "Interrogatorios del proceso, en el extracto de la edición Garnier de Voltaire"
+    ref: "1610"
+    tesis: >-
+      Nadie lo indujo. Lo hizo porque el rey no quiso someter a los
+      protestantes.
+    url: https://fr.wikisource.org/wiki/Extrait_du_procès_Ravaillac/Édition_Garnier
+    acceso: directo
+  - tipo: historiografía
+    autor: "Michel Cassan"
+    obra: "La Grande Peur de 1610. Les Français et l'assassinat d'Henri IV"
+    ref: "Champ Vallon, 2010"
+    tesis: >-
+      El miedo duró unas semanas y se dominó: municipios y vecinos
+      mantuvieron el orden en lugar de volver a la guerra civil.
+    url: https://bibliotheques-numeriques.defense.gouv.fr/impression/document/622ff6d5-34fb-46cc-9f42-e93b6780ad1e
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Roland Mousnier"
+    obra: "L'assassinat d'Henri IV"
+    ref: "Gallimard, 1964; citado por Marie-Céline Daniel, 2011"
+    tesis: >-
+      Ravaillac actuó solo y, sin quererlo, reforzó el poder absoluto de
+      los reyes.
+    url: https://hal.sorbonne-universite.fr/hal-03840711/document
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1517-lutero
+    nota: "La división religiosa que Enrique había intentado cerrar."
+  - tipo: contrapunto
+    id: 1793-luis-xvi
+    nota: "Otra manera de matar a un rey."

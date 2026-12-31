@@ -1,0 +1,58 @@
+id: 323ac-alejandro
+titulo: "Muere Alejandro Magno en Babilonia"
+rotulo: "Muere Alejandro"
+fecha: { año: -322, mes: 6, dia: 11, precision: dia }
+notaFecha: >-
+  Murió entre la tarde del 10 y la del 11 de junio. La serie de
+  Boucheron usa el 13, otra fecha tradicional.
+lugar: { nombre: "Babilonia", lat: 32.54, lon: 44.42 }
+region: Oriente Próximo
+quePaso: >-
+  Alejandro muere a los treinta y dos años en el palacio de
+  Nabucodonosor, tras varios días de fiebre. Deja un imperio que va de
+  Grecia al Indo y ningún heredero capaz de gobernar: un hermanastro y
+  un hijo que aún no ha nacido. Sus generales empiezan a disputarse el
+  poder casi de inmediato.
+porQueEsFecha: >-
+  La fecha exacta no la dan los griegos, sino un escriba de Babilonia
+  que anotaba el cielo y, de paso, la muerte del rey. La causa sigue
+  abierta: fiebre, alcohol o veneno. Bosworth cree que los relatos sobre
+  su final son propaganda de los generales que se peleaban por la
+  herencia, y que por eso no son de fiar. También la fecha separa dos
+  historias: desde el siglo XIX se hace empezar aquí la época
+  helenística. Visto desde Babilonia el corte es menor: un rey más que
+  muere, y el diario astronómico sigue.
+lecturas:
+  - tipo: fuente
+    autor: "Escribas de Babilonia"
+    obra: "Diario astronómico"
+    ref: "Tablilla cuneiforme, junio de 323 a. C."
+    tesis: >-
+      Entre observaciones del cielo, una línea: ha muerto el rey.
+    url: https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great
+    acceso: indirecto
+  - tipo: fuente
+    autor: "Arriano"
+    obra: "Anábasis de Alejandro, libro VII"
+    ref: "Siglo II"
+    tesis: >-
+      Recoge los rumores de envenenamiento y dice que los menciona para
+      que no parezca que los ignora, no porque los crea.
+    url: https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_VII
+    acceso: directo
+  - tipo: historiografía
+    autor: "A. B. Bosworth"
+    obra: "The Death of Alexander the Great: Rumour and Propaganda"
+    ref: "The Classical Quarterly, 21 (1), 1971"
+    tesis: >-
+      Las versiones de su muerte nacieron como propaganda en la lucha
+      entre sus sucesores.
+    url: https://doi.org/10.1017/s0009838800028846
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 331ac-alejandria
+  - tipo: consecuencia
+    id: 320ac-maurya
+  - tipo: consecuencia
+    id: 247ac-partia

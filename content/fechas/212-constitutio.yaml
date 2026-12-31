@@ -1,0 +1,58 @@
+id: 212-constitutio
+titulo: "Caracalla da la ciudadanía romana a los hombres libres del Imperio"
+rotulo: "Caracalla"
+fecha: { año: 212, precision: año }
+lugar: { nombre: "Roma", lat: 41.89, lon: 12.49 }
+region: Europa
+quePaso: >-
+  Un edicto del emperador Marco Aurelio Antonino, apodado Caracalla,
+  concede la ciudadanía romana a casi todos los habitantes libres del
+  Imperio. Hasta entonces, en las provincias, solo la tenía una parte.
+  De un día para otro millones de personas pasan a ser romanas, y muchas
+  añaden a su nombre el del emperador, Aurelio.
+porQueEsFecha: >-
+  Una de las mayores concesiones de ciudadanía de la historia apenas
+  llamó la atención de sus contemporáneos. Casio Dion, senador que lo
+  detestaba, le dedica una frase: decía honrarlos, pero buscaba que
+  pagaran los impuestos de los ciudadanos. El texto solo se conserva en
+  un papiro roto de Giessen, publicado en 1910, donde el emperador habla
+  de dar gracias a los dioses. Imrie cree que la razón fiscal no debe
+  descartarse, y la une a otras: el asesinato reciente de su hermano
+  Geta, la imitación de Alejandro, el ejército. La lectura moderna, un
+  paso hacia la igualdad universal, es la que menos se apoya en los
+  textos.
+lecturas:
+  - tipo: fuente
+    autor: "Caracalla"
+    obra: "Constitutio Antoniniana (papiro Giessen 40)"
+    ref: "212; copia griega"
+    tesis: >-
+      Para agradecer a los dioses haberse salvado, concede la ciudadanía
+      romana a los habitantes del Imperio.
+    url: https://ostia-antica.org/caracalla/laws/constitutio.htm
+    acceso: directo
+  - tipo: fuente
+    autor: "Casio Dion"
+    obra: "Historia romana, 78, 9"
+    ref: "Siglo III"
+    tesis: >-
+      De palabra los honraba; en realidad quería aumentar los ingresos.
+    url: https://ostia-antica.org/caracalla/laws/constitutio.htm
+    acceso: directo
+  - tipo: historiografía
+    autor: "Alex Imrie"
+    obra: "The Antonine Constitution: An Edict for the Caracallan Empire"
+    ref: "Tesis de la Universidad de Edimburgo; publicada por Brill, 2018"
+    tesis: >-
+      No hubo una sola causa. El motivo fiscal es verosímil y se suma a
+      la necesidad de legitimarse y a la emulación de Alejandro.
+    url: https://era.ed.ac.uk/handle/1842/33299
+    acceso: directo
+relaciones:
+  - tipo: contexto
+    id: 224-sasanidas
+  - tipo: contexto
+    id: 293-tetrarquia
+  - tipo: contrapunto
+    id: 1492-expulsion
+    nota: "Un edicto que incluye y otro que expulsa."

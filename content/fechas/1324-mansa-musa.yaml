@@ -1,0 +1,60 @@
+id: 1324-mansa-musa
+titulo: "Mansa Musa pasa por El Cairo camino de La Meca"
+rotulo: "Mansa Musa"
+fecha: { año: 1324, mes: 7, precision: mes }
+lugar: { nombre: "El Cairo", lat: 30.044, lon: 31.236 }
+region: África
+quePaso: >-
+  Musa, soberano de Malí, cruza el Sáhara en peregrinación a La Meca con
+  una caravana enorme y cargas de oro. En El Cairo, capital de los
+  mamelucos, se resiste a besar el suelo ante el sultán y reparte tanto
+  oro que asombra a la ciudad. A la vuelta ha gastado tanto que tiene
+  que pedir prestado.
+porQueEsFecha: >-
+  Es el año en que Malí entra en los mapas ajenos: medio siglo después,
+  un atlas mallorquín lo dibuja sentado en su trono con una pepita en la
+  mano. Casi todo lo que se sabe viene de al-Umari, que llegó a El Cairo
+  unos años más tarde y recogió lo que se contaba: que el oro perdió
+  valor y seguía sin recuperarse doce años después. Schultz ha comparado
+  esa cifra con los tipos de cambio y no encuentra un hundimiento tan
+  largo. Gomez propone cambiar de punto de vista: el viaje fue política
+  africana, un modo de poner a Malí a la altura de los grandes estados
+  musulmanes. Que hoy se hable de él como «el hombre más rico de la
+  historia» dice más de nosotros.
+lecturas:
+  - tipo: fuente
+    autor: "Al-Umari"
+    obra: "Relato sobre Malí y la visita de Musa"
+    ref: "Hacia 1340"
+    tesis: >-
+      No quedó en la corte nadie sin su regalo de oro. Hubo tanto que su
+      precio bajó.
+    url: https://www.bu.edu/africa/outreach/k_o_mali
+    acceso: directo
+  - tipo: historiografía
+    autor: "Warren Schultz"
+    obra: "Mansa Mūsā’s Gold in Mamluk Cairo"
+    ref: "Artículo"
+    tesis: >-
+      Los tipos de cambio no confirman una depreciación de doce años. El
+      efecto fue más breve y modesto.
+    url: https://www.academia.edu/81562385
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Michael A. Gomez"
+    obra: "African Dominion: A New History of Empire in Early and Medieval West Africa"
+    ref: "Princeton University Press, 2018"
+    tesis: >-
+      La peregrinación fue una operación política que situaba a Malí
+      entre las potencias de su tiempo.
+    url: https://doi.org/10.23943/princeton/9780691196824.001.0001
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1235-kirina
+    nota: "La batalla de la que nace el Imperio de Malí."
+  - tipo: consecuencia
+    id: 1591-tondibi
+    nota: "El oro seguirá atrayendo ejércitos."
+  - tipo: contexto
+    id: 1325-tenochtitlan

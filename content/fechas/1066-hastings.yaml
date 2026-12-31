@@ -1,0 +1,49 @@
+id: 1066-hastings
+titulo: "Batalla de Hastings: Guillermo de Normandía conquista Inglaterra"
+rotulo: "Hastings"
+fecha: { año: 1066, mes: 10, dia: 14, precision: dia }
+lugar: { nombre: "Battle, Sussex", lat: 50.914, lon: 0.488 }
+region: Europa
+quePaso: >-
+  El rey Haroldo acaba de vencer a los noruegos en el norte, en Stamford
+  Bridge, y baja a marchas forzadas para hacer frente al duque Guillermo
+  de Normandía, que ha desembarcado en el sur. Combaten un día entero.
+  Haroldo muere, y el día de Navidad Guillermo es coronado rey de
+  Inglaterra en Westminster.
+porQueEsFecha: >-
+  Es la fecha que todo escolar inglés sabe y la que más se ha discutido
+  en Inglaterra. En unas décadas casi toda la nobleza inglesa fue
+  sustituida por gente del continente, y el francés entró en la lengua
+  del poder. Pero los vencedores negaron que hubiera conquista:
+  Guillermo decía heredar legítimamente a Eduardo. Garnett sigue ese
+  problema durante siglos: hacia 1100 se escribió, y a veces se inventó,
+  la historia y el derecho de antes de 1066 para tender un puente sobre
+  la ruptura, y en el siglo XVII la Conquista volvió a ser munición
+  política. ¿Quedó la ley inglesa rota aquel día, o no?
+lecturas:
+  - tipo: fuente
+    autor: "Anónimo"
+    obra: "Crónica anglosajona, año 1066"
+    ref: "Siglo XI"
+    tesis: >-
+      Los franceses quedaron dueños del campo, como Dios les concedió
+      por los pecados del pueblo.
+    url: https://en.wikisource.org/wiki/Anglo-Saxon_Chronicle
+    acceso: directo
+  - tipo: historiografía
+    autor: "George Garnett"
+    obra: "The Norman Conquest in English History, vol. I: A Broken Chain?"
+    ref: "Oxford University Press, 2020"
+    tesis: >-
+      La Conquista obligó a escribir, y en parte a fabricar, la historia
+      y las leyes anteriores. Desde entonces ha sido un argumento
+      jurídico tanto como un hecho.
+    url: https://doi.org/10.1093/oso/9780198726166.001.0001
+    acceso: indirecto
+relaciones:
+  - tipo: consecuencia
+    id: 1215-carta-magna
+    nota: "Los barones descienden de los conquistadores."
+  - tipo: consecuencia
+    id: 1337-cien-anos
+    nota: "Un rey de Inglaterra que es a la vez vasallo del de Francia."

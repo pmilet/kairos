@@ -1,0 +1,54 @@
+id: 1526-panipat
+titulo: "Babur vence en Panipat y funda el Imperio mogol"
+rotulo: "Panipat"
+fecha: { año: 1526, mes: 4, dia: 21, precision: dia }
+lugar: { nombre: "Panipat", lat: 29.39, lon: 76.97 }
+region: Asia del Sur
+quePaso: >-
+  Babur, príncipe de Kabul y descendiente de Tamerlán, derrota al norte
+  de Delhi al sultán Ibrahim Lodi, que tiene muchos más hombres y
+  elefantes de guerra. Usa carros encadenados como parapeto, artillería
+  y arqueros a caballo en los flancos. Ibrahim muere en el campo y Babur
+  entra en Delhi y en Agra.
+porQueEsFecha: >-
+  La batalla abre un imperio de tres siglos, pero quien la ganó hubiera
+  preferido estar en otro sitio. Babur había perdido Samarcanda, la
+  ciudad de sus antepasados, y la India era el reino que le quedaba: en
+  sus memorias se queja del calor, de la fruta y de la conversación.
+  Dale lee ese libro, una de las primeras autobiografías de un soberano
+  musulmán, como el retrato de un exiliado que hace de los jardines su
+  manera de poseer una tierra. En la India actual la fecha está en
+  disputa: para el nacionalismo hindú Babur es el invasor, y la mezquita
+  que llevaba su nombre, en Ayodhya, fue demolida por una multitud en
+  1992.
+lecturas:
+  - tipo: fuente
+    autor: "Babur"
+    obra: "Baburnama"
+    ref: "Hacia 1530; traducción inglesa de A. S. Beveridge"
+    tesis: >-
+      Con la gracia de Dios, un ejército tan grande quedó deshecho en
+      medio día.
+    url: https://www.gutenberg.org/ebooks/44608
+    acceso: directo
+  - tipo: historiografía
+    autor: "Stephen F. Dale"
+    obra: "The Garden of the Eight Paradises: Bābur and the Culture of Empire in Central Asia, Afghanistan and India (1483–1530)"
+    ref: "Brill, 2004"
+    tesis: >-
+      El fundador del imperio fue ante todo un timúrida sin reino, y sus
+      memorias son la mejor vía para entenderlo.
+    url: https://doi.org/10.1163/9789047413141
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1489-lodi
+    nota: "La dinastía vencida, en su apogeo."
+  - tipo: causa
+    id: 1370-tamerlan
+    nota: "El antepasado en cuyo nombre reclama."
+  - tipo: consecuencia
+    id: 1556-panipat
+    nota: "Su nieto Akbar lo tendrá que ganar otra vez en el mismo campo."
+  - tipo: consecuencia
+    id: 1761-panipat

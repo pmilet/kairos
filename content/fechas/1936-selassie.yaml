@@ -1,0 +1,62 @@
+id: 1936-selassie
+titulo: "Haile Selassie acusa a Italia ante la Sociedad de Naciones"
+rotulo: "Haile Selassie"
+fecha: { año: 1936, mes: 6, dia: 30, precision: dia }
+lugar: { nombre: "Ginebra", lat: 46.223, lon: 6.14 }
+region: África
+quePaso: >-
+  Las tropas de Mussolini han tomado Adís Abeba en mayo, después de usar
+  gas mostaza contra soldados y civiles. El emperador de Etiopía,
+  exiliado, habla en amárico ante la Sociedad de Naciones, en Ginebra,
+  entre los silbidos de unos periodistas italianos a los que hay que
+  expulsar. Pide que se cumpla lo prometido. Pocos días después se
+  levantan las sanciones a Italia.
+porQueEsFecha: >-
+  El discurso no cambió nada y lo cambió todo. La Sociedad se había
+  fundado para que un país agredido no estuviera solo, y su miembro más
+  débil venía a decirle, en su cara, que lo estaba. Lo que juzga no es
+  solo a Italia: hoy somos nosotros, vino a decir, mañana seréis
+  vosotros. Francia y el Reino Unido preferían no empujar a Mussolini
+  hacia Hitler, y lo perdieron igualmente. Los trabajos reunidos por
+  Strang siguen esa onda por el mundo entero, de las cancillerías a los
+  movimientos negros de América, que hicieron de Etiopía su causa. En
+  Jamaica, otros ya veían en Selassie algo más que un rey.
+lecturas:
+  - tipo: fuente
+    autor: "Haile Selassie"
+    obra: "Discurso ante la Sociedad de Naciones"
+    ref: "30 de junio de 1936; traducción española"
+    tesis: >-
+      Está en juego la seguridad colectiva y la existencia misma de la
+      Sociedad. Pregunta qué respuesta debe llevar a su pueblo.
+    url: https://www.uv.es/Ivorra/Historia/SXX/HaileSelassie.html
+    acceso: directo
+  - tipo: historiografía
+    autor: "G. Bruce Strang (ed.)"
+    obra: "Collision of Empires: Italy’s Invasion of Ethiopia and its International Impact"
+    ref: "Routledge, 2013"
+    tesis: >-
+      La crisis tuvo alcance mundial y quebró la confianza en la
+      seguridad colectiva.
+    url: https://doi.org/10.4324/9781315572727
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Swissinfo"
+    obra: "The day the League of Nations failed Ethiopia"
+    ref: "Reportaje"
+    tesis: >-
+      La petición cayó en saco roto, pero el discurso quedó como el
+      símbolo del fracaso de la Sociedad.
+    url: https://www.swissinfo.ch/eng/history/the-day-the-league-of-nations-failed-ethiopia/91666107
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1935-etiopia
+  - tipo: causa
+    id: 1896-adua
+    nota: "La derrota que Mussolini quería vengar."
+  - tipo: consecuencia
+    id: 1939-invasion-polonia
+  - tipo: consecuencia
+    id: 1945-carta-onu
+    nota: "El segundo intento."

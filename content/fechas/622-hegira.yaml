@@ -1,0 +1,54 @@
+id: 622-hegira
+titulo: "Hégira: Mahoma emigra de La Meca a Medina"
+rotulo: "Hégira"
+fecha: { año: 622, mes: 9, precision: mes }
+notaFecha: >-
+  La llegada se suele fechar el 24 de septiembre de 622. El calendario
+  islámico empieza unos dos meses antes, el 16 de julio, con el año
+  lunar.
+lugar: { nombre: "Medina", lat: 24.47, lon: 39.61 }
+region: Islam
+quePaso: >-
+  Mahoma y sus seguidores, hostigados en La Meca, se marchan a Yathrib,
+  un oasis a unos trescientos cincuenta kilómetros, donde lo llaman para
+  mediar entre clanes enfrentados. La ciudad se llamará Medina. Allí la
+  comunidad se dota de un pacto y deja de ser un grupo de creyentes
+  perseguidos para convertirse en un poder.
+porQueEsFecha: >-
+  El islam no cuenta los años desde el nacimiento del Profeta ni desde
+  la primera revelación, sino desde una mudanza. Tampoco fue decisión de
+  Mahoma: la tradición atribuye el calendario al califa Omar, hacia 638.
+  Elegir la Hégira era elegir la comunidad política por encima de la
+  visión. El problema está en las fuentes: los relatos detallados se
+  escribieron más de un siglo después. Los historiadores se agarran al
+  pacto de Medina, que hasta los más escépticos aceptan como antiguo.
+  Donner lo usa para proponer que aquello empezó como un movimiento de
+  creyentes, abierto a judíos y cristianos, y que la frontera del
+  «islam» se trazó más tarde.
+lecturas:
+  - tipo: fuente
+    autor: "Atribuido a Mahoma"
+    obra: "Pacto o «Constitución» de Medina"
+    ref: "Transmitido por Ibn Ishaq, siglo VIII"
+    tesis: >-
+      Los creyentes de La Meca y de Yathrib y quienes se les unan forman
+      una sola comunidad. Los judíos firmantes conservan su religión.
+    url: https://digfir-published.macmillanusa.com/mckaysources/mckaysources_ch09_4.html
+    acceso: directo
+  - tipo: historiografía
+    autor: "Fred M. Donner"
+    obra: "Muhammad and the Believers: At the Origins of Islam"
+    ref: "Harvard University Press, 2010; capítulo 2"
+    tesis: >-
+      El movimiento inicial reunía a monoteístas piadosos de varias
+      confesiones. El islam como religión separada se definió después.
+    url: https://almuslih.org/wp-content/uploads/2024/10/Donner-F-Muhammad-and-the-Believers-Movement.pdf
+    acceso: directo
+relaciones:
+  - tipo: consecuencia
+    id: 636-yarmuk
+  - tipo: consecuencia
+    id: 661-omeyas
+  - tipo: contexto
+    id: 525-anno-domini
+    nota: "Otra era inventada mucho después de su año uno."

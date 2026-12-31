@@ -1,0 +1,51 @@
+id: 1431-angkor
+titulo: "Los siameses de Ayutthaya toman Angkor"
+rotulo: "Angkor"
+fecha: { año: 1431, precision: circa }
+notaFecha: >-
+  La fecha procede de crónicas tardías. El sitio se suele situar entre
+  1430 y 1431.
+lugar: { nombre: "Angkor", lat: 13.412, lon: 103.867 }
+region: Sudeste asiático
+quePaso: >-
+  El reino siamés de Ayutthaya pone sitio a Angkor, capital del Imperio
+  jemer, y la toma al cabo de unos meses. La corte jemer se traslada
+  hacia el sur, a la zona de Phnom Penh. Los templos no se abandonan del
+  todo: Angkor Wat sigue siendo un santuario budista.
+porQueEsFecha: >-
+  Durante mucho tiempo se dio por la fecha en que muere una
+  civilización: una ciudad que se pierde en la selva hasta que un
+  francés la «descubre» hacia 1860. Las dos mitades son falsas. Nunca se
+  perdió, y no cayó de golpe. Penny y sus colegas han estudiado los
+  sedimentos del foso de Angkor Thom y ven que el centro llevaba
+  perdiendo gente desde el siglo XIV, poco a poco. El saqueo sería un
+  episodio dentro de un traslado largo, con el comercio marítimo y unas
+  obras hidráulicas cada vez más difíciles de mantener al fondo. El mito
+  del abandono le vino bien a la colonia, que se presentó como salvadora
+  de las ruinas.
+lecturas:
+  - tipo: fuente
+    autor: "Zhou Daguan"
+    obra: "Memoria sobre las costumbres de Camboya"
+    ref: "Hacia 1300; visitó Angkor en 1296"
+    tesis: >-
+      Describe una capital rica y poblada, y ya entonces campos
+      arrasados por la guerra con los siameses.
+  - tipo: historiografía
+    autor: "Dan Penny y otros"
+    obra: "Geoarchaeological evidence from Angkor, Cambodia, reveals a gradual decline rather than a catastrophic 15th-century collapse"
+    ref: "PNAS, 2019"
+    tesis: >-
+      La ocupación del centro baja desde comienzos del siglo XIV. No hay
+      hundimiento repentino que explicar por un ataque.
+    url: https://doi.org/10.1073/pnas.1821460116
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1181-jayavarman-vii
+    nota: "El apogeo, dos siglos y medio antes."
+  - tipo: causa
+    id: 802-imperio-jemer
+  - tipo: contexto
+    id: 1767-ayutthaya
+    nota: "La vencedora será arrasada a su vez."

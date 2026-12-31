@@ -1,0 +1,52 @@
+id: 1720-law
+titulo: "Quiebra el Sistema de Law"
+rotulo: "Quiebra de Law"
+fecha: { año: 1720, precision: año }
+lugar: { nombre: "Rue Quincampoix, París", lat: 48.8615, lon: 2.351 }
+region: Europa
+quePaso: >-
+  El escocés John Law dirige en Francia un banco que emite billetes y
+  una compañía que monopoliza el comercio con Luisiana, las Indias y la
+  recaudación de impuestos. Ha cambiado la deuda del Estado por
+  acciones. En febrero une banco y compañía, y en la segunda mitad del
+  año se hunden a la vez los billetes y las acciones. Law huye de
+  Francia en diciembre.
+porQueEsFecha: >-
+  Es una de las primeras burbujas de la historia y, según se mire, una
+  idea que llegó demasiado pronto: papel moneda, banco central y deuda
+  convertida en capital. Montesquieu lo vio como una venta de viento.
+  Velde lo estudia como lo que fue para la monarquía, una enorme
+  operación de hacienda pública: el plan tenía sentido, y se perdió
+  cuando Law se empeñó en sostener el precio de las acciones fabricando
+  billetes. El recuerdo duró más que el Sistema: Francia desconfió de
+  los bancos y del papel durante generaciones. En las cuentas de la
+  compañía había también barcos negreros y colonos llevados a la fuerza
+  al Misisipi.
+lecturas:
+  - tipo: fuente
+    autor: "Montesquieu"
+    obra: "Cartas persas, 142"
+    ref: "1721"
+    tesis: >-
+      Un personaje de fábula recorre los países vendiendo odres llenos
+      de viento a cambio de oro.
+    url: https://fr.wikisource.org/wiki/Lettres_persanes/Lettre_142
+    acceso: directo
+  - tipo: historiografía
+    autor: "François R. Velde"
+    obra: "John Law’s System"
+    ref: "American Economic Review, 97 (2), 2007"
+    tesis: >-
+      Fue una conversión de deuda pública a gran escala, arruinada por
+      el intento de fijar el precio de las acciones con emisión de
+      moneda.
+    url: https://doi.org/10.1257/aer.97.2.276
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1713-utrecht
+    nota: "La paz deja al Estado cargado de deudas."
+  - tipo: contexto
+    id: 1929-crac
+  - tipo: contexto
+    id: 2008-lehman

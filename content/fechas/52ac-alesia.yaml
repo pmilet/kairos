@@ -1,0 +1,47 @@
+id: 52ac-alesia
+titulo: "Alesia: César vence a Vercingétorix"
+rotulo: "Alesia"
+fecha: { año: -51, mes: 9, precision: mes }
+lugar: { nombre: "Alise-Sainte-Reine", lat: 47.537, lon: 4.5 }
+region: Europa
+quePaso: >-
+  Vercingétorix, que ha reunido a buena parte de los pueblos galos, se
+  encierra en la fortaleza de Alesia. Julio César la rodea con una línea
+  de fortificaciones hacia dentro y otra hacia fuera, contra el ejército
+  que viene a socorrerla. El socorro fracasa y Vercingétorix se entrega.
+  Morirá en Roma seis años después, tras desfilar en el triunfo de
+  César.
+porQueEsFecha: >-
+  Es una derrota convertida en acta de nacimiento. Durante siglos casi
+  nadie en Francia se acordó de Vercingétorix; fue el siglo XIX quien lo
+  hizo héroe nacional. Napoleón III, admirador de César, pagó las
+  excavaciones y le levantó una estatua en Alesia. Dietler estudia ese
+  uso: «nuestros antepasados los galos» han servido a la nación, al
+  regionalismo y hasta a la idea de Europa, de Napoleón III a
+  Mitterrand. Casi todo lo que se sabe de la batalla lo contó el
+  vencedor, que tenía motivos para engrandecer al vencido.
+lecturas:
+  - tipo: fuente
+    autor: "Julio César"
+    obra: "La guerra de las Galias, libro VII"
+    ref: "51 a. C."
+    tesis: >-
+      Vercingétorix había empuñado las armas por la libertad de todos,
+      no por la suya. Ante la derrota, se ofrece a los suyos para que
+      decidan su suerte.
+  - tipo: historiografía
+    autor: "Michael Dietler"
+    obra: "«Our Ancestors the Gauls»: Archaeology, Ethnic Nationalism, and the Manipulation of Celtic Identity in Modern Europe"
+    ref: "American Anthropologist, 1994; reeditado en 2008"
+    tesis: >-
+      El pasado celta se ha manipulado para legitimar comunidades
+      políticas modernas a escala europea, nacional y regional, y la
+      arqueología ha colaborado.
+    url: https://doi.org/10.1093/oso/9780199550074.003.0013
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 63ac-pompeyo-jerusalen
+  - tipo: consecuencia
+    id: 44ac-idus-de-marzo
+    nota: "La conquista de la Galia hizo a César lo bastante fuerte para tomar Roma."

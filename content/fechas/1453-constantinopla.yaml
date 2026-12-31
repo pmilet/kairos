@@ -1,0 +1,53 @@
+id: 1453-constantinopla
+titulo: "Mehmed II toma Constantinopla"
+rotulo: "Constantinopla"
+fecha: { año: 1453, mes: 5, dia: 29, precision: dia }
+lugar: { nombre: "Constantinopla", lat: 41.008, lon: 28.98 }
+region: Bizancio
+quePaso: >-
+  Tras cincuenta y tres días de asedio y bombardeo, las tropas del
+  sultán otomano Mehmed II, de veintiún años, entran en Constantinopla.
+  El emperador Constantino XI muere en la muralla. La ciudad es saqueada
+  durante días y Santa Sofía pasa a ser mezquita. Mehmed adopta el
+  título de césar de Roma y repuebla la ciudad.
+porQueEsFecha: >-
+  Los manuales la usaron para cerrar la Edad Media, pero el Imperio que
+  caía era ya poco más que una ciudad despoblada, herida desde el saqueo
+  de los cruzados en 1204. En Occidente el golpe fue de otra clase.
+  Bisaha muestra que los humanistas, al llorar los libros perdidos,
+  convirtieron a los turcos en los nuevos bárbaros y ayudaron a fijar
+  una oposición entre Europa y Asia que ha durado. Tampoco el tópico de
+  los sabios griegos que huyen y traen el Renacimiento aguanta: llevaban
+  décadas enseñando en Italia. En Estambul, el 29 de mayo se celebra
+  como una fundación.
+lecturas:
+  - tipo: fuente
+    autor: "Critóbulo de Imbros"
+    obra: "Historia de Mehmed el Conquistador"
+    ref: "Década de 1460"
+    tesis: >-
+      Un griego al servicio del sultán lo presenta como heredero de los
+      grandes conquistadores, conmovido ante la ciudad arruinada.
+  - tipo: historiografía
+    autor: "Nancy Bisaha"
+    obra: "Creating East and West: Renaissance Humanists and the Ottoman Turks"
+    ref: "University of Pennsylvania Press, 2004"
+    tesis: >-
+      Los humanistas forjaron con la caída una imagen del turco como
+      bárbaro, enemigo de la cultura, que pesó en la idea de Occidente.
+    url: https://doi.org/10.9783/9780812201291
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1204-saqueo-constantinopla
+    nota: "El golpe del que no se recuperó."
+  - tipo: contexto
+    id: 330-constantinopla
+  - tipo: causa
+    id: 1402-ankara
+    nota: "Tamerlán le había dado medio siglo de prórroga."
+  - tipo: consecuencia
+    id: 1480-ugra
+    nota: "Moscú se imaginará como tercera Roma."
+  - tipo: contexto
+    id: 1455-biblia-gutenberg
