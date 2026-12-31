@@ -20,8 +20,9 @@ porQueEsFecha: >-
   del pueblo. Sean Kelsey sostiene que el final no estaba escrito:
   muchos comisarios querían negociar, rebajaron los cargos y le dieron
   una oportunidad tras otra de responder. Clive Holmes replica que esa
-  lectura está mal fundada y se fía demasiado de los periódicos de la
-  época. La discusión sigue abierta. En 1660 volvió la monarquía; el
+  lectura se fía demasiado de los periódicos y no oye al ejército y a
+  Cromwell, que pedían justicia pública. Kelsey le contestó en 2018 que
+  no había entendido su argumento. En 1660 volvió la monarquía; el
   precedente ya no se pudo borrar.
 lecturas:
   - tipo: fuente
@@ -46,9 +47,19 @@ lecturas:
     obra: "The Trial and Execution of Charles I"
     ref: "The Historical Journal, 53, 2010"
     tesis: >-
-      Rechaza la tesis del juicio como negociación: descansa en un uso
-      poco crítico de la prensa.
+      El juicio no fue una negociación alargada: esa tesis usa la prensa
+      sin crítica, malinterpreta los textos clave y resta fuerza a la
+      exigencia de justicia del ejército.
     url: https://doi.org/10.1017/S0018246X10000026
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Sean Kelsey"
+    obra: "A Riposte to Clive Holmes, 'The Trial and Execution of Charles I'"
+    ref: "History, 2018"
+    tesis: >-
+      Holmes se equivoca de argumento y de fuentes, y no consigue
+      devolver al regicidio su carácter inevitable.
+    url: https://doi.org/10.1111/1468-229X.12622
     acceso: indirecto
 relaciones:
   - tipo: contexto

@@ -14,11 +14,13 @@ porQueEsFecha: >-
   ¿Qué mató a los Ming? El relato clásico reparte la culpa entre
   emperadores, eunucos, recaudadores y rebeldes. Timothy Brook sigue el
   precio del grano y señala al clima: fríos y sequías pesaron más que la
-  invasión. Ka-wai Fan pide cautela. La costa pasó hambre y no se
-  rebeló, el frío no golpeó igual en todo el imperio, y el clima solo
-  tumba dinastías a través de graneros, impuestos y cuarteles que no
-  funcionan. La fecha, además, no es un final limpio: en el sur hubo
-  cortes Ming hasta 1662.
+  invasión. Lynn Struve le concede que el frío y la sequía contaron
+  mucho, pero le reprocha afirmar por inferencia y olvidar impuestos,
+  levas y revueltas de arrendatarios. Ka-wai Fan pide la misma cautela.
+  La costa pasó hambre y no se rebeló, el frío no golpeó igual en todo
+  el imperio, y el clima solo tumba dinastías a través de graneros,
+  impuestos y cuarteles que no funcionan. La fecha, además, no es un
+  final limpio: en el sur hubo cortes Ming hasta 1662.
 lecturas:
   - tipo: fuente
     autor: "Ji Liuqi"
@@ -46,6 +48,15 @@ lecturas:
       El clima solo no basta: actuó de forma desigual y a través de
       fallos fiscales, militares y administrativos.
     url: https://www.mdpi.com/2225-1154/11/3/71/html
+    acceso: directo
+  - tipo: historiografía
+    autor: "Lynn A. Struve"
+    obra: "Reseña de The Price of Collapse"
+    ref: "Cambridge University Press, 2024"
+    tesis: >-
+      Convence más cuando explica qué suponían los precios para quien
+      los pagaba que cuando hace del clima la causa de la caída.
+    url: https://www.cambridge.org/core/product/35202FD8E154D1AB6C7B3231341E5A43/core-reader
     acceso: directo
 relaciones:
   - tipo: contexto

@@ -41,12 +41,12 @@ lecturas:
   - tipo: historiografía
     autor: "Erwin Iserloh"
     obra: "La tesis de la leyenda, contada por la prensa de la época"
-    ref: "Time"
+    ref: "Time, 3 de agosto de 1962"
     tesis: >-
       Lutero solo envió las tesis por carta a sus superiores; la primera
       mención de la puerta es póstuma.
     url: https://time.com/archive/6831475/religion-luther-the-church-door
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1455-biblia-gutenberg

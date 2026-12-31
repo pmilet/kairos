@@ -16,10 +16,10 @@ porQueEsFecha: >-
   miran a África: los fatimíes, chiíes, se habían proclamado califas en
   909 y apoyaban a sus rebeldes. Maribel Fierro ha seguido en su
   política religiosa la represión de los partidarios de aquella
-  doctrina. Adailson José Rui suma la debilidad de Bagdad, donde reinaba
-  un califa puesto en el trono de niño. La carta presenta el título como
-  una deuda por fin cobrada. Duró un siglo: en 1031 ya no lo quería
-  nadie.
+  doctrina. Janina Safran y Adailson José Rui suman la debilidad de
+  Bagdad, donde reinaba un califa puesto en el trono de niño. La carta
+  presenta el título como una deuda por fin cobrada. Duró un siglo: en
+  1031 ya no lo quería nadie.
 lecturas:
   - tipo: fuente
     autor: "Abderramán III"
@@ -47,6 +47,16 @@ lecturas:
       La amenaza fatimí, el descrédito de los abasíes y el fin de las
       rebeliones explican la fecha.
     url: https://revistas.ufg.br/historia/article/download/63334/35425
+    acceso: directo
+  - tipo: historiografía
+    autor: "Janina Safran"
+    obra: "The Command of the Faithful in al-Andalus"
+    ref: "International Journal of Middle East Studies, 1998"
+    tesis: >-
+      El desafío fatimí empujó a reclamar el título. La legitimidad se
+      construyó después, con victorias como la de Bobastro, la ortodoxia
+      malikí y la memoria de los omeyas.
+    url: https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/command-of-the-faithful-in-alandalus-a-study-in-the-articulation-of-caliphal-legitimacy/FB088A7AE8F9B3F978F0FF543D9D216A
     acceso: directo
 relaciones:
   - tipo: causa

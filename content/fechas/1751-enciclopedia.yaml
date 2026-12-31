@@ -17,8 +17,10 @@ porQueEsFecha: >-
   del artesano al lado de la filosofía. Robert Darnton la miró desde la
   contabilidad. Era también un negocio enorme, con piratas, sobornos y
   ediciones baratas, y fueron estas, y no los tomos de lujo, las que la
-  extendieron: unos 25.000 ejemplares antes de 1789. Quiénes la
-  compraban importa tanto como quiénes la escribían.
+  extendieron: unos 25.000 ejemplares antes de 1789. Los suscriptores
+  que estudió eran sobre todo abogados y funcionarios de viejas ciudades
+  administrativas, no comerciantes de los puertos. Y cada edición
+  cambiaba un poco el mensaje.
 lecturas:
   - tipo: fuente
     autor: "Jean le Rond d'Alembert"
@@ -33,11 +35,12 @@ lecturas:
   - tipo: historiografía
     autor: "Robert Darnton"
     obra: "The Business of Enlightenment. A Publishing History of the Encyclopédie"
-    ref: "Harvard University Press, 1979"
+    ref: "Harvard University Press, 1979; reseña de J. M. Roberts"
     tesis: >-
       La Ilustración como negocio editorial: más de la mitad de los
-      ejemplares eran de formato pequeño y barato.
-    url: https://www.degruyterbrill.com/document/doi/10.4159/9780674030183/html
+      ejemplares eran de formato pequeño y barato, y cada edición
+      alteraba el texto por motivos comerciales o de prudencia.
+    url: https://www.nybooks.com/articles/1980/02/07/enlightenment-on-the-market/
     acceso: indirecto
 relaciones:
   - tipo: causa
