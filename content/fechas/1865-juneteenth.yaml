@@ -1,0 +1,50 @@
+id: 1865-juneteenth
+titulo: La Orden General n.º 3 en Galveston
+rotulo: Juneteenth
+fecha: { año: 1865, mes: 6, dia: 19, precision: dia }
+lugar: { nombre: "Galveston, Texas", lat: 29.3, lon: -94.8 }
+region: América del Norte
+quePaso: >-
+  El general de la Unión Gordon Granger llega a Galveston con más de dos
+  mil soldados y dicta una orden que informa a los texanos de que todos
+  los esclavos son libres. Han pasado dos años y medio desde la
+  Proclamación de Emancipación. Un año después, los libertos de Galveston
+  organizan la primera celebración.
+porQueEsFecha: >-
+  No es la fecha de una ley, sino la de una noticia que llega con un
+  ejército. Y la eligieron los propios libertos: la celebran en Texas
+  desde 1866 y es la conmemoración más antigua que se conoce del fin de
+  la esclavitud en Estados Unidos. Fue fiesta de los texanos negros mucho
+  antes de ser fiesta federal, en 2021. La orden dice más de lo que la
+  fiesta recuerda: proclama la igualdad de derechos y, a renglón seguido,
+  aconseja a los libertos quedarse donde están y trabajar por un salario.
+  Gordon-Reed pide que sea también un día de reflexión, no solo de
+  fiesta. El manuscrito original no se localizó en los Archivos
+  Nacionales hasta 2020.
+lecturas:
+  - tipo: fuente
+    autor: Gordon Granger
+    obra: General Order No. 3
+    ref: "Cuartel general del Distrito de Texas, Galveston, 19 de junio de 1865; firmada por el mayor F. W. Emery"
+    tesis: >-
+      Todos los esclavos son libres y tienen los mismos derechos que sus
+      antiguos amos; la relación entre ambos pasa a ser la de patrón y
+      asalariado. A los libertos se les aconseja no moverse y trabajar,
+      y se les avisa de que no se mantendrá a quien esté ocioso.
+    url: https://www.docsteach.org/documents/document/juneteenth-order
+  - tipo: historiografía
+    autor: Annette Gordon-Reed
+    obra: On Juneteenth
+    ref: "2021; presentado en los Archivos Nacionales el 2 de junio de 2021"
+    tesis: >-
+      Para los texanos negros era algo parecido al Cuatro de Julio. Debe
+      servir también para pensar en la esclavitud y en la discriminación,
+      no solo para celebrar.
+    url: https://www.archives.gov/news/articles/gordon-reed-discusses-juneteenth
+relaciones:
+  - tipo: contexto
+    id: 1861-siervos
+    nota: Rusia había emancipado a sus siervos cuatro años antes.
+  - tipo: contrapunto
+    id: 1888-lei-aurea
+    nota: Brasil tardará veintitrés años más.
