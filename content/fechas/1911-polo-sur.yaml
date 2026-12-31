@@ -39,9 +39,9 @@ lecturas:
     obra: "The Last Great Quest: Captain Scott’s Antarctic Sacrifice"
     ref: "Oxford University Press, 2003; reseña en Times Higher Education"
     tesis: >-
-      El mensaje que Scott dejó al público dio pie a la imagen heroica.
-      Hubo celebración imperial, pero también desacuerdos sobre cómo
-      recordarlo y dudas sobre la ciencia y la vida modernas.
+      El mensaje que Scott dejó al público dio pie a la imagen heroica,
+      pero nunca hubo un solo mito. Se le celebró como héroe del Imperio
+      y a la vez se discutió con dureza cómo y dónde recordarlo.
     url: https://www.timeshighereducation.com/node/84610
     acceso: indirecto
   - tipo: historiografía
@@ -49,8 +49,10 @@ lecturas:
     obra: "Scott and Amundsen"
     ref: "Hodder & Stoughton, 1979; reseña de Chauncey Loomis en London Review of Books"
     tesis: >-
-      La diferencia fue la preparación. La leyenda de Scott oculta sus
-      errores.
+      La diferencia fue la preparación: Amundsen lo planeaba todo y
+      Scott improvisaba. El reseñista da por bueno el análisis de los
+      errores, pero ve el libro sesgado: hace de Scott una caricatura y
+      resta peso al azar.
     url: https://www.lrb.co.uk/v01/n04/chauncey-loomis/great-scott-debunked
     acceso: indirecto
 relaciones:
