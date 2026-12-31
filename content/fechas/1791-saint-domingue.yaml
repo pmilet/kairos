@@ -17,9 +17,9 @@ porQueEsFecha: >-
   juramento. Lo que se sabe viene de testimonios tardíos y de un colono
   hostil, y no coinciden ni en el lugar. David Geggus defiende que la
   ceremonia existió, aunque distinta de la reunión donde se decidió
-  todo; otros han dudado de ella. La enciclopedia EHNE pone el acento en
-  otra parte: el fuego prendió porque los amos estaban divididos, y los
-  jefes negociaban en nombre del rey.
+  todo; Léon-François Hoffmann la tuvo por un mito. La enciclopedia EHNE
+  pone el acento en otra parte: el fuego prendió porque los amos estaban
+  divididos, y los jefes negociaban en nombre del rey.
 lecturas:
   - tipo: fuente
     autor: "Antoine Dalmas"
@@ -31,13 +31,13 @@ lecturas:
     url: https://sites.miamioh.edu/empire/files/2026/01/1791-Early-accounts-of-the-Bois-Caiman-ceremony.pdf
     acceso: directo
   - tipo: historiografía
-    autor: "Duke University"
-    obra: "Debates about Bois Caïman"
-    ref: "The Black Atlantic"
+    autor: "David Geggus"
+    obra: "Contribución al coloquio de Puerto Príncipe sobre Bois Caïman (1997)"
+    ref: "Reseñado en Annales historiques de la Révolution française"
     tesis: >-
-      Resume la discusión: Geggus separa la asamblea del 14 de agosto de
-      la ceremonia del 21 y defiende que esta ocurrió.
-    url: https://sites.duke.edu/blackatlantic/sample-page/storytelling-and-representation-of-bois-caiman/genealogy-of-bois-caiman-textual-sources/debates-about-bois-caiman
+      Separa historia y mito: los jefes del futuro levantamiento se
+      reunieron el 14 de agosto, y este estalló el 22.
+    url: https://journals.openedition.org/ahrf/4832
     acceso: indirecto
   - tipo: historiografía
     autor: "Encyclopédie d'histoire numérique de l'Europe"

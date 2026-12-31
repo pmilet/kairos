@@ -38,11 +38,12 @@ lecturas:
     url: https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/FlagPost/2018/January/Australia_Day_Indigenous_reactions
     acceso: indirecto
   - tipo: historiografía
-    autor: "History Trust of South Australia"
-    obra: "Australia Day: a history"
+    autor: "The Conversation"
+    obra: "Australia Day, Invasion Day, Survival Day: a long history of celebration and contestation"
     tesis: >-
-      La fiesta tuvo otras fechas y otros nombres antes de ser nacional.
-    url: https://www.history.sa.gov.au/australia-day-a-history/
+      La fiesta y su impugnación tienen las dos una larga historia, y el
+      festivo común a todos los estados es muy reciente.
+    url: https://theconversation.com/australia-day-invasion-day-survival-day-a-long-history-of-celebration-and-contestation-70278
     acceso: indirecto
 relaciones:
   - tipo: causa

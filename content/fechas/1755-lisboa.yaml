@@ -41,13 +41,13 @@ lecturas:
     acceso: indirecto
   - tipo: historiografía
     autor: "Ana Cristina Araújo"
-    obra: "Estudio sobre el terremoto, la opinión pública y la propaganda"
-    ref: "e-Journal of Portuguese History, 7"
+    obra: "The Lisbon Earthquake of 1755: Public Distress and Political Propaganda"
+    ref: "e-Journal of Portuguese History, 4 (1), 2006"
     tesis: >-
       Pombal hizo del desastre un acto político y favoreció una lectura
       secular frente a la providencial.
-    url: https://www.brown.edu/Departments/Portuguese_Brazilian_Studies/ejph/html/issue7/html/aaraujo_main.html
-    acceso: directo
+    url: https://estudogeral.uc.pt/handle/10316/13574
+    acceso: indirecto
 relaciones:
   - tipo: contrapunto
     id: 79-vesubio
