@@ -1,0 +1,58 @@
+id: 2001-11-s
+titulo: Atentados del 11 de septiembre
+rotulo: 11-S
+fecha: { año: 2001, mes: 9, dia: 11, precision: dia }
+lugar: { nombre: "World Trade Center, Nueva York", lat: 40.7115, lon: -74.0134 }
+region: América del Norte
+quePaso: >-
+  Diecinueve hombres de Al Qaeda secuestran cuatro aviones. Dos se
+  estrellan contra las Torres Gemelas, que se derrumban, y otro contra
+  el Pentágono; el cuarto cae en Pensilvania. Mueren más de 2600 personas
+  en el World Trade Center, 125 en el Pentágono y 256 en los aviones.
+porQueEsFecha: >-
+  A las pocas horas ya se decía que aquel día lo había cambiado todo, y
+  esa idea justificó después cambios profundos en la política de Estados
+  Unidos. Los historiadores la han discutido desde el principio. Dudziak
+  reunió en 2003 a quienes sostenían que no todo cambió y que afirmarlo
+  erosionó la legitimidad democrática; casi todo lo que vino después, de
+  Irak al poder del ejecutivo, tenía raíces anteriores. Meyerowitz lo
+  resume veinte años más tarde: no hubo corte limpio. La comisión
+  oficial había dicho algo parecido por otro camino. La amenaza venía de
+  años atrás y lo que falló fue, sobre todo, la imaginación. Es además
+  la fecha que se convirtió en nombre.
+lecturas:
+  - tipo: fuente
+    autor: Comisión Nacional sobre los Ataques Terroristas contra Estados Unidos
+    obra: Declaración pública al presentar el informe
+    ref: "Thomas H. Kean y Lee H. Hamilton, 22 de julio de 2004"
+    tesis: >-
+      El país no estaba preparado ni entendió la magnitud de una amenaza
+      que llevaba tiempo creciendo. Fallaron la política, la gestión y
+      los medios, y sobre todo la imaginación.
+    url: https://www.9-11commission.gov/report/911Report_Statement.pdf
+  - tipo: historiografía
+    autor: Mary L. Dudziak (ed.)
+    obra: "September 11 in History: A Watershed Moment?"
+    ref: "Duke University Press, 2003"
+    tesis: >-
+      No todo cambió el 11 de septiembre. Lo que sí hizo daño fue
+      afirmar que había cambiado, porque sirvió para justificar medidas
+      que debilitaron la legitimidad democrática.
+    url: https://dukeupress.edu/september-11-in-history
+  - tipo: historiografía
+    autor: Joanne Meyerowitz
+    obra: No clean break
+    ref: "Yale News, 9 de septiembre de 2021"
+    tesis: >-
+      Los historiadores buscaron enseguida precedentes y advirtieron
+      contra guerras largas. El hilo común es que el 11 de septiembre no
+      partió la historia en dos.
+    url: https://news.yale.edu/2021/09/09/no-clean-break
+relaciones:
+  - tipo: consecuencia
+    id: 2003-invasion-irak
+  - tipo: contrapunto
+    id: 1973-chile
+    nota: En Chile, «11 de septiembre» ya era una fecha.
+  - tipo: contexto
+    id: 1996-talibanes-kabul
