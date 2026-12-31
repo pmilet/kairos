@@ -1,0 +1,57 @@
+id: 1857-rebelion-india
+titulo: Motín de los cipayos en Meerut
+rotulo: Rebelión de 1857
+fecha: { año: 1857, mes: 5, dia: 10, precision: dia }
+lugar: { nombre: "Meerut, al noreste de Delhi", lat: 28.98, lon: 77.71 }
+region: Asia del Sur
+quePaso: >-
+  Los cipayos del ejército de la Compañía en Meerut se amotinan y marchan
+  esa noche hacia Delhi. Al día siguiente acuden al emperador mogol
+  Bahadur Shah Zafar. La rebelión se extiende por el norte de la India y
+  no se da por terminada hasta 1859.
+porQueEsFecha: >-
+  Aquí la disputa es el nombre. Para los británicos fue el motín de los
+  cipayos. En 1909 Savarkar, respondiendo a las celebraciones británicas
+  del cincuentenario, la llamó guerra de independencia; Nehru insistió
+  luego en «primera guerra de independencia» y el gobierno adoptó el
+  término. Majumdar replicó que no fue ni nacional, ni guerra, ni de
+  independencia. La
+  proclama de Azamgarh, una de las pocas voces rebeldes que se conservan,
+  no pide una nación: llama a hindúes y musulmanes a restaurar el gobierno
+  del emperador.
+lecturas:
+  - tipo: fuente
+    autor: Atribuida a Firoz Shah, nieto de Bahadur Shah Zafar
+    obra: Proclama de Azamgarh
+    ref: "25 de agosto de 1857; Delhi Gazette, 29 de septiembre de 1857"
+    tesis: >-
+      Hindúes y musulmanes están siendo arruinados por los ingleses. Se
+      dirige uno por uno a terratenientes, comerciantes, funcionarios,
+      artesanos y letrados, y les promete el gobierno del emperador.
+    url: https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch18_6.html
+  - tipo: historiografía
+    autor: Vinayak Damodar Savarkar
+    obra: The Indian War of Independence of 1857
+    ref: "Londres, 1909"
+    tesis: >-
+      No fue un motín sino una guerra de independencia preparada. Meerut
+      se adelantó a la fecha acordada, y ese adelanto favoreció a los
+      ingleses.
+    url: https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6260651_000/pages/ldpd_6260651_000_00000116.html
+  - tipo: historiografía
+    autor: R. C. Majumdar
+    obra: The Sepoy Mutiny and the Revolt of 1857
+    ref: "1957; citado en The Tribune, 10 de mayo de 2007"
+    tesis: >-
+      La revuelta de 1857 no fue nacional, ni fue una guerra, ni fue de
+      independencia.
+    url: https://www.tribuneindia.com/2007/20070510/1857/main1.htm
+relaciones:
+  - tipo: causa
+    id: 1757-plassey
+    nota: Un siglo de dominio de la Compañía desde Plassey.
+  - tipo: consecuencia
+    id: 1885-congreso-indio
+  - tipo: consecuencia
+    id: 1947-particion-india
+    nota: El nacionalismo del siglo XX la reclamó como su primer capítulo.

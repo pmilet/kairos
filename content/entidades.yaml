@@ -179,3 +179,10 @@
 # Estados nacidos en el siglo XIX.
 - { nombre: "República del Perú", desde: 1821, mapa: ["Peru"] }
 - { nombre: "Reino de Bélgica", desde: 1830, mapa: ["Belgium"] }
+# Francia entre 1815 y 1958. Queda sin entidad el periodo 1940–1946.
+- { nombre: "Francia de la Restauración", desde: 1815, hasta: 1830, mapa: ["France"] }
+- { nombre: "Monarquía de Julio", desde: 1830, hasta: 1848, mapa: ["France"] }
+- { nombre: "Segunda República francesa", desde: 1848, hasta: 1852, mapa: ["France"] }
+- { nombre: "Segundo Imperio francés", desde: 1852, hasta: 1870, mapa: ["France"] }
+- { nombre: "Tercera República francesa", desde: 1870, hasta: 1940, mapa: ["France"] }
+- { nombre: "Cuarta República francesa", desde: 1946, hasta: 1958, mapa: ["France"] }
