@@ -1,0 +1,67 @@
+id: 1929-crac
+titulo: Crac de Wall Street
+rotulo: Crac del 29
+fecha: { año: 1929, mes: 10, dia: 24, precision: dia }
+notaFecha: >-
+  Es el Jueves Negro, el primer día de pánico. Las mayores caídas fueron
+  el lunes 28 y el martes 29.
+lugar: { nombre: "Wall Street, Nueva York", lat: 40.707, lon: -74.011 }
+region: América del Norte
+quePaso: >-
+  Tras años de subida, la Bolsa de Nueva York se llena de órdenes de
+  venta. Ese jueves un grupo de banqueros compra acciones y frena la
+  caída, pero el lunes 28 el índice Dow Jones pierde casi un 13 % y el
+  martes 29 casi un 12 %. A mediados de noviembre ha perdido cerca de la
+  mitad de su valor.
+porQueEsFecha: >-
+  Es la fecha con la que empieza la Gran Depresión en casi cualquier
+  relato, y ahí está el problema. Sylla lo considera un mito: en abril
+  de 1930 la Bolsa había vuelto cerca del nivel anterior, y lo que
+  convirtió una recesión en depresión fueron las quiebras bancarias que
+  empezaron ese año. Friedman y Schwartz habían llevado ya la atención
+  de la Bolsa a la moneda y a la actuación de la Reserva Federal.
+  Eichengreen la lleva fuera de Estados Unidos: el patrón oro obligó a
+  otros países a subir los tipos y extendió la contracción. El crac
+  tampoco fue inocuo, porque el miedo frenó las compras a crédito y las
+  empresas despidieron. La fecha perdura porque una crisis larga y
+  abstracta necesita un día.
+lecturas:
+  - tipo: fuente
+    autor: Irving Fisher
+    obra: Declaración sobre las cotizaciones
+    ref: "Octubre de 1929; citada por Federal Reserve History"
+    tesis: >-
+      Las acciones han alcanzado lo que parece una meseta alta y
+      permanente.
+    url: https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+  - tipo: historiografía
+    autor: Milton Friedman y Anna J. Schwartz
+    obra: A Monetary History of the United States, 1867–1960
+    ref: "Princeton University Press, 1963; en Coolidge Foundation"
+    tesis: >-
+      El hundimiento de 1929 a 1933 fue obra de un mecanismo monetario
+      que falló.
+    url: https://coolidgefoundation.org/resources/significant-papers-3/
+  - tipo: historiografía
+    autor: Barry Eichengreen
+    obra: "Golden Fetters: The Gold Standard and the Great Depression"
+    ref: "1992; citado por Federal Reserve History"
+    tesis: >-
+      El patrón oro transmitió la restricción monetaria estadounidense
+      al resto del mundo.
+    url: https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+  - tipo: historiografía
+    autor: Richard Sylla
+    obra: "What Caused the Stock Market Crash of 1929—And What We Still Get Wrong About It"
+    ref: "Entrevista en Time, 2019"
+    tesis: >-
+      El crac no causó la Depresión. Esta empieza con las quiebras
+      bancarias de 1930.
+    url: https://time.com/5707876/1929-wall-street-crash/
+relaciones:
+  - tipo: consecuencia
+    id: 1933-hitler
+    nota: La Depresión como contexto del ascenso nazi.
+  - tipo: contexto
+    id: 2008-lehman
+    nota: La comparación obligada en 2008.

@@ -1,0 +1,73 @@
+id: 1936-golpe-julio
+titulo: "Golpe del 18 de julio: empieza la guerra civil española"
+rotulo: 18 de julio
+fecha: { año: 1936, mes: 7, dia: 18, precision: dia }
+notaFecha: >-
+  La sublevación empieza en Melilla la tarde del 17, adelantada al ser
+  descubierta. El 18 se extiende a la Península.
+lugar: { nombre: Melilla, lat: 35.29, lon: -2.94 }
+region: Iberia
+quePaso: >-
+  Parte del ejército, con el general Mola como director de la conjura,
+  se subleva contra el Gobierno de la República. Empieza en Marruecos,
+  adonde vuela Franco desde Canarias para ponerse al frente de las
+  tropas de África. En Madrid, Barcelona o Valencia la rebelión fracasa,
+  frenada por fuerzas de seguridad leales y por militantes de partidos y
+  sindicatos. El golpe no triunfa ni es derrotado, y se convierte en una
+  guerra de casi tres años.
+porQueEsFecha: >-
+  Lo que la dictadura conmemoró durante décadas como un alzamiento
+  victorioso fue un golpe fallido: de ese fracaso a medias nace la
+  guerra. La disputa es sobre el origen. Viñas lo busca en una
+  conspiración monárquica que arranca en 1931 y se apoya en la Italia
+  fascista: el 1 de julio, antes del asesinato de Calvo Sotelo, uno de
+  los conjurados firmó en Roma la compra de aviones de combate. Payne lo
+  busca en la erosión de la democracia entre diciembre de 1935 y julio
+  de 1936, y sostiene que la guerra fue evitable casi hasta el final. No
+  es solo un matiz de cronología: según dónde se empiece a contar,
+  cambia el peso que se da a los conspiradores y a la crisis de la
+  República. Franco, que dio nombre al régimen, se sumó tarde a la
+  conjura y con un papel limitado.
+lecturas:
+  - tipo: fuente
+    autor: Pedro Sainz Rodríguez y una empresa italiana
+    obra: Contratos de compra de aviones y material de guerra
+    ref: "Roma, 1 de julio de 1936; publicados por Ángel Viñas en 2013"
+    tesis: >-
+      Más de cuarenta aviones, con bombas, combustible y ametralladoras,
+      por unos 39 millones de liras.
+    url: https://www.publico.es/politica/julio-1936-mussolini-vende-armas.html
+  - tipo: historiografía
+    autor: Ángel Viñas
+    obra: ¿Quién quiso la guerra civil? Historia de una conspiración
+    ref: "Crítica, 2019; reseña de J. L. de la Granja en Historia Contemporánea, 66"
+    tesis: >-
+      Los monárquicos alfonsinos conspiraron desde 1931, financiaron a
+      militares y buscaron el apoyo de Mussolini, aun a riesgo de
+      provocar una guerra. Franco no fue el cabecilla.
+    url: https://ojs.ehu.eus/index.php/HC/article/download/22553/20310
+  - tipo: historiografía
+    autor: Stanley G. Payne
+    obra: "El camino al 18 de julio: la erosión de la democracia en España"
+    ref: "Espasa, 2016"
+    tesis: >-
+      La democracia se fue deteriorando entre diciembre de 1935 y julio
+      de 1936. La guerra no fue inevitable hasta casi el último momento.
+    url: https://www.goodreads.com/book/show/29589794
+  - tipo: historiografía
+    autor: Julián Casanova
+    obra: "The summer of 1936"
+    ref: "Capítulo de libro, Routledge"
+    tesis: >-
+      Donde la rebelión fue aplastada, lo decisivo fue la alianza entre
+      fuerzas de seguridad leales y militantes de partidos y sindicatos.
+    url: https://www.taylorfrancis.com/chapters/mono/10.4324/9780203022801-10/summer-1936-juli%C3%A1n-casanova
+relaciones:
+  - tipo: contexto
+    id: 1931-republica-espanola
+  - tipo: contexto
+    id: 1935-etiopia
+    nota: Mussolini venía de conquistar Etiopía.
+  - tipo: consecuencia
+    id: 1975-franco
+    nota: La dictadura que sale de la guerra dura hasta su muerte.
