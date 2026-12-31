@@ -9,13 +9,25 @@ quePaso: >-
   Napoleón al sur de Bruselas. Napoleón abdica por segunda vez y es
   desterrado a Santa Elena. Termina casi un cuarto de siglo de guerra.
 porQueEsFecha: >-
-  Una sola batalla y varias memorias. En Gran Bretaña se celebró desde el
-  primer día como victoria británica, y la parte de holandeses, belgas,
-  hannoverianos y prusianos quedó en la sombra. En Francia se recordó como
-  derrota gloriosa, con la última resistencia de la Guardia; para los
-  holandeses fue un triunfo dinástico. Ni siquiera el nombre es común:
-  Berlín tuvo su plaza de la Belle-Alliance.
+  Una sola batalla y varias memorias. En Gran Bretaña se celebró desde
+  el primer día como victoria británica, y la parte de holandeses,
+  belgas, hannoverianos y prusianos quedó en la sombra, aunque el propio
+  Wellington había reconocido la ayuda prusiana en su parte del día
+  siguiente. En Francia se recordó como derrota gloriosa, con la última
+  resistencia de la Guardia; para los holandeses fue un triunfo
+  dinástico. Ni siquiera el nombre es común: Berlín tuvo su plaza de la
+  Belle-Alliance.
 lecturas:
+  - tipo: fuente
+    autor: "Duque de Wellington"
+    obra: "Parte de la batalla a lord Bathurst"
+    ref: "Waterloo, 19 de junio de 1815"
+    tesis: >-
+      Atribuye el buen resultado a la ayuda cordial y oportuna de
+      Blücher y los prusianos, y llama decisivo al ataque de Bülow por
+      el flanco.
+    url: https://en.wikisource.org/wiki/A_Sketch_of_the_Battle_of_Waterloo/Despatch_from_field-marshal_the_duke_of_Wellington_to_earl_Bathurst
+    acceso: directo
   - tipo: fuente
     autor: Lord Castlereagh
     obra: Intervención en el Parlamento británico

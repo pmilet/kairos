@@ -23,6 +23,17 @@ porQueEsFecha: >-
   americano acabó confirmando el papel del dólar.
 lecturas:
   - tipo: fuente
+    autor: "Ben Bernanke"
+    obra: "Causas de la reciente crisis financiera y económica"
+    ref: "Declaración ante la Comisión de Investigación de la Crisis Financiera, 2 de septiembre de 2010"
+    tesis: >-
+      La quiebra ordinaria no sirve para una empresa tan grande y
+      conectada: la de Lehman agravó mucho la crisis. Nadie tenía
+      entonces autoridad legal para liquidar de forma ordenada una
+      entidad que no fuera un banco.
+    url: https://www.federalreserve.gov/newsevents/testimony/bernanke20100902a.htm
+    acceso: directo
+  - tipo: fuente
     autor: Ben Bernanke
     obra: Declaraciones sobre la quiebra de Lehman
     ref: "2010; citadas por Laurence Ball"

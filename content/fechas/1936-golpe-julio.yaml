@@ -30,6 +30,17 @@ porQueEsFecha: >-
   conjura y con un papel limitado.
 lecturas:
   - tipo: fuente
+    autor: "Francisco Franco"
+    obra: "Alocución radiada"
+    ref: "Fechada en Santa Cruz de Tenerife el 18 de julio de 1936"
+    tesis: >-
+      Justifica la sublevación por la anarquía y la injerencia
+      soviética, y dice defender una Constitución vulnerada. Promete
+      libertad, igualdad y fraternidad. No habla de la monarquía ni de
+      la religión.
+    url: https://es.wikisource.org/wiki/Alocución_radiada_del_general_Franco_el_17_de_julio_de_1936
+    acceso: directo
+  - tipo: fuente
     autor: Pedro Sainz Rodríguez y una empresa italiana
     obra: Contratos de compra de aviones y material de guerra
     ref: "Roma, 1 de julio de 1936; publicados por Ángel Viñas en 2013"

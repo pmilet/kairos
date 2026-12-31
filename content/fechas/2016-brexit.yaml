@@ -27,8 +27,8 @@ lecturas:
     ref: "23 de junio de 2016"
     tesis: >-
       Gana la salida con algo menos del 52 % de los votos.
-    url: https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum
-    acceso: indirecto
+    url: https://commonslibrary.parliament.uk/research-briefings/cbp-7639/
+    acceso: directo
   - tipo: historiografía
     autor: Matthew Goodwin y Oliver Heath
     obra: "The 2016 Referendum, Brexit and the Left Behind: An Aggregate-level Analysis of the Result"

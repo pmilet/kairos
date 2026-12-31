@@ -1,0 +1,33 @@
+name: Enlaces
+
+# Avisa de enlaces rotos sin bloquear nada: que caiga una web ajena no es motivo
+# para no publicar. Se ejecuta en las ramas que tocan contenido, o a mano.
+on:
+  push:
+    branches-ignore: [main]
+    paths: ['content/**', 'scripts/comprobar-enlaces.ts', '.github/workflows/enlaces.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: enlaces-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Comprobar enlaces
+        run: npm run enlaces
