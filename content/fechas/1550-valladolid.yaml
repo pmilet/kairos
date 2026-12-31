@@ -45,8 +45,8 @@ lecturas:
     tesis: >-
       Sepúlveda no escuchó a Las Casas, y el impreso de 1552 añade y
       quita pasajes respecto a los manuscritos.
-    url: https://www.clarehall.cam.ac.uk/wp-content/uploads/2023/10/chapter-5.pdf
-    acceso: directo
+    url: https://doi.org/10.1093/oso/9780198863823.003.0005
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1492-guanahani
