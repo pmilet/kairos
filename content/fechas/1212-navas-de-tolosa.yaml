@@ -1,0 +1,58 @@
+id: 1212-navas-de-tolosa
+titulo: "Batalla de las Navas de Tolosa"
+rotulo: "Navas de Tolosa"
+fecha: { año: 1212, mes: 7, dia: 16, precision: dia }
+lugar: { nombre: "Santa Elena, Sierra Morena", lat: 38.343, lon: -3.55 }
+region: Iberia
+quePaso: >-
+  Alfonso VIII de Castilla, con los reyes de Aragón y de Navarra y con
+  indulgencia de cruzada, cruza Sierra Morena por un paso sin vigilar y
+  ataca el campamento del califa almohade al-Násir. La mayoría de los
+  cruzados de fuera se había vuelto ya a casa. Los almohades huyen. Los
+  vencedores toman Baeza y Úbeda, enferman y se retiran.
+porQueEsFecha: >-
+  La batalla que abrió Andalucía, según los manuales. Francisco García
+  Fitz, que le ha dedicado media vida, lo llama tópico: la campaña se
+  acabó en un mes, los almohades siguieron en pie y la inercia venía de
+  antes. Lo raro, dice, es otra cosa, que dos reyes buscaran una batalla
+  campal, algo que en la Edad Media se evitaba. Su reseñador Juan Manuel
+  Carmona lo ve demasiado tajante, porque el paso de Sierra Morena fue
+  la llave del Guadalquivir. Córdoba cayó en 1236 y Sevilla en 1248.
+lecturas:
+  - tipo: fuente
+    autor: "Alfonso VIII y Abd al-Wáhid al-Marrakushi"
+    obra: "Carta a Inocencio III y relato de al-Muyib"
+    ref: "1212 y 1224"
+    tesis: >-
+      El rey cuenta un triunfo de Dios; el cronista magrebí, unas tropas
+      mal pagadas que no quisieron pelear.
+    url: https://deremilitari.org/?p=2327
+    acceso: directo
+  - tipo: historiografía
+    autor: "Francisco García Fitz"
+    obra: "Las Navas de Tolosa. La batalla del castigo"
+    ref: "Desperta Ferro, 2024; reseña de Juan Manuel Carmona Pérez"
+    tesis: >-
+      No fue decisiva: los almohades no quedaron destruidos y el
+      desenlace habría sido parecido.
+    url: https://revistas.usal.es/uno/index.php/Studia_H_Historia_Medieval/article/download/31906/29776/123098
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Martín Alvira Cabrer"
+    obra: "Las Navas de Tolosa: The Beginning of the End of the Reconquista?"
+    ref: "Journal of Medieval Iberian Studies, 4 (1), 2012"
+    tesis: >-
+      Los cristianos del siglo XIII ya fueron cambiando su lectura de la
+      batalla a medida que veían las consecuencias.
+    url: https://docta.ucm.es/entities/publication/f5038c49-7d0b-4d87-8ff0-df018abcf5ee
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1130-almohades
+  - tipo: contexto
+    id: 1209-albigenses
+    nota: "Pedro II de Aragón morirá al año siguiente, en el otro bando de esa cruzada."
+  - tipo: consecuencia
+    id: 1248-sevilla
+  - tipo: consecuencia
+    id: 1492-granada

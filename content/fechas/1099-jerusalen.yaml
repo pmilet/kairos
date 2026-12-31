@@ -1,0 +1,60 @@
+id: 1099-jerusalen
+titulo: "Los cruzados toman Jerusalén"
+rotulo: "Jerusalén, 1099"
+fecha: { año: 1099, mes: 7, dia: 15, precision: dia }
+lugar: { nombre: "Jerusalén", lat: 31.778, lon: 35.235 }
+region: Islam
+quePaso: >-
+  Tres años después de salir de Europa, lo que queda de la primera
+  cruzada asalta Jerusalén, que los fatimíes de Egipto acababan de
+  recuperar de los turcos. Los vencedores matan a musulmanes y judíos
+  por las calles y en los lugares sagrados. Después fundan un reino que
+  conservará la ciudad 88 años.
+porQueEsFecha: >-
+  Que hubo matanza no lo discute casi nadie. De qué tamaño, sí. Kedar
+  siguió el relato en la historiografía occidental y concluyó que fue
+  mayor que en otras ciudades. Hirschler hizo lo mismo con la árabe: los
+  autores sirios y egipcios más cercanos hablan poco de ella, y la cifra
+  de 70.000 muertos aparece en Irak décadas después, más símbolo que
+  cuenta. Así se formó una memoria. La conmoción que hoy se da por
+  supuesta en todo el islam tardó un siglo en escribirse.
+lecturas:
+  - tipo: fuente
+    autor: "Anónimo"
+    obra: "Gesta Francorum"
+    ref: "Hacia 1100-1101"
+    tesis: >-
+      Un cruzado cuenta la marcha y la toma de la ciudad como obra de
+      Dios.
+    url: https://sourcebooks.web.fordham.edu/source/gesta-cde.asp
+    acceso: directo
+  - tipo: historiografía
+    autor: "Konrad Hirschler"
+    obra: "The Jerusalem Conquest of 492/1099 in the Medieval Arabic Historiography of the Crusades"
+    ref: "Crusades, 13, 2014"
+    tesis: >-
+      Las primeras fuentes sirias y egipcias no describen una matanza
+      excepcional; el relato de los 70.000 muertos es iraquí y
+      posterior.
+    url: https://soas-repository.worktribe.com/OutputFile/347926
+    acceso: directo
+  - tipo: historiografía
+    autor: "Benjamin Z. Kedar"
+    obra: "The Jerusalem Massacre of July 1099 in the Western Historiography of the Crusades"
+    ref: "Crusades, 3, 2004"
+    tesis: >-
+      La matanza fue bastante mayor que las de otras ciudades tomadas
+      por los cruzados.
+    url: https://cris.huji.ac.il/en/publications/the-jerusalem-massacre-of-july-1099-in-the-western-historiography/
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1071-manzikert
+    nota: "Bizancio pide ayuda a Occidente."
+  - tipo: contexto
+    id: 1085-toledo
+  - tipo: consecuencia
+    id: 1187-hattin
+  - tipo: consecuencia
+    id: 1204-saqueo-constantinopla
+    nota: "La cruzada acaba saqueando a cristianos."

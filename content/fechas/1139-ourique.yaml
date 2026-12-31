@@ -1,0 +1,59 @@
+id: 1139-ourique
+titulo: "Batalla de Ourique: Alfonso Enríquez se proclama rey de Portugal"
+rotulo: "Ourique"
+fecha: { año: 1139, mes: 7, dia: 25, precision: dia }
+lugar: { nombre: "Ourique (lugar discutido)", lat: 37.65, lon: -8.22 }
+region: Iberia
+quePaso: >-
+  Alfonso Enríquez, conde de Portugal, derrota a una fuerza almorávide
+  en algún lugar del sur que nadie ha podido fijar con seguridad. Más o
+  menos entonces empieza a titularse rey. Su primo Alfonso VII de León
+  lo acepta en 1143, y el papa, en 1179.
+porQueEsFecha: >-
+  De una victoria mal documentada salió el origen sagrado de un país. Al
+  principio se contó como un hecho de armas; en el siglo XV aparece
+  Cristo, que promete el reino la víspera, y Camões lo pone en verso. En
+  1846 Alexandre Herculano escribió la historia de Portugal sin el
+  milagro. Lo que siguió, once años de sermones, folletos e insultos, es
+  un episodio en sí mismo, y Ana Isabel Buescu lo estudió como tal. La
+  batalla importa menos que la necesidad de tenerla.
+lecturas:
+  - tipo: fuente
+    autor: "Luís de Camões"
+    obra: "Os Lusíadas, canto III"
+    ref: "1572"
+    tesis: >-
+      Cristo se aparece a Alfonso antes de la batalla, y de ahí salen el
+      rey y su escudo.
+    url: https://www.gutenberg.org/ebooks/3333
+    acceso: directo
+  - tipo: historiografía
+    autor: "Ana Isabel Buescu"
+    obra: "O Milagre de Ourique e a História de Portugal de Alexandre Herculano. Uma polémica oitocentista"
+    ref: "Universidade Nova de Lisboa, 1985"
+    tesis: >-
+      La polémica de 1846 a 1857 enfrentó dos maneras de entender la
+      historia y la nación, con Herculano casi solo.
+    url: https://run.unl.pt/bitstream/10362/119251/1/2700.pdf
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Infopédia"
+    obra: "Batalha de Ourique"
+    ref: "Porto Editora"
+    tesis: >-
+      La aparición de Cristo se añade tres siglos después, y el ejército
+      enemigo sería menor de lo que se decía.
+    url: https://www.infopedia.pt/artigos/$batalha-de-ourique
+    acceso: directo
+relaciones:
+  - tipo: contexto
+    id: 1085-toledo
+  - tipo: contexto
+    id: 1130-almohades
+  - tipo: consecuencia
+    id: 1147-lisboa
+  - tipo: consecuencia
+    id: 1385-aljubarrota
+  - tipo: contrapunto
+    id: 1389-kosovo
+    nota: "Otra batalla que pesa más en la leyenda."
