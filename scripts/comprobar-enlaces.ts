@@ -3,7 +3,8 @@
  *
  * Un enlace está ROTO si el servidor dice que la página no existe (404 o 410) o
  * si el dominio ya no responde. Un 403 o un 429 no prueban nada: muchas
- * editoriales rechazan a cualquier programa. Van aparte, para mirarlos a mano.
+ * editoriales rechazan a cualquier programa. Van aparte, para mirarlos a mano,
+ * junto con los que acaban en la portada de la web en vez de en la página pedida.
  */
 import { appendFileSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -84,6 +85,11 @@ async function comprobarWikipedia(urls: string[]): Promise<Map<string, string>> 
   return fallos;
 }
 
+/** Muchas webs no dan un 404 cuando retiran una página: redirigen a la portada. */
+function acabaEnPortada(pedida: string, final: string): boolean {
+  return new URL(pedida).pathname !== '/' && new URL(final).pathname === '/' && !new URL(final).search;
+}
+
 async function comprobar(url: string, ids: string[]): Promise<Resultado> {
   for (let intento = 1; ; intento++) {
     try {
@@ -93,6 +99,7 @@ async function comprobar(url: string, ids: string[]): Promise<Resultado> {
         signal: AbortSignal.timeout(ESPERA_MS),
       });
       await r.body?.cancel();
+      if (r.ok && acabaEnPortada(url, r.url)) return { url, ids, estado: 'dudoso', detalle: 'lleva a la portada' };
       const estado = r.ok ? 'vivo' : r.status === 404 || r.status === 410 ? 'roto' : 'dudoso';
       return { url, ids, estado, detalle: String(r.status) };
     } catch (e) {

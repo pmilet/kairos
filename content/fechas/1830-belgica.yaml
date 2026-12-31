@@ -10,14 +10,14 @@ quePaso: >-
   disturbios que estallan en Bruselas. La revuelta se extiende y el 4 de
   octubre un gobierno provisional proclama la independencia de Bélgica.
 porQueEsFecha: >-
-  Una revolución que empieza al salir de la ópera es casi demasiado buena
-  como fecha, y por eso ha servido a todos. Para Pirenne, la noche de
-  agosto solo destapó una nación que llevaba siglos formándose. Stengers,
-  sin querer ser un nuevo Pirenne, sostuvo que antes del Estado belga ya
-  había un sentimiento nacional belga. Otros, como Perin, dudan de que
+  Una revolución que empieza al salir de la ópera es casi demasiado
+  buena como fecha, y por eso ha servido a todos. Para Pirenne, la noche
+  de agosto solo destapó una nación que llevaba siglos formándose.
+  Stengers, sin querer ser un nuevo Pirenne, sostuvo que antes del
+  Estado belga ya había un sentimiento nacional belga. Perin niega que
   hubiera nación alguna antes de 1830. Lo que la fecha no dice es que la
-  primera petición de los sublevados fue una separación administrativa, no
-  la independencia, ni que esta dependió de que las potencias la
+  primera petición de los sublevados fue una separación administrativa,
+  no la independencia, ni que esta dependió de que las potencias la
   aceptaran.
 lecturas:
   - tipo: fuente
@@ -43,8 +43,9 @@ lecturas:
     ref: "Histoire du sentiment national en Belgique des origines à 1918, vol. 1, Racine, 2000"
     tesis: >-
       Antes de que existiera una nacionalidad belga ya había un
-      sentimiento nacional belga. No hay que confundir el nacimiento del
-      Estado con el del sentimiento.
+      sentimiento nacional, nacido en época borgoñona y crecido de forma
+      desigual. No hay que confundir el nacimiento del Estado con el del
+      sentimiento.
     url: https://dbnl.org/tekst/_sep001200101_01/_sep001200101_01_0096.php
     acceso: indirecto
   - tipo: historiografía
@@ -52,8 +53,9 @@ lecturas:
     obra: "Y a-t-il une nation belge ?"
     ref: "En Belgitude et crise de l'État belge, Presses de l'Université Saint-Louis"
     tesis: >-
-      Es dudoso que hubiera una nación belga antes de 1830. Esa nación no
-      ha existido siempre ni existirá siempre.
+      No había nación belga antes de 1830: el país fue obra de la
+      diplomacia europea. El espíritu nacional solo se afirmó con la
+      invasión alemana de 1914, y nada garantiza que dure siempre.
     url: https://orbi.uliege.be/bitstream/2268/248357/1/pusl-5559.pdf
     acceso: directo
 relaciones:
