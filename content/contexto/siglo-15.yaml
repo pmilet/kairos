@@ -34,4 +34,3 @@
 - { id: 1502-pragmatica, fecha: { año: 1502, mes: 2, precision: mes }, titulo: "Pragmática de conversión forzosa de los musulmanes de Castilla", region: Iberia, lat: 37.39, lon: -5.98, fuente: "https://en.wikipedia.org/wiki/Forced_conversions_of_Muslims_in_Spain" }
 - { id: 1507-waldseemuller, fecha: { año: 1507, precision: año }, titulo: "El mapa de Waldseemüller usa por primera vez el nombre América", region: Europa, lat: 48.28, lon: 6.95, fuente: "https://en.wikipedia.org/wiki/Waldseemüller_map" }
 - { id: 1513-balboa, fecha: { año: 1513, mes: 9, precision: mes }, titulo: "Balboa cruza el istmo de Panamá y ve el Pacífico", region: Caribe, lat: 8.4, lon: -78.2, fuente: "https://en.wikipedia.org/wiki/Vasco_Núñez_de_Balboa" }
-- { id: 1517-lutero, fecha: { año: 1517, mes: 10, dia: 31, precision: dia }, titulo: "Lutero difunde sus 95 tesis en Wittenberg", region: Europa, lat: 51.87, lon: 12.65, fuente: "https://en.wikipedia.org/wiki/Ninety-five_Theses" }

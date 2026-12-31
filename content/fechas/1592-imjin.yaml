@@ -1,0 +1,61 @@
+id: 1592-imjin
+titulo: "Japón invade Corea: empieza la guerra Imjin"
+rotulo: "Guerra Imjin"
+fecha: { año: 1592, mes: 5, dia: 23, precision: dia }
+lugar: { nombre: "Busan", lat: 35.1, lon: 129.04 }
+region: Corea
+quePaso: >-
+  Toyotomi Hideyoshi, que acaba de unificar Japón, desembarca un
+  ejército enorme en Busan; quiere pasar por Corea para conquistar
+  China. Seúl cae en tres semanas. El almirante Yi Sun-sin corta las
+  rutas por mar, las guerrillas hostigan por tierra y la China de los
+  Ming envía tropas. Tras una tregua y una segunda invasión, los
+  japoneses se retiran en 1598, muerto ya Hideyoshi.
+porQueEsFecha: >-
+  La mayor guerra de su siglo cambia de nombre según quién la cuente. En
+  Corea es la herida que separa dos épocas, con Yi Sun-sin como héroe
+  nacional. En Japón, los historiadores discuten qué pretendía
+  Hideyoshi. En China se pregunta si el auxilio arruinó a los Ming.
+  Kenneth Swope contesta que aquel Estado era más fuerte y su emperador
+  más activo de lo que se dice, y la llama primera gran guerra de Asia
+  oriental. Corea y China la leen además como prólogo de otras
+  invasiones japonesas.
+lecturas:
+  - tipo: fuente
+    autor: "Yi Sun-sin"
+    obra: "Nanjung Ilgi (Diario de guerra)"
+    ref: "1592-1598; ficha de la UNESCO"
+    tesis: >-
+      Diario personal del almirante coreano, con los combates y sus
+      propias impresiones día a día.
+    url: https://media.unesco.org/sites/default/files/webform/mow001/republic_of_korea_nanjung_ilgi.pdf
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Kenneth M. Swope"
+    obra: "A Dragon's Head and a Serpent's Tail"
+    ref: "University of Oklahoma Press, 2009; reseña"
+    tesis: >-
+      Los Ming no estaban agonizando: intervinieron con fuerza y con un
+      emperador implicado.
+    url: https://muse.jhu.edu/journals/china_review_international/v019/19.1.wilson.html
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Joshua Batts y Barend Noordam"
+    obra: "Legacies of the Imjin War (1592-1598) in and beyond East Asia"
+    ref: "Transactions of the Royal Historical Society, 2026"
+    tesis: >-
+      Cada país ha hecho sus preguntas a la guerra: resistencia en
+      Corea, motivos en Japón, decadencia en China.
+    url: https://www.cambridge.org/core/product/7AE8D0DDCD54827E221A7E37F5AC5C3B
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1543-tanegashima
+    nota: "Los arcabuces con los que se unificó Japón."
+  - tipo: contexto
+    id: 1477-onin
+  - tipo: consecuencia
+    id: 1600-sekigahara
+    nota: "La sucesión de Hideyoshi se decide a tiros."
+  - tipo: consecuencia
+    id: 1644-caida-ming
