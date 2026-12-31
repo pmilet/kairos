@@ -1,0 +1,58 @@
+id: 1848-revoluciones
+titulo: Revolución de Febrero en París
+rotulo: Febrero de 1848
+fecha: { año: 1848, mes: 2, dia: 24, precision: dia }
+notaFecha: Los combates van del 22 al 24 de febrero; el 24 abdica el rey.
+lugar: { nombre: París, lat: 48.86, lon: 2.35 }
+region: Europa
+quePaso: >-
+  El gobierno reprime la campaña de banquetes de la oposición y París se
+  levanta. Tras tres días de combates en las calles, Luis Felipe abdica y
+  se proclama la Segunda República. En pocas semanas la revolución alcanza
+  Viena, Berlín y otras capitales.
+porQueEsFecha: >-
+  Es la única revolución que ha sido de verdad europea, dice Clark, y sin
+  embargo no dejó símbolos ni lemas. Cada país la contó después como un
+  episodio de su propia historia: los alemanes, como el fracaso que
+  explicaría su camino aparte. Recordada como derrota, Clark sostiene que
+  dejó victorias duraderas. El 24 de febrero es la chispa de la oleada,
+  pero quien la mira solo desde París se pierde lo que tuvo de
+  continental.
+lecturas:
+  - tipo: fuente
+    autor: Alexis de Tocqueville
+    obra: Souvenirs
+    ref: "Escritos en 1850–1851; recoge su discurso en la Cámara del 27 de enero de 1848"
+    tesis: >-
+      Cuatro semanas antes avisa a los diputados de que las pasiones de
+      los obreros han dejado de ser políticas para hacerse sociales, y de
+      que duermen sobre un volcán.
+    url: https://www.gutenberg.org/ebooks/37892
+  - tipo: historiografía
+    autor: Christopher Clark
+    obra: "Why should we think about the Revolutions of 1848 now?"
+    ref: "London Review of Books, vol. 41, n.º 5, 7 de marzo de 2019; desarrollado en Revolutionary Spring, 2023"
+    tesis: >-
+      Por intensidad y extensión no hay otra revolución comparable en
+      Europa. Se vivió como un hecho europeo y fueron los historiadores
+      de cada nación quienes la repartieron después.
+    url: https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now
+  - tipo: historiografía
+    autor: Edgar Straehle
+    obra: "1848, una revolución europea"
+    ref: "Nueva Sociedad, n.º 312, julio-agosto de 2024"
+    tesis: >-
+      Aunque recorrió el continente de Palermo a Copenhague, 1848 quedó
+      sin emblemas propios y la memoria la ha tratado peor que a otras
+      revoluciones.
+    url: https://nuso.org/articulo/312-1848-una-revolucion-europea/
+relaciones:
+  - tipo: causa
+    id: 1830-julio
+    nota: La monarquía que cae en febrero había nacido de la revolución de 1830.
+  - tipo: contexto
+    id: 1848-guadalupe-hidalgo
+    nota: El mismo mes, al otro lado del Atlántico.
+  - tipo: consecuencia
+    id: 1871-comuna
+    nota: París vuelve a levantarse una generación después.

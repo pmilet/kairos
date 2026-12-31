@@ -1,0 +1,57 @@
+id: 1853-perry
+titulo: Los barcos negros de Perry fondean en Uraga
+rotulo: Barcos negros
+fecha: { año: 1853, mes: 7, dia: 8, precision: dia }
+lugar: { nombre: "Uraga, en la bahía de Edo", lat: 35.24, lon: 139.72 }
+region: Japón
+quePaso: >-
+  El comodoro Matthew Perry entra en la bahía de Edo con cuatro buques de
+  guerra, dos de ellos de vapor. El 14 de julio entrega una carta del
+  presidente Fillmore y se marcha antes de diez días, anunciando que
+  volverá. Regresa a los seis meses con una escuadra mayor, y en 1854 se
+  firma el tratado.
+porQueEsFecha: >-
+  La «apertura de Japón» es el nombre que le puso quien llamaba a la
+  puerta. Perry no era el primero: el rey de Holanda había avisado en
+  1844 y al menos veintisiete barcos estadounidenses habían tocado Japón
+  desde 1790. La carta iba dirigida a un emperador que no gobernaba. Y Toby
+  mostró que el país no estaba tan cerrado: el shogunato llevaba dos
+  siglos haciendo política exterior con sus vecinos. Lo que cambia en
+  Uraga no es que Japón tenga contacto con el mundo, sino que deja de
+  decidir sus términos. En Japón la fecha tiene nombre propio: la llegada
+  de los barcos negros.
+lecturas:
+  - tipo: fuente
+    autor: Millard Fillmore
+    obra: Carta al emperador de Japón
+    ref: "Fechada el 13 de noviembre de 1852; entregada por Perry el 14 de julio de 1853"
+    tesis: >-
+      Propone amistad y comercio entre los dos países y pide buen trato
+      para los náufragos estadounidenses.
+    url: https://visualizingcultures.mit.edu/black_ships_and_samurai/presletter.html
+  - tipo: historiografía
+    autor: John W. Dower
+    obra: Black Ships & Samurai
+    ref: "MIT Visualizing Cultures, 2008"
+    tesis: >-
+      Lo que pedía Perry parecía poco. Pero llegaba cuando el vapor y los
+      nuevos puertos del Pacífico estaban a punto de cambiar el mundo.
+    url: https://visualizingcultures.mit.edu/black_ships_and_samurai/bss_essay01.html
+  - tipo: historiografía
+    autor: Ronald P. Toby
+    obra: "State and Diplomacy in Early Modern Japan: Asia in the Development of the Tokugawa Bakufu"
+    ref: "Princeton University Press, 1984"
+    tesis: >-
+      El aislamiento nunca fue tan completo como se suponía. Los shogunes
+      tuvieron una política exterior que les daba legitimidad y seguridad.
+    url: https://muse.jhu.edu/book/33959
+relaciones:
+  - tipo: contexto
+    id: 1808-phaeton
+    nota: No era el primer buque extranjero que forzaba un puerto japonés.
+  - tipo: contexto
+    id: 1842-nankin
+    nota: Once años antes China había sido obligada a abrir sus puertos.
+  - tipo: consecuencia
+    id: 1868-meiji
+    nota: Quince años después cae el shogunato.
