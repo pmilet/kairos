@@ -1,0 +1,58 @@
+id: 2022-invasion-ucrania
+titulo: Rusia invade Ucrania
+rotulo: Ucrania invadida
+fecha: { año: 2022, mes: 2, dia: 24, precision: dia }
+lugar: { nombre: Kiev, lat: 50.45, lon: 30.52 }
+region: Europa oriental
+quePaso: >-
+  A las 5:30 de la mañana, hora de Moscú, la televisión estatal rusa
+  emite un discurso de Vladímir Putin que anuncia una «operación militar
+  especial» para «desmilitarizar y desnazificar» Ucrania. Minutos después
+  caen misiles sobre ciudades ucranianas y empieza la invasión.
+porQueEsFecha: >-
+  La primera disputa es si ese día empieza una guerra o se agrava otra.
+  Para Ucrania, y para Plokhy, la guerra empezó en febrero de 2014 con
+  Crimea; el 24 de febrero es el paso a la guerra total. Rusia no la
+  llamó guerra. La segunda disputa es la causa. Mearsheimer sostiene
+  desde 2014 que Occidente la provocó al ampliar la OTAN. Sus críticos
+  responden que esa tesis no explica una decisión que pudo no tomarse y
+  que los fines de Putin no eran de seguridad. Plokhy la lee como una
+  guerra tardía de sucesión soviética: Rusia quiso reafirmar su dominio
+  y Ucrania se resistió. La guerra sigue abierta cuando se escribe esta
+  ficha, y lo que la fecha signifique depende de cómo acabe.
+lecturas:
+  - tipo: fuente
+    autor: Vladímir Putin
+    obra: Discurso sobre la realización de una operación militar especial
+    ref: "24 de febrero de 2022"
+    tesis: >-
+      Anuncia una operación para defender a las repúblicas de Donetsk y
+      Lugansk invocando el artículo 51 de la Carta de la ONU, y amenaza
+      a quien intervenga.
+    url: https://en.wikisource.org/wiki/Address_by_the_President_of_the_Russian_Federation_on_conducting_a_special_military_operation
+  - tipo: historiografía
+    autor: Serhii Plokhy
+    obra: "The Russo-Ukrainian War: The Return of History"
+    ref: "2023; reseña de Mark Edele, The Conversation, 23 de mayo de 2023"
+    tesis: >-
+      Es una guerra tardía de sucesión soviética. Rusia y Ucrania se
+      separaron tras 1991, una hacia la autocracia y la otra hacia el
+      pluralismo, y la guerra nace de esa divergencia.
+    url: https://findanexpert.unimelb.edu.au/news/63191-is-nato-to-blame-for-the-russo-ukrainian-war
+  - tipo: historiografía
+    autor: John J. Mearsheimer
+    obra: "Why the Ukraine Crisis Is the West's Fault"
+    ref: "Foreign Affairs, 2014; discutido por John M. Owen IV, Miller Center"
+    tesis: >-
+      La ampliación de la OTAN hacia Ucrania amenazaba intereses vitales
+      de Rusia y provocó su reacción. Owen admite que la invasión
+      responde a esa ampliación, pero niega que baste para explicarla.
+    url: https://millercenter.org/node/86111
+relaciones:
+  - tipo: causa
+    id: 2014-crimea
+    nota: Para Ucrania, la guerra empezó entonces.
+  - tipo: causa
+    id: 2013-euromaidan
+  - tipo: contexto
+    id: 1991-fin-urss

@@ -1,0 +1,46 @@
+id: 2020-pandemia
+titulo: La OMS declara pandemia la covid-19
+rotulo: Pandemia
+fecha: { año: 2020, mes: 3, dia: 11, precision: dia }
+lugar: { nombre: "Sede de la OMS, Ginebra", lat: 46.23, lon: 6.13 }
+region: Europa
+quePaso: >-
+  El director general de la OMS, Tedros Adhanom Ghebreyesus, dice en
+  rueda de prensa que la covid-19 puede considerarse una pandemia. Hay
+  más de 118 000 casos en 114 países y 4291 muertos; fuera de China los
+  casos se han multiplicado por trece en dos semanas.
+porQueEsFecha: >-
+  El 11 de marzo no se activó nada: se dijo una palabra. El propio Tedros
+  advirtió de que llamarla pandemia no cambiaba la evaluación de la OMS.
+  La alarma formal, la emergencia de salud pública internacional, se
+  había declarado el 30 de enero. El Panel Independiente concluyó después
+  que esa alarma era la más alta disponible y que no se entendió así:
+  para muchos países, febrero de 2020 fue un mes perdido. Y que también ella llegó tarde,
+  semanas después de los primeros casos de Wuhan. La fecha que quedó es
+  la de la palabra, no la del aviso. Cada país tiene además la suya: el
+  día de su confinamiento.
+lecturas:
+  - tipo: fuente
+    autor: Tedros Adhanom Ghebreyesus
+    obra: Palabras de apertura en la rueda de prensa sobre la covid-19
+    ref: "OMS, 11 de marzo de 2020"
+    tesis: >-
+      La OMS está alarmada por la propagación y por la inacción. Pandemia
+      no es una palabra que usar a la ligera, pero la situación ya puede
+      describirse así.
+    url: https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020
+  - tipo: historiografía
+    autor: Panel Independiente de Preparación y Respuesta frente a las Pandemias
+    obra: "COVID-19: Make it the Last Pandemic"
+    ref: "Copresidido por Helen Clark y Ellen Johnson Sirleaf, 12 de mayo de 2021"
+    tesis: >-
+      El sistema falló. Pasó demasiado tiempo entre los primeros casos y
+      la declaración de emergencia, y después muchos países dejaron
+      pasar febrero sin prepararse.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9751704
+relaciones:
+  - tipo: contexto
+    id: 2014-ebola
+    nota: La emergencia internacional anterior, seis años antes.
+  - tipo: contexto
+    id: 1981-sida

@@ -1,0 +1,58 @@
+id: 2016-brexit
+titulo: El Reino Unido vota salir de la Unión Europea
+rotulo: Brexit
+fecha: { año: 2016, mes: 6, dia: 23, precision: dia }
+notaFecha: La salida efectiva es del 31 de enero de 2020.
+lugar: { nombre: Londres, lat: 51.5, lon: -0.12 }
+region: Europa
+quePaso: >-
+  En referéndum, el Reino Unido vota abandonar la Unión Europea por 52 a
+  48. El artículo 50 se activa el 29 de marzo de 2017 y la salida formal
+  llega el 31 de enero de 2020, más de tres años y medio después del
+  voto.
+porQueEsFecha: >-
+  Brexit tiene dos fechas, la del voto y la de la salida, y es la primera
+  la que ha quedado. La disputa es qué reveló. Goodwin y Heath lo leyeron
+  como el voto de los «dejados atrás»: zonas con menos estudios y más
+  edad, las mismas que ya habían apoyado al UKIP. Sobolewska y Ford
+  desplazan el peso de la economía a la identidad: décadas de expansión
+  universitaria y de diversidad habían formado dos electorados
+  enfrentados, y el referéndum no creó ese conflicto, sino que lo sacó a
+  la luz y le dio nombres, Leavers y Remainers. Si tienen razón, la fecha
+  no es una causa sino un síntoma.
+lecturas:
+  - tipo: fuente
+    autor: Electorado del Reino Unido
+    obra: Resultado del referéndum sobre la permanencia en la Unión Europea
+    ref: "23 de junio de 2016"
+    tesis: >-
+      Gana la salida con algo menos del 52 % de los votos.
+    url: https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum
+  - tipo: historiografía
+    autor: Matthew Goodwin y Oliver Heath
+    obra: "The 2016 Referendum, Brexit and the Left Behind: An Aggregate-level Analysis of the Result"
+    ref: "The Political Quarterly, 87 (3), 2016, pp. 323–332"
+    tesis: >-
+      El voto por la salida lo dieron los grupos «dejados atrás». El
+      referéndum amplificó divisiones de clase que ya existían y que el
+      UKIP venía cultivando.
+    url: https://blogs.lse.ac.uk/europpblog/2016/07/27/a-tale-of-two-countries-brexit-and-the-left-behind-thesis
+  - tipo: historiografía
+    autor: Maria Sobolewska y Robert Ford
+    obra: "Brexitland: Identity, Diversity and the Reshaping of British Politics"
+    ref: "Cambridge University Press, 2020"
+    tesis: >-
+      Los conflictos de identidad no empezaron con el Brexit. La
+      expansión educativa y la diversidad habían creado conservadores y
+      liberales de identidad; el referéndum los volvió conscientes de lo
+      que los separa.
+    url: https://newbooksnetwork.com/m-sobolewska-and-r-ford-brexitland-identity-diversity-and-the-reshaping-of-british-politics-cambridge-up-2020
+relaciones:
+  - tipo: contexto
+    id: 1992-maastricht
+  - tipo: contexto
+    id: 2004-ampliacion-ue
+    nota: La inmigración que siguió a la ampliación pesó en el debate.
+  - tipo: contexto
+    id: 2016-trump
+    nota: El mismo año, otro voto que nadie esperaba.
