@@ -1,0 +1,7 @@
+# Eventos de contexto de los siglos VIII a X. Wikipedia es fuente provisional.
+- { id: 793-lindisfarne, fecha: { año: 793, precision: año }, titulo: "Los vikingos saquean el monasterio de Lindisfarne", region: Europa, lat: 55.68, lon: -1.8, fuente: "https://en.wikipedia.org/wiki/Lindisfarne" }
+- { id: 820-al-juarismi, fecha: { año: 820, precision: circa }, titulo: "Al-Juarismi escribe en Bagdad su tratado de álgebra", region: Islam, lat: 33.34, lon: 44.4, fuente: "https://en.wikipedia.org/wiki/Al-Khwarizmi" }
+- { id: 885-paris, fecha: { año: 885, precision: año }, titulo: "Los vikingos asedian París", region: Europa, lat: 48.855, lon: 2.347, fuente: "https://en.wikipedia.org/wiki/Siege_of_Paris_(885–886)" }
+- { id: 955-lechfeld, fecha: { año: 955, mes: 8, dia: 10, precision: dia }, titulo: "Batalla de Lechfeld: Otón I frena a los húngaros", region: Europa, lat: 48.37, lon: 10.88, fuente: "https://en.wikipedia.org/wiki/Battle_of_Lechfeld" }
+- { id: 985-barcelona, fecha: { año: 985, precision: año }, titulo: "Almanzor saquea Barcelona", region: Iberia, lat: 41.383, lon: 2.177, fuente: "https://en.wikipedia.org/wiki/Sack_of_Barcelona_(985)" }
+- { id: 987-capeto, fecha: { año: 987, precision: año }, titulo: "Hugo Capeto, rey de los francos: empieza su dinastía", region: Europa, lat: 49.25, lon: 4.03, fuente: "https://en.wikipedia.org/wiki/Hugh_Capet" }

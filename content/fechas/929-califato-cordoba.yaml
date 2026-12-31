@@ -1,0 +1,60 @@
+id: 929-califato-cordoba
+titulo: "Abderramán III proclama el califato de Córdoba"
+rotulo: "Califato, 929"
+fecha: { año: 929, mes: 1, dia: 16, precision: dia }
+lugar: { nombre: "Córdoba", lat: 37.879, lon: -4.779 }
+region: Iberia
+quePaso: >-
+  Abderramán III, emir desde 912, ha tardado casi veinte años en someter
+  a los rebeldes de al-Ándalus. Ahora escribe a sus gobernadores: en
+  adelante, en la oración del viernes y en los documentos, se le llamará
+  príncipe de los creyentes. Empieza también a acuñar oro. En el
+  Mediterráneo hay ya tres califas.
+porQueEsFecha: >-
+  Los omeyas de Córdoba llevaban más de siglo y medio sin reconocer a
+  los abasíes y sin atreverse a decirlo. ¿Por qué entonces? Casi todos
+  miran a África: los fatimíes, chiíes, se habían proclamado califas en
+  909 y apoyaban a sus rebeldes. Maribel Fierro ha seguido en su
+  política religiosa la represión de los partidarios de aquella
+  doctrina. Adailson José Rui suma la debilidad de Bagdad, donde reinaba
+  un califa puesto en el trono de niño. La carta presenta el título como
+  una deuda por fin cobrada. Duró un siglo: en 1031 ya no lo quería
+  nadie.
+lecturas:
+  - tipo: fuente
+    autor: "Abderramán III"
+    obra: "Carta a los gobernadores"
+    ref: "929; transmitida por la Crónica anónima"
+    tesis: >-
+      El título le pertenece por derecho, y quien lo use sin tenerlo es
+      un intruso.
+    url: https://revistas.ufg.br/historia/article/download/63334/35425
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Maribel Fierro"
+    obra: "La política religiosa de ʿAbd al-Raḥmān III"
+    ref: "Al-Qantara, 25 (1), 2004"
+    tesis: >-
+      La persecución de los batiníes formó parte de una política califal
+      contra el ismailismo.
+    url: https://doi.org/10.3989/alqantara.2004.v25.i1.150
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Adailson José Rui"
+    obra: "Abd al Rahman III: a implantação do califado"
+    ref: "História Revista, 25 (1), 2020"
+    tesis: >-
+      La amenaza fatimí, el descrédito de los abasíes y el fin de las
+      rebeliones explican la fecha.
+    url: https://revistas.ufg.br/historia/article/download/63334/35425
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 756-cordoba
+  - tipo: causa
+    id: 909-fatimies
+    nota: "El rival que obliga a decidirse."
+  - tipo: consecuencia
+    id: 985-barcelona
+  - tipo: consecuencia
+    id: 1031-fin-califato

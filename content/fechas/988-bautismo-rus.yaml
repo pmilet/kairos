@@ -1,0 +1,64 @@
+id: 988-bautismo-rus
+titulo: "Vladimiro de Kiev se bautiza: cristianización de la Rus"
+rotulo: "Bautismo de la Rus"
+fecha: { año: 988, precision: circa }
+notaFecha: >-
+  988 es el año bajo el que lo anota la crónica. Las demás fuentes
+  apuntan a 987 o 989.
+lugar: { nombre: "Kiev", lat: 50.45, lon: 30.523 }
+region: Europa oriental
+quePaso: >-
+  Vladimiro, príncipe pagano de Kiev, envía seis mil hombres al
+  emperador Basilio II, acosado por una rebelión. A cambio pide a su
+  hermana Ana, y el precio es el bautismo. Toma Quersoneso, en Crimea,
+  se casa y hace bautizar a los habitantes de Kiev en el Dniéper. La Rus
+  entra en la órbita de Constantinopla y no en la de Roma.
+porQueEsFecha: >-
+  La crónica cuenta que mandó emisarios a comparar religiones y que la
+  belleza de Santa Sofía los convenció. Es literatura: Donald Ostrowski
+  separa cuatro relatos, tres de ellos tópicos tomados de otras
+  conversiones, y cree que las fuentes apuntan a 987 o 989. Jonathan
+  Shepard habla de una «versión autorizada», escrita por monjes para
+  hacer de Vladimiro un nuevo Constantino. En 1988, en pleno milenario,
+  ni el nombre de la fiesta era el mismo: cristianismo en Ucrania, en
+  Rusia o en la URSS. Kiev era el centro. De quién es la herencia sigue
+  siendo motivo de disputa.
+lecturas:
+  - tipo: fuente
+    autor: "Atribuida a Néstor"
+    obra: "Relato de los años pasados, selección"
+    ref: "Compilada hacia 1110"
+    tesis: >-
+      Vladimiro escucha a los enviados de cada fe, elige la griega y
+      manda bautizar a su pueblo en el río.
+    url: https://christianitytoday.com/1988/04/primary-source-of-millennium-legendshistorical-events
+    acceso: directo
+  - tipo: historiografía
+    autor: "Donald Ostrowski"
+    obra: "Estudio sobre la conversión de Volodímir"
+    ref: "Texto del autor"
+    tesis: >-
+      Casi todo el relato de la crónica es invención posterior; las
+      fuentes señalan 987 o 989, no 988.
+    url: https://donostrowski2.bitbucket.io/Rus'%20Church/baptism3.pdf
+    acceso: directo
+  - tipo: historiografía
+    autor: "Jonathan Shepard"
+    obra: "The Coming of Christianity to Rus: Authorized and Unauthorized Versions"
+    ref: "Conversion to Christianity, Universidad de Minnesota"
+    tesis: >-
+      El sermón de Hilarión y la crónica dan la versión oficial, con
+      Vladimiro como un nuevo Constantino.
+    url: https://umnlibraries.manifoldapp.org/read/conversion-to-christianity/section/6d153255-e7c9-4116-a87b-8877af443f42
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 862-rurik
+  - tipo: consecuencia
+    id: 1054-cisma
+    nota: "La Rus queda del lado griego."
+  - tipo: consecuencia
+    id: 1240-kiev
+  - tipo: contexto
+    id: 962-oton
+    nota: "Occidente tiene otra vez emperador."

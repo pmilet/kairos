@@ -1,0 +1,60 @@
+id: 960-song
+titulo: "Empieza la dinastía Song"
+rotulo: "Dinastía Song"
+fecha: { año: 960, mes: 2, dia: 4, precision: dia }
+lugar: { nombre: "Kaifeng", lat: 34.797, lon: 114.307 }
+region: China
+quePaso: >-
+  El general Zhao Kuangyin sale de Kaifeng contra una invasión en el
+  norte. A una jornada de marcha, en Chenqiao, sus oficiales lo
+  despiertan y le echan encima una túnica amarilla, el color del
+  emperador. Vuelve, depone a un niño de siete años sin apenas sangre y
+  funda la dinastía Song. Tardará él, y luego su hermano, casi veinte
+  años en reunir la mayor parte de China.
+porQueEsFecha: >-
+  La historia oficial cuenta que lo hicieron emperador a su pesar, y que
+  después retiró a sus generales con una copa de vino: así habría
+  empezado la China de los letrados, brillante y militarmente débil.
+  Peter Lorge no se lo cree. Ve una conquista larga, sin plan y con
+  buenos ejércitos, y el gobierno de los civiles como fruto de la paz de
+  1005, no de un gesto en 960; lo otro sería leyenda de letrados.
+  Cheng-Hua Fang lo aprueba en general, aunque le reprocha apoyarse en
+  alguna anécdota tan dudosa como las que critica.
+lecturas:
+  - tipo: fuente
+    autor: "Toqto’a y otros"
+    obra: "Songshi (Historia de los Song), capítulo 1"
+    ref: "1345"
+    tesis: >-
+      Los anales oficiales del fundador, compilados bajo los mongoles.
+    url: https://zh.wikisource.org/wiki/宋史/卷001
+    acceso: directo
+  - tipo: historiografía
+    autor: "Peter Lorge"
+    obra: "The Reunification of China. Peace through War under the Song Dynasty"
+    ref: "Cambridge University Press, 2015"
+    tesis: >-
+      La fundación fue incierta y dependió de batallas; la cultura civil
+      creció gracias al éxito militar.
+    url: https://cambridge.org/core/books/reunification-of-china/FFDA1449E222E4F4BA60E394539FFE42
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Cheng-Hua Fang"
+    obra: "Reseña de The Reunification of China"
+    ref: "Journal of Chinese History, 1 (2), 2017"
+    tesis: >-
+      Apoya la revisión de Lorge, con reparos a algunas fuentes y a lo
+      que deja sin explicar.
+    url: https://www.cambridge.org/core/product/42168D1D0FA498B163146261E6BB8695/core-reader
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 907-fin-tang
+    nota: "Medio siglo de dinastías breves."
+  - tipo: consecuencia
+    id: 1045-bi-sheng
+    nota: "La China que imprime."
+  - tipo: consecuencia
+    id: 1127-jingkang
+  - tipo: consecuencia
+    id: 1279-yamen
