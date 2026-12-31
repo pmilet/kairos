@@ -29,7 +29,7 @@ lecturas:
   - tipo: fuente
     autor: Fidel Castro
     obra: Alocución por Radio Rebelde
-    ref: "1 de enero de 1959"
+    ref: "Enero de 1959, tras la huida de Batista; citada en History Today"
     tesis: >-
       No aceptará otra solución que un gobierno civil.
     url: https://www.historytoday.com/miscellanies/fidel-castro%E2%80%99s-march-victory
@@ -49,9 +49,9 @@ lecturas:
     obra: "A Review of Cuba: An American History"
     ref: "ReVista, Harvard Review of Latin America, noviembre de 2023"
     tesis: >-
-      Leerla solo como resistencia a Estados Unidos deja sin explicar el
-      sistema económico y de partido único creado después, y por qué los
-      cubanos protestan y emigran.
+      Leerla ante todo como resistencia a Estados Unidos deja sin
+      analizar sus consecuencias económicas y políticas, relega a los
+      disidentes y no explica por qué los cubanos protestan y emigran.
     url: https://revista.drclas.harvard.edu/?p=45951
     acceso: directo
   - tipo: historiografía
@@ -59,8 +59,10 @@ lecturas:
     obra: "History or Teleology? Recent Scholarship on Cuba before 1959"
     ref: "Latin American Research Review"
     tesis: >-
-      La bibliografía sobre la Cuba del siglo XX está tan volcada en
-      explicar 1959 que pasa por alto lo que no conduce a esa fecha.
+      Buena parte de la bibliografía cuenta una «larga revolución» que
+      va de 1868 a 1959 y desemboca en Castro. Propone estudiar a las
+      personas y los hechos por sí mismos, no como pasos hacia esa
+      fecha.
     url: https://cambridge.org/core/services/aop-cambridge-core/content/view/CDDAE9264A63502CF8D7A0C72B7532E9/S0023879100019087a.pdf/history-or-teleology-recent-scholarship-on-cuba-before-1959.pdf
     acceso: directo
 relaciones:

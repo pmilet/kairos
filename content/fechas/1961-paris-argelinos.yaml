@@ -21,8 +21,11 @@ porQueEsFecha: >-
   contemporánea, y explican de dónde venía: métodos de contrainsurgencia
   aprendidos en Argelia y trasladados a la metrópoli. También cómo se
   borró, con prensa censurada y archivos cerrados, y quién guardó la
-  memoria: las familias y algunos militantes. En 2012 Hollande reconoció
-  una represión sangrienta, y en 2021 Macron calificó los crímenes de
+  memoria: no tanto las familias como los militantes, que la pasaron a
+  los movimientos de inmigrantes y al antirracismo de los años ochenta.
+  Los dos autores evitan la palabra «masacre», porque sugiere un hecho
+  aislado y fueron semanas de violencia. En 2012 Hollande reconoció una
+  represión sangrienta, y en 2021 Macron calificó los crímenes de
   inexcusables. Las asociaciones echan en falta otra expresión: crimen
   de Estado. Papon ya había colaborado en la deportación de judíos de
   Burdeos, por lo que fue condenado en 1998.
@@ -40,11 +43,12 @@ lecturas:
   - tipo: historiografía
     autor: "Jim House y Neil MacMaster"
     obra: "Paris 1961: Algerians, State Terror, and Memory"
-    ref: "Oxford University Press, 2006"
+    ref: "Oxford University Press, 2006; reseña de Sylvie Thénault en La Vie des idées"
     tesis: >-
-      La violencia tenía raíces coloniales. El silencio posterior fue
-      organizado, y lo rompieron minorías militantes e inmigrantes.
-    url: https://doi.org/10.1093/oso/9780199247257.001.0001
+      No fue un exceso de una noche, sino un sistema de terror de Estado
+      que Papon montó desde 1958 con métodos coloniales. La policía mató
+      a bastante más de 120 argelinos entre septiembre y octubre.
+    url: https://laviedesidees.fr/17-octobre-1961-terreur-d-Etat-et
     acceso: indirecto
 relaciones:
   - tipo: contexto
