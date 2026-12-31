@@ -1,0 +1,72 @@
+id: 1571-lepanto
+titulo: "Batalla de Lepanto"
+rotulo: "Lepanto"
+fecha: { año: 1571, mes: 10, dia: 7, precision: dia }
+lugar: { nombre: "Golfo de Patras", lat: 38.25, lon: 21.25 }
+region: Europa
+quePaso: >-
+  A la entrada del golfo de Patras, la flota de la Liga Santa (España,
+  Venecia y el papa), al mando de Juan de Austria, destroza en unas
+  horas a la otomana. Es la última gran batalla de galeras del
+  Mediterráneo, y se pelea sobre todo cuerpo a cuerpo, de cubierta en
+  cubierta. Mueren decenas de miles de hombres. Miguel de Cervantes
+  pierde el uso de la mano izquierda.
+porQueEsFecha: >-
+  Para la Europa católica, el día en que se paró al turco. Los otomanos
+  rehicieron la flota en medio año, se quedaron con Chipre y tomaron
+  Túnez en 1574. ¿No cambió nada, entonces? Braudel respondió que acabó
+  con un complejo de inferioridad. Andrew Hess, desde los archivos
+  turcos, que el poder naval otomano sobrevivió. Onur Yildirim matiza a
+  los dos: reconstruir costó tanto que la recuperación nunca fue
+  completa, y lo pagaron los campesinos. El giro de verdad, dice, fue
+  Viena en 1683.
+lecturas:
+  - tipo: fuente
+    autor: "Miguel de Cervantes"
+    obra: "Don Quijote de la Mancha, prólogo de la segunda parte"
+    ref: "1615"
+    tesis: >-
+      Se enorgullece de haber quedado manco en «la más alta ocasión que
+      vieron los siglos».
+    url: https://www.gutenberg.org/ebooks/2000
+    acceso: directo
+  - tipo: historiografía
+    autor: "Andrew C. Hess"
+    obra: "The Battle of Lepanto and Its Place in Mediterranean History"
+    ref: "Past & Present, 57, 1972"
+    tesis: >-
+      El poder marítimo otomano sobrevivió a la derrota; la
+      historiografía europea la había sobrevalorado.
+    url: https://doi.org/10.1093/past/57.1.53
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Onur Yildirim"
+    obra: "The Battle of Lepanto and its impact on Ottoman History and Historiography"
+    ref: "Mediterranea"
+    tesis: >-
+      La flota se rehízo en cinco o seis meses, pero a un coste que
+      recayó en los contribuyentes; la superioridad otomana acabó en
+      1683, no aquí.
+    url: https://storiamediterranea.it/wp-content/uploads/mediterranea/p2357/The%20Battle%20of%20Lepanto%20and%20its%20impact%20on%20Ottoman%20History%20and%20Historiography.pdf
+    acceso: directo
+  - tipo: historiografía
+    autor: "Kate Fleet"
+    obra: "How Important was the Battle of Lepanto?"
+    ref: "History Today"
+    tesis: >-
+      No quebró la fuerza naval otomana ni cambió el equilibrio del
+      Mediterráneo.
+    url: https://www.historytoday.com/archive/head-head/how-important-was-battle-lepanto
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1453-constantinopla
+  - tipo: contexto
+    id: 1529-viena
+  - tipo: consecuencia
+    id: 1578-alcazarquivir
+    nota: "El frente pasa a Marruecos."
+  - tipo: consecuencia
+    id: 1683-viena
+  - tipo: contexto
+    id: 1605-quijote

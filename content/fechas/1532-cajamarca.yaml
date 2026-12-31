@@ -1,0 +1,71 @@
+id: 1532-cajamarca
+titulo: "Pizarro captura a Atahualpa en Cajamarca"
+rotulo: "Cajamarca"
+fecha: { año: 1532, mes: 11, dia: 16, precision: dia }
+lugar: { nombre: "Cajamarca", lat: -7.157, lon: -78.517 }
+region: Andes
+quePaso: >-
+  Atahualpa acaba de ganar una guerra civil contra su hermano Huáscar.
+  Invitado por Francisco Pizarro, entra en la plaza de Cajamarca con
+  miles de acompañantes casi desarmados. Un fraile le tiende un libro;
+  él lo tira. Los 168 españoles, escondidos, salen a caballo y con
+  cañones, matan a miles y se lo llevan preso. Paga un rescate enorme en
+  oro y plata. Lo ejecutan en 1533.
+porQueEsFecha: >-
+  Durante siglos ha sido la prueba de que un puñado de europeos podía
+  con un imperio. Alan Covey vuelve a los testigos y encuentra otra
+  cosa: no una batalla, sino una traición en plena negociación, cometida
+  por gente que sabía que no había conquistado nada. Gonzalo Lamana lee
+  miedo en los dos lados, y no superioridad. Matthew Restall recuerda a
+  los miles de aliados indígenas que pelearon después. La conquista
+  tardó cuarenta años más: el último inca de Vilcabamba murió en 1572.
+lecturas:
+  - tipo: fuente
+    autor: "Francisco de Xerez"
+    obra: "Verdadera relación de la conquista del Perú"
+    ref: "Sevilla, 1534"
+    tesis: >-
+      El secretario de Pizarro, testigo de los hechos, da la versión de
+      los vencedores.
+    url: https://archive.org/details/verdaderarelaci00xere
+    acceso: directo
+  - tipo: historiografía
+    autor: "R. Alan Covey"
+    obra: "Reading between the Lines at Cajamarca"
+    ref: "Portal, Universidad de Texas, 2019"
+    tesis: >-
+      Fue la traición violenta de una diplomacia en marcha, no el choque
+      decisivo que cuentan los relatos populares.
+    url: https://sites.utexas.edu/llilas-benson-magazine/2019/08/20/reading-between-the-lines-at-cajamarca/
+    acceso: directo
+  - tipo: historiografía
+    autor: "Gonzalo Lamana"
+    obra: "Domination without Dominance"
+    ref: "Duke University Press, 2008; reseña de Peter Gose"
+    tesis: >-
+      Un encuentro improvisado y confuso: la victoria salió del miedo de
+      los españoles, no de una superioridad indiscutible.
+    url: https://acontracorriente.chass.ncsu.edu/index.php/acontracorriente/article/download/514/797/1745
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Matthew Restall"
+    obra: "Seven Myths of the Spanish Conquest"
+    ref: "Oxford University Press"
+    tesis: >-
+      Los conquistadores fueron minoría en su propio bando: dependieron
+      de miles de aliados indígenas y africanos.
+    url: https://academic.oup.com/book/47849
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1493-huayna-capac
+    nota: "Su muerte abrió la guerra entre los hermanos."
+  - tipo: contrapunto
+    id: 1521-tenochtitlan
+    nota: "Once años antes, el otro imperio."
+  - tipo: consecuencia
+    id: 1545-potosi
+  - tipo: consecuencia
+    id: 1550-valladolid
+  - tipo: consecuencia
+    id: 1572-tupac-amaru

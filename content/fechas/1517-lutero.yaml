@@ -1,0 +1,62 @@
+id: 1517-lutero
+titulo: "Lutero difunde sus 95 tesis en Wittenberg"
+rotulo: "Lutero"
+fecha: { año: 1517, mes: 10, dia: 31, precision: dia }
+lugar: { nombre: "Wittenberg", lat: 51.866, lon: 12.638 }
+region: Europa
+quePaso: >-
+  Martín Lutero, fraile agustino y profesor de teología, envía al
+  arzobispo de Maguncia una carta contra la venta de indulgencias, con
+  95 tesis en latín para discutir en la universidad. La imprenta hace el
+  resto: en pocas semanas circulan por Alemania. En 1521 el papa lo
+  excomulga y él se niega a retractarse ante el emperador en Worms.
+porQueEsFecha: >-
+  El martillo y la puerta son la imagen más famosa de la Reforma, y
+  puede que nunca existieran. Lutero no lo contó. Lo escribió
+  Melanchthon después de su muerte, y en 1517 no estaba allí. Erwin
+  Iserloh lo declaró leyenda en los años sesenta y levantó un escándalo;
+  Leppin y Wengert, tras repasar todas las fuentes, dan el caso por
+  irresoluble. Tampoco sería un desafío: la puerta era el tablón de
+  anuncios de la universidad. Lo que importó fue el texto, y que hubiera
+  imprentas.
+lecturas:
+  - tipo: fuente
+    autor: "Martín Lutero"
+    obra: "Disputación sobre el valor de las indulgencias"
+    ref: "1517"
+    tesis: >-
+      La vida entera del creyente ha de ser penitencia; el perdón no se
+      compra.
+    url: https://en.wikisource.org/wiki/Works_of_Martin_Luther,_with_introductions_and_notes/Volume_1/Disputation_on_Indulgences
+    acceso: directo
+  - tipo: historiografía
+    autor: "Volker Leppin y Timothy J. Wengert"
+    obra: "Sources for and against the Posting of the Ninety-Five Theses"
+    ref: "Lutheran Quarterly, 29, 2015"
+    tesis: >-
+      Hay argumentos igual de buenos a favor y en contra de que las
+      clavara; la cuestión no puede resolverse.
+    url: https://publikationen.uni-tuebingen.de/xmlui/bitstream/10900/112615/1/Leppin_306.pdf
+    acceso: directo
+  - tipo: historiografía
+    autor: "Erwin Iserloh"
+    obra: "La tesis de la leyenda, contada por la prensa de la época"
+    ref: "Time"
+    tesis: >-
+      Lutero solo envió las tesis por carta a sus superiores; la primera
+      mención de la puerta es póstuma.
+    url: https://time.com/archive/6831475/religion-luther-the-church-door
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1455-biblia-gutenberg
+    nota: "Sin imprenta, una disputa entre profesores."
+  - tipo: contexto
+    id: 1498-savonarola
+    nota: "Otro fraile contra Roma, veinte años antes."
+  - tipo: consecuencia
+    id: 1545-trento
+  - tipo: consecuencia
+    id: 1598-nantes
+  - tipo: consecuencia
+    id: 1648-westfalia

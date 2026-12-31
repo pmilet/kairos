@@ -1,0 +1,60 @@
+id: 1550-valladolid
+titulo: "Las Casas y Sepúlveda disputan sobre la conquista en Valladolid"
+rotulo: "Valladolid"
+fecha: { año: 1550, mes: 8, precision: mes }
+lugar: { nombre: "Valladolid", lat: 41.657, lon: -4.724 }
+region: Iberia
+quePaso: >-
+  Carlos V reúne en el colegio de San Gregorio a catorce jueces,
+  teólogos y juristas, para preguntarles si es lícito hacer la guerra a
+  los indios antes de predicarles. Juan Ginés de Sepúlveda habla unas
+  horas a favor; Bartolomé de las Casas lee durante días en contra. Hay
+  otra sesión en la primavera de 1551. No se conoce ninguna sentencia, y
+  los dos se dieron por vencedores.
+porQueEsFecha: >-
+  Un imperio se para a preguntar si tiene derecho a serlo. Eso es lo
+  raro, y por eso suele contarse como el origen de los derechos humanos:
+  Alfonso Maestre ve un paso, penoso e inseguro, hacia la idea de que
+  todos los hombres lo son. Conviene rebajar la escena. No fue un duelo
+  cara a cara, porque Sepúlveda no oyó a su rival. La conocemos sobre
+  todo por un libro que publicó Las Casas, parte interesada. Ningún
+  indio habló. Y las guerras siguieron.
+lecturas:
+  - tipo: fuente
+    autor: "Bartolomé de las Casas"
+    obra: "Aquí se contiene una disputa o controversia"
+    ref: "Sevilla, 1552"
+    tesis: >-
+      Recoge el resumen de Domingo de Soto, las objeciones de Sepúlveda
+      y sus propias réplicas: las conquistas son tiránicas e injustas.
+    url: https://www.memoriachilena.gob.cl/602/w3-article-8937.html
+    acceso: directo
+  - tipo: historiografía
+    autor: "Alfonso Maestre Sánchez"
+    obra: "«Todas las gentes del mundo son hombres»"
+    ref: "Anales del Seminario de Historia de la Filosofía, 21, 2004"
+    tesis: >-
+      Que no triunfaran las ideas de Sepúlveda fue un paso, incierto,
+      hacia la justicia entre pueblos.
+    url: https://revistas.ucm.es/index.php/ASHF/en/article/view/ASHF0404110091A
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Luke Glanville, David Lupher y Maya Feile Tomes"
+    obra: "Sepúlveda on the Spanish Invasion of the Americas"
+    ref: "Oxford University Press, 2023"
+    tesis: >-
+      Sepúlveda no escuchó a Las Casas, y el impreso de 1552 añade y
+      quita pasajes respecto a los manuscritos.
+    url: https://doi.org/10.1093/oso/9780198863823.003.0005
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1492-guanahani
+  - tipo: causa
+    id: 1521-tenochtitlan
+  - tipo: contexto
+    id: 1493-inter-caetera
+    nota: "El título del papa que se discutía."
+  - tipo: contrapunto
+    id: 1885-conferencia-berlin
+    nota: "Otro reparto, sin esa pregunta."
