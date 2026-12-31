@@ -31,6 +31,32 @@ function recogerEnlaces(): Map<string, string[]> {
   return enlaces;
 }
 
+type RespuestaWikipedia = {
+  query: { normalized?: { from: string; to: string }[]; pages: { title: string; missing?: boolean }[] };
+};
+
+/** Devuelve la respuesta o, si no llega una útil, el motivo. */
+async function preguntarAWikipedia(host: string, titulos: string[]): Promise<RespuestaWikipedia | string> {
+  let motivo = '';
+  for (let intento = 1; intento <= 3; intento++) {
+    try {
+      const r = await fetch(`https://${host}/w/api.php`, {
+        method: 'POST',
+        headers: { 'User-Agent': AGENTE },
+        body: new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', titles: titulos.join('|') }),
+        signal: AbortSignal.timeout(ESPERA_MS),
+      });
+      const texto = await r.text();
+      if (r.ok && texto.includes('"pages"')) return JSON.parse(texto) as RespuestaWikipedia;
+      motivo = `${r.status} ${texto.slice(0, 120).replace(/\s+/g, ' ')}`;
+    } catch (e) {
+      motivo = (e as { cause?: { code?: string } }).cause?.code ?? (e as Error).name;
+    }
+    await new Promise((listo) => setTimeout(listo, 2000 * intento));
+  }
+  return motivo;
+}
+
 /** Wikipedia se pregunta por lotes a su API: son cientos y no hay que castigarla. */
 async function comprobarWikipedia(urls: string[]): Promise<Map<string, string>> {
   const fallos = new Map<string, string>();
@@ -43,18 +69,11 @@ async function comprobarWikipedia(urls: string[]): Promise<Map<string, string>> 
     for (let i = 0; i < lista.length; i += 40) {
       const lote = lista.slice(i, i + 40);
       const titulos = lote.map((u) => decodeURIComponent(new URL(u).pathname.replace('/wiki/', '')).replaceAll('_', ' '));
-      const r = await fetch(`https://${host}/w/api.php`, {
-        method: 'POST',
-        headers: { 'User-Agent': AGENTE },
-        body: new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', titles: titulos.join('|') }),
-      });
-      if (!r.ok) {
-        lote.forEach((u) => fallos.set(u, `la API respondió ${r.status}`));
+      const datos = await preguntarAWikipedia(host, titulos);
+      if (typeof datos === 'string') {
+        lote.forEach((u) => fallos.set(u, `la API de Wikipedia no contestó: ${datos}`));
         continue;
       }
-      const datos = (await r.json()) as {
-        query: { normalized?: { from: string; to: string }[]; pages: { title: string; missing?: boolean }[] };
-      };
       const normal = new Map(datos.query.normalized?.map((n) => [n.from, n.to]));
       const ausentes = new Set(datos.query.pages.filter((p) => p.missing).map((p) => p.title));
       lote.forEach((u, j) => {
