@@ -27,7 +27,8 @@ lecturas:
     tesis: >-
       Declara extinguida la esclavitud en Brasil desde la fecha de la ley
       y deroga las disposiciones en contra. No dice nada más.
-    url: https://www.todamateria.com.br/lei-aurea/
+    url: https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm
+    acceso: directo
   - tipo: historiografía
     autor: Petrônio José Domingues
     obra: "«A redempção de nossa raça»: as comemorações da abolição da escravatura no Brasil"
@@ -38,6 +39,7 @@ lecturas:
       forma de sumisión. La fecha cayó cuando el movimiento negro la
       sustituyó por el 20 de noviembre.
     url: https://www.redalyc.org/pdf/263/26321451004.pdf
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1822-brasil

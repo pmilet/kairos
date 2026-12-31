@@ -15,7 +15,7 @@ Parte de tres referencias, y cada una aporta una capa:
 
 | Referencia | Capa | En la app |
 | --- | --- | --- |
-| *Quand l'histoire fait dates* (Patrick Boucheron) | Interpretación: la fecha es una construcción | Lecturas de cada ficha |
+| *Quand l'histoire fait dates* (Patrick Boucheron) | Interpretación: la fecha es una construcción | Lecturas de cada ficha. Cobertura de sus episodios en [`serie-boucheron.md`](serie-boucheron.md) |
 | *Asimov's Chronology of the World* | Sincronía narrativa | Vista «Mientras tanto» |
 | Chronas | Geografía | Vista «Mapa» |
 
@@ -98,6 +98,7 @@ lecturas:
     ref: Yale University Press, 2001
     tesis: …
     url: https://…
+    acceso: indirecto    # directo: abre la obra; indirecto: reseña, resumen o cita de un tercero
 relaciones:
   - { tipo: contrapunto, id: 755-anlushan, nota: … }
 ```
@@ -210,7 +211,7 @@ Si falla una sola, no se genera el JSON y el pull request queda en rojo.
 1. El contenido cumple el esquema; no se admiten campos desconocidos.
 2. Los ids son únicos en todo el atlas (fichas y contexto comparten espacio).
 3. La fecha es coherente con su precisión y el día existe en su mes.
-4. Toda ficha tiene al menos una lectura, y al menos una enlaza su fuente.
+4. Toda ficha tiene al menos una lectura, y al menos una enlaza su fuente. Cada enlace declara si su `acceso` es directo o indirecto.
 5. Todo evento de contexto lleva una fuente con `https`.
 6. Las relaciones apuntan a ids que existen, sin repetirse ni apuntarse a sí mismas.
 7. Una `causa` no puede ser posterior a la ficha, ni una `consecuencia` anterior.

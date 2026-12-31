@@ -29,6 +29,7 @@ lecturas:
       terminado el gobierno exclusivo del shogunato y apunta a una
       participación más amplia.
     url: https://courses.lumenlearning.com/suny-worldhistory/chapter/27-2-4-the-meiji-restoration
+    acceso: indirecto
   - tipo: historiografía
     autor: Robert Hellyer y Harald Fuess
     obra: "The Meiji Restoration: Japan as a Global Nation"
@@ -38,6 +39,7 @@ lecturas:
       autores miraron al pasado japonés. Los historiadores discutieron
       después si era comparable a la Revolución francesa.
     url: https://assets.cambridge.org/97811087/45475/excerpt/9781108745475_excerpt.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Tristan Grunow
     obra: Japan's Meiji Restoration
@@ -47,6 +49,7 @@ lecturas:
       décadas siguientes. Las conmemoraciones oficiales de 2018 usaron
       ese pasado para fines del presente.
     url: https://origins.osu.edu/read/japans-meiji-restoration
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1853-perry

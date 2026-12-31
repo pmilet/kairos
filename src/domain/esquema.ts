@@ -28,6 +28,13 @@ const url = z.string().regex(/^https:\/\/\S+$/, 'la URL debe empezar por https:/
 
 export const TIPOS_LECTURA = ['fuente', 'historiografía'] as const;
 
+/**
+ * Adónde lleva el enlace de una lectura:
+ * «directo» = abre la propia obra o el documento, entero o en parte;
+ * «indirecto» = abre una reseña, un resumen o a un tercero que la cita.
+ */
+export const ACCESOS = ['directo', 'indirecto'] as const;
+
 export const esquemaLectura = z.strictObject({
   tipo: z.enum(TIPOS_LECTURA),
   autor: z.string().min(1),
@@ -35,6 +42,8 @@ export const esquemaLectura = z.strictObject({
   ref: z.string().min(1).optional(),
   tesis: z.string().min(1),
   url: url.optional(),
+  /** Obligatorio si hay `url` y prohibido si no la hay; lo comprueba la validación. */
+  acceso: z.enum(ACCESOS).optional(),
 });
 
 /**

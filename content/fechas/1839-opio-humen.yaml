@@ -27,6 +27,7 @@ lecturas:
       sus productos, una droga venenosa, y pide a la reina que ponga fin
       al tráfico.
     url: https://sourcebooks.web.fordham.edu/mod/1839lin2.asp
+    acceso: directo
   - tipo: historiografía
     autor: Julia Lovell
     obra: "The Opium War: Drugs, Dreams and the Making of China"
@@ -36,6 +37,7 @@ lecturas:
       tiempo, el relato de origen del nacionalismo chino, y todavía cumple
       esa función.
     url: https://journals.openedition.org/chinaperspectives/5833
+    acceso: indirecto
 relaciones:
   - tipo: consecuencia
     id: 1842-nankin

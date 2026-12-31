@@ -29,6 +29,7 @@ lecturas:
       no es una palabra que usar a la ligera, pero la situación ya puede
       describirse así.
     url: https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020
+    acceso: directo
   - tipo: historiografía
     autor: Panel Independiente de Preparación y Respuesta frente a las Pandemias
     obra: "COVID-19: Make it the Last Pandemic"
@@ -38,6 +39,7 @@ lecturas:
       la declaración de emergencia, y después muchos países dejaron
       pasar febrero sin prepararse.
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9751704
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 2014-ebola

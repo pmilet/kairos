@@ -38,6 +38,7 @@ lecturas:
       una elección de los dirigentes, movidos por el miedo y el
       resentimiento en un imperio que se encogía.
     url: https://www.harvardmagazine.com/node/47787
+    acceso: indirecto
   - tipo: historiografía
     autor: Taner Akçam
     obra: Tesis sobre las causas del genocidio
@@ -46,6 +47,7 @@ lecturas:
       Pesaron más los problemas estructurales del Imperio, de largo
       recorrido, que las contingencias de la guerra.
     url: https://www.wikipedia.org/wiki/Causes_of_the_Armenian_genocide
+    acceso: indirecto
   - tipo: historiografía
     autor: United States Holocaust Memorial Museum
     obra: "The Armenian Genocide (1915–16): In Depth"
@@ -55,6 +57,7 @@ lecturas:
       entre la primavera de 1915 y el otoño de 1916. El concepto
       jurídico de genocidio tiene en ella una de sus raíces.
     url: https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth
+    acceso: directo
   - tipo: fuente
     autor: Ministerio de Asuntos Exteriores de Turquía
     obra: The Events of 1915 and the Turkish-Armenian Controversy over History
@@ -64,6 +67,7 @@ lecturas:
       Imperio. No hay pruebas de un plan para matar a los armenios y el
       término genocidio carece de base jurídica.
     url: https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1908-jovenes-turcos

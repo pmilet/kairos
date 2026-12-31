@@ -33,6 +33,7 @@ lecturas:
       puntos fuertes y débiles. Lo enmarca en un despliegue por pasos de
       sistemas cada vez más seguros y útiles.
     url: https://openai.com/index/chatgpt/
+    acceso: directo
   - tipo: historiografía
     autor: Ted Chiang
     obra: "ChatGPT Is a Blurry JPEG of the Web"
@@ -42,6 +43,7 @@ lecturas:
       todo el texto de la web: conserva mucho, pero devuelve paráfrasis
       y no citas, y por eso a veces inventa.
     url: https://kottke.org/23/02/ted-chiang-chatgpt-is-a-blurry-jpeg-of-the-web
+    acceso: indirecto
   - tipo: historiografía
     autor: Karen Hao y Charlie Warzel
     obra: "Inside the Chaos at OpenAI"
@@ -51,6 +53,7 @@ lecturas:
       proyecto no supieron que había ocurrido. «Avance de investigación
       discreto» se convirtió en una broma interna.
     url: https://www.simonwillison.net/2023/Nov/20/chatgpt-launch
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1991-web

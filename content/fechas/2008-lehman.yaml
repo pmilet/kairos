@@ -30,6 +30,7 @@ lecturas:
       La única forma de salvar a Lehman habría sido infringir la ley, y
       la Reserva Federal no debía hacerlo.
     url: https://cepr.org/voxeu/columns/fed-and-lehman-brothers-new-narrative
+    acceso: indirecto
   - tipo: historiografía
     autor: Laurence M. Ball
     obra: "The Fed and Lehman Brothers: Setting the Record Straight on a Financial Disaster"
@@ -39,6 +40,7 @@ lecturas:
       suficientes para prestarle. No lo hizo por presiones políticas y
       porque no calculó lo que la quiebra iba a costar.
     url: https://resolve.cambridge.org/core/books/fed-and-lehman-brothers/14BE6C2AD579DC4782EC27F2A6AF2FA6
+    acceso: indirecto
   - tipo: historiografía
     autor: Adam Tooze
     obra: "Crashed: How a Decade of Financial Crises Changed the World"
@@ -48,6 +50,7 @@ lecturas:
       veinticinco bancos globales, sin colchones para resistir. Nunca un
       sistema tan grande había estado tan cerca de implosionar.
     url: https://www.lrb.co.uk/v40/n20/simon-wren-lewis/bait-and-switch
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1929-crac

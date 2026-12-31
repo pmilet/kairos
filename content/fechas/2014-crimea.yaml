@@ -32,6 +32,7 @@ lecturas:
       Justifica la incorporación con argumentos históricos y presenta el
       referéndum como un acto de autodeterminación.
     url: https://www.bpb.de/themen/europa/russland-analysen/202223/analyse-geschichtspolitik-statt-voelkerrecht
+    acceso: indirecto
   - tipo: fuente
     autor: Asamblea General de las Naciones Unidas
     obra: Resolución 68/262
@@ -40,6 +41,7 @@ lecturas:
       Afirma la integridad territorial de Ucrania dentro de sus
       fronteras reconocidas y niega validez al referéndum.
     url: https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea
+    acceso: indirecto
   - tipo: historiografía
     autor: Gwendolyn Sasse
     obra: "Revisiting the 2014 Annexation of Crimea"
@@ -50,6 +52,7 @@ lecturas:
       con el kanato y los tártaros deportados en 1944, y no se reduce a
       su vínculo con Rusia desde 1783.
     url: https://carnegieendowment.org/posts/2017/03/revisiting-the-2014-annexation-of-crimea
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 2013-euromaidan

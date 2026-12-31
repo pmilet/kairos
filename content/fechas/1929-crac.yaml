@@ -34,6 +34,7 @@ lecturas:
       Las acciones han alcanzado lo que parece una meseta alta y
       permanente.
     url: https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+    acceso: indirecto
   - tipo: historiografía
     autor: Milton Friedman y Anna J. Schwartz
     obra: A Monetary History of the United States, 1867–1960
@@ -42,6 +43,7 @@ lecturas:
       El hundimiento de 1929 a 1933 fue obra de un mecanismo monetario
       que falló.
     url: https://coolidgefoundation.org/resources/significant-papers-3/
+    acceso: indirecto
   - tipo: historiografía
     autor: Barry Eichengreen
     obra: "Golden Fetters: The Gold Standard and the Great Depression"
@@ -50,6 +52,7 @@ lecturas:
       El patrón oro transmitió la restricción monetaria estadounidense
       al resto del mundo.
     url: https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+    acceso: indirecto
   - tipo: historiografía
     autor: Richard Sylla
     obra: "What Caused the Stock Market Crash of 1929—And What We Still Get Wrong About It"
@@ -58,6 +61,7 @@ lecturas:
       El crac no causó la Depresión. Esta empieza con las quiebras
       bancarias de 1930.
     url: https://time.com/5707876/1929-wall-street-crash/
+    acceso: directo
 relaciones:
   - tipo: consecuencia
     id: 1933-hitler

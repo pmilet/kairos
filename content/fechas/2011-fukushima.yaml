@@ -31,6 +31,7 @@ lecturas:
       condiciones vulnerables y los responsables pospusieron
       deliberadamente decisiones que pudieron evitarlo.
     url: https://www.csn.es/documents/10182/136297/Resumen%20ejecutivo
+    acceso: directo
   - tipo: historiografía
     autor: Richard J. Samuels
     obra: "3.11: Disaster and Change in Japan"
@@ -40,6 +41,7 @@ lecturas:
       de siempre y reforzó el statu quo. Casi nadie se movió de sus
       posiciones previas.
     url: https://pacificaffairs.ubc.ca/book-reviews/3-11-disaster-and-change-in-japan-by-richard-j-samuels
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1986-chernobil

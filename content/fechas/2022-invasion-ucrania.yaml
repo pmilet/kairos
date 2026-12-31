@@ -30,6 +30,7 @@ lecturas:
       Lugansk invocando el artículo 51 de la Carta de la ONU, y amenaza
       a quien intervenga.
     url: https://en.wikisource.org/wiki/Address_by_the_President_of_the_Russian_Federation_on_conducting_a_special_military_operation
+    acceso: directo
   - tipo: historiografía
     autor: Serhii Plokhy
     obra: "The Russo-Ukrainian War: The Return of History"
@@ -39,6 +40,7 @@ lecturas:
       separaron tras 1991, una hacia la autocracia y la otra hacia el
       pluralismo, y la guerra nace de esa divergencia.
     url: https://findanexpert.unimelb.edu.au/news/63191-is-nato-to-blame-for-the-russo-ukrainian-war
+    acceso: indirecto
   - tipo: historiografía
     autor: John J. Mearsheimer
     obra: "Why the Ukraine Crisis Is the West's Fault"
@@ -48,6 +50,7 @@ lecturas:
       de Rusia y provocó su reacción. Owen admite que la invasión
       responde a esa ampliación, pero niega que baste para explicarla.
     url: https://millercenter.org/node/86111
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 2014-crimea

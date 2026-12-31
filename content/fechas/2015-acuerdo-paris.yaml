@@ -29,6 +29,7 @@ lecturas:
       El objetivo es mantener el aumento de temperatura muy por debajo
       de 2 °C.
     url: https://unfccc.int/fr/node/13935
+    acceso: directo
   - tipo: historiografía
     autor: Robert Falkner
     obra: "The Paris Agreement and the new logic of international climate politics"
@@ -39,6 +40,7 @@ lecturas:
       aumento progresivo. Empieza una era nueva en la política
       climática.
     url: https://www.lse.ac.uk/GranthamInstitute/wp-content/uploads/2016/10/Falkner_2016_TheParisAgreement.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Jen Iris Allan
     obra: "Dangerous Incrementalism of the Paris Agreement"
@@ -47,6 +49,7 @@ lecturas:
       arriba de Copenhague y Cancún. Como instituciones reempaquetadas,
       puede que no basten para invertir la tendencia.
     url: https://orca.cardiff.ac.uk/id/eprint/119254/1/Forum_Final.pdf
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1997-protocolo-kioto

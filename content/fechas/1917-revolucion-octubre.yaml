@@ -35,6 +35,7 @@ lecturas:
       El Gobierno Provisional ha sido derrocado y el poder ha pasado al
       Comité Militar Revolucionario.
     url: https://www.marxists.org/history/ussr/events/civilwar/history-civil-war/vol2/ch04-5.htm
+    acceso: indirecto
   - tipo: historiografía
     autor: Richard Pipes
     obra: The Russian Revolution
@@ -43,6 +44,7 @@ lecturas:
       No fue una revolución, sino un golpe dado desde arriba por una
       minoría, y sus autores pueden ser juzgados por ello.
     url: https://time.com/4798229/1917-russian-revolution-excerpt
+    acceso: indirecto
   - tipo: historiografía
     autor: Alexander Rabinowitch
     obra: "The Bolsheviks Come to Power: The Revolution of 1917 in Petrograd"
@@ -52,6 +54,7 @@ lecturas:
       partido debatía, dudaba y se adaptaba, y su triunfo no era
       inevitable.
     url: https://cdn-app.haymarketbooks.org/books/994-the-bolsheviks-come-to-power
+    acceso: indirecto
   - tipo: historiografía
     autor: Sean McMeekin
     obra: "The Russian Revolution: A New History"
@@ -61,6 +64,7 @@ lecturas:
       Conviene reconstruirla desde los archivos, tal como la vivieron
       sus actores.
     url: https://time.com/4798229/1917-russian-revolution-excerpt
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1914-sarajevo

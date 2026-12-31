@@ -29,6 +29,7 @@ lecturas:
       Propone amistad y comercio entre los dos países y pide buen trato
       para los náufragos estadounidenses.
     url: https://visualizingcultures.mit.edu/black_ships_and_samurai/presletter.html
+    acceso: directo
   - tipo: historiografía
     autor: John W. Dower
     obra: Black Ships & Samurai
@@ -37,6 +38,7 @@ lecturas:
       Lo que pedía Perry parecía poco. Pero llegaba cuando el vapor y los
       nuevos puertos del Pacífico estaban a punto de cambiar el mundo.
     url: https://visualizingcultures.mit.edu/black_ships_and_samurai/bss_essay01.html
+    acceso: directo
   - tipo: historiografía
     autor: Ronald P. Toby
     obra: "State and Diplomacy in Early Modern Japan: Asia in the Development of the Tokugawa Bakufu"
@@ -45,6 +47,7 @@ lecturas:
       El aislamiento nunca fue tan completo como se suponía. Los shogunes
       tuvieron una política exterior que les daba legitimidad y seguridad.
     url: https://muse.jhu.edu/book/33959
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1808-phaeton

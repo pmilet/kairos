@@ -29,6 +29,7 @@ lecturas:
       dirige uno por uno a terratenientes, comerciantes, funcionarios,
       artesanos y letrados, y les promete el gobierno del emperador.
     url: https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch18_6.html
+    acceso: directo
   - tipo: historiografía
     autor: Vinayak Damodar Savarkar
     obra: The Indian War of Independence of 1857
@@ -38,6 +39,7 @@ lecturas:
       se adelantó a la fecha acordada, y ese adelanto favoreció a los
       ingleses.
     url: https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6260651_000/pages/ldpd_6260651_000_00000116.html
+    acceso: directo
   - tipo: historiografía
     autor: R. C. Majumdar
     obra: The Sepoy Mutiny and the Revolt of 1857
@@ -46,6 +48,7 @@ lecturas:
       La revuelta de 1857 no fue nacional, ni fue una guerra, ni fue de
       independencia.
     url: https://www.tribuneindia.com/2007/20070510/1857/main1.htm
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1757-plassey

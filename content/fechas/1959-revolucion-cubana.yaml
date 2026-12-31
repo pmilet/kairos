@@ -33,6 +33,7 @@ lecturas:
     tesis: >-
       No aceptará otra solución que un gobierno civil.
     url: https://www.historytoday.com/miscellanies/fidel-castro%E2%80%99s-march-victory
+    acceso: indirecto
   - tipo: historiografía
     autor: Ada Ferrer
     obra: "Cuba: An American History"
@@ -42,6 +43,7 @@ lecturas:
       venía de lejos. La historia de Cuba no se entiende sin la de su
       relación con Estados Unidos.
     url: https://www.thenation.com/article/world/ada-ferrer-cuba/
+    acceso: indirecto
   - tipo: historiografía
     autor: Erik Jennische
     obra: "A Review of Cuba: An American History"
@@ -51,6 +53,7 @@ lecturas:
       sistema económico y de partido único creado después, y por qué los
       cubanos protestan y emigran.
     url: https://revista.drclas.harvard.edu/?p=45951
+    acceso: directo
   - tipo: historiografía
     autor: Robert Whitney
     obra: "History or Teleology? Recent Scholarship on Cuba before 1959"
@@ -59,6 +62,7 @@ lecturas:
       La bibliografía sobre la Cuba del siglo XX está tan volcada en
       explicar 1959 que pasa por alto lo que no conduce a esa fecha.
     url: https://cambridge.org/core/services/aop-cambridge-core/content/view/CDDAE9264A63502CF8D7A0C72B7532E9/S0023879100019087a.pdf/history-or-teleology-recent-scholarship-on-cuba-before-1959.pdf
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1898-tratado-paris

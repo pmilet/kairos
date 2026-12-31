@@ -32,6 +32,7 @@ lecturas:
       Alemania fue la principal responsable de la guerra, aunque no la
       única.
     url: https://www.bpb.de/apuz/182558/julikrise-und-kriegsschuld-thesen-und-stand-der-forschung
+    acceso: indirecto
   - tipo: historiografía
     autor: Christopher Clark
     obra: "The Sleepwalkers: How Europe Went to War in 1914"
@@ -40,6 +41,7 @@ lecturas:
       Nadie quería ni preveía lo que iba a desatar. En cada paso había
       varias salidas, y buscar un solo culpable no ayuda a entenderlo.
     url: https://www.irishtimes.com/culture/books/the-path-to-catastrophe-1.555467
+    acceso: indirecto
   - tipo: historiografía
     autor: Annika Mombauer
     obra: "Julikrise und Kriegsschuld: Thesen und Stand der Forschung"
@@ -49,6 +51,7 @@ lecturas:
       contaron. La tesis de Clark gustó en Alemania también porque
       aliviaba la culpa.
     url: https://www.bpb.de/apuz/182558/julikrise-und-kriegsschuld-thesen-und-stand-der-forschung
+    acceso: directo
   - tipo: historiografía
     autor: Alenka Bartulović
     obra: Representing Gavrilo Princip
@@ -57,6 +60,7 @@ lecturas:
       El centenario reavivó en Bosnia-Herzegovina interpretaciones
       enfrentadas del atentado y de su autor.
     url: https://ojs.zrc-sazu.si/traditiones/article/download/7204/6736/18447
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1912-guerra-balcanica

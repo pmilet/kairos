@@ -32,6 +32,7 @@ lecturas:
       ellos con nombre. Lo presenta como punto de partida de un registro,
       no como cifra definitiva.
     url: https://nsarchive2.gwu.edu/NSAEBB/NSAEBB201/
+    acceso: directo
   - tipo: historiografía
     autor: Anuar Israel Ortega Galindo
     obra: La versión oficial sobre el movimiento estudiantil de 1968 y Luis Gutiérrez Oropeza
@@ -40,6 +41,7 @@ lecturas:
       Estudia cómo se construyó la versión oficial: la violencia se
       justificó como respuesta a una conspiración internacional.
     url: https://cienciashumanasyeconomicas.medellin.unal.edu.co/Boletin-2018-01/8Articulo_La_version_oficial_sobre_el_movimiento_estudiantil_de_1968_1.pdf
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1968-mayo-frances

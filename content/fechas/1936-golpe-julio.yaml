@@ -37,6 +37,7 @@ lecturas:
       Más de cuarenta aviones, con bombas, combustible y ametralladoras,
       por unos 39 millones de liras.
     url: https://www.publico.es/politica/julio-1936-mussolini-vende-armas.html
+    acceso: indirecto
   - tipo: historiografía
     autor: Ángel Viñas
     obra: ¿Quién quiso la guerra civil? Historia de una conspiración
@@ -46,6 +47,7 @@ lecturas:
       militares y buscaron el apoyo de Mussolini, aun a riesgo de
       provocar una guerra. Franco no fue el cabecilla.
     url: https://ojs.ehu.eus/index.php/HC/article/download/22553/20310
+    acceso: indirecto
   - tipo: historiografía
     autor: Stanley G. Payne
     obra: "El camino al 18 de julio: la erosión de la democracia en España"
@@ -54,6 +56,7 @@ lecturas:
       La democracia se fue deteriorando entre diciembre de 1935 y julio
       de 1936. La guerra no fue inevitable hasta casi el último momento.
     url: https://www.goodreads.com/book/show/29589794
+    acceso: indirecto
   - tipo: historiografía
     autor: Julián Casanova
     obra: "The summer of 1936"
@@ -62,6 +65,7 @@ lecturas:
       Donde la rebelión fue aplastada, lo decisivo fue la alianza entre
       fuerzas de seguridad leales y militantes de partidos y sindicatos.
     url: https://www.taylorfrancis.com/chapters/mono/10.4324/9780203022801-10/summer-1936-juli%C3%A1n-casanova
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1931-republica-espanola

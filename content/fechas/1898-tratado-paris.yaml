@@ -27,6 +27,7 @@ lecturas:
       España renuncia a su soberanía sobre Cuba y cede a Estados Unidos
       Puerto Rico, Guam y el archipiélago filipino.
     url: https://www.ruhr-uni-bochum.de/gna/Quellensammlung/07/07_treatyofpeacewithspain_1898.htm
+    acceso: directo
   - tipo: historiografía
     autor: María Dolores Elizalde Pérez-Grueso
     obra: "Balance del 98. Un punto de inflexión en la modernización de España… o la desdramatización de una derrota"
@@ -35,6 +36,7 @@ lecturas:
       élites, y hoy se lee como punto de inflexión en una modernización
       que comparte rasgos con la de otros países europeos.
     url: https://www.cepc.es/sites/default/files/2023-04/26601mariadoloreselizaldeperez-grueso.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Juan Pan-Montojo (coord.)
     obra: "Más se perdió en Cuba. España, 1898 y la crisis de fin de siglo"
@@ -44,6 +46,7 @@ lecturas:
       consecuencias ocupan casi todo el libro, y la guerra colonial, unas
       pocas páginas.
     url: https://www.revistadelibros.com/la-guerra-de-cuba-1898/?pdf=6366
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1895-guerra-cuba

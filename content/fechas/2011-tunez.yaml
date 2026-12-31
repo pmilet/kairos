@@ -30,6 +30,7 @@ lecturas:
       El día de la revolución es el 17 de diciembre y no el 14 de enero.
       La explosión empezó en Sidi Bouzid, y la revolución sigue abierta.
     url: https://www.africanews.com/2021/12/03/tunisia-president-saied-changes-revolution-commemoration-date-to-december-17/
+    acceso: indirecto
   - tipo: historiografía
     autor: Guillaume Mazeau
     obra: Revolutionary Roundup
@@ -40,6 +41,7 @@ lecturas:
       local, que muchos tunecinos vivieron como una segunda
       independencia.
     url: https://mail.laviedesidees.fr/Revolutionary-Roundup
+    acceso: directo
 relaciones:
   - tipo: consecuencia
     id: 2011-guerra-siria

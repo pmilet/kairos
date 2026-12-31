@@ -24,6 +24,18 @@ describe('validarAtlas', () => {
     expect(errores(a).join()).toMatch(/enlazar su fuente/);
   });
 
+  it('rechaza un enlace que no dice si abre la obra o a un tercero', () => {
+    const a = atlasDePrueba();
+    delete a.fichas[0].lecturas[0].acceso;
+    expect(errores(a).join()).toMatch(/directo o indirecto/);
+  });
+
+  it('rechaza un acceso declarado sin enlace', () => {
+    const a = atlasDePrueba();
+    delete a.fichas[0].lecturas[0].url;
+    expect(errores(a).join()).toMatch(/acceso sin enlace/);
+  });
+
   it('rechaza ids duplicados entre fichas y contexto', () => {
     const a = atlasDePrueba();
     a.contexto[0].id = '751-talas';

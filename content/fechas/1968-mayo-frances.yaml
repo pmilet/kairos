@@ -28,6 +28,7 @@ lecturas:
       generacional: borró la violencia policial, sacó a los obreros de la
       imagen y eliminó el antiimperialismo y la huella de Argelia y Vietnam.
     url: https://press.uchicago.edu/ucp/books/book/chicago/M/bo3644914.html
+    acceso: indirecto
   - tipo: historiografía
     autor: Michelle Zancarini-Fournel
     obra: Le moment 68. Une histoire contestée
@@ -36,6 +37,7 @@ lecturas:
       El «momento 68» dejó una huella honda y duradera en la historia
       reciente y en la memoria colectiva de Francia.
     url: https://news.cnrs.fr/node/1281
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1962-argelia

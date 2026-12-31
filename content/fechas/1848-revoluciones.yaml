@@ -28,6 +28,7 @@ lecturas:
       los obreros han dejado de ser políticas para hacerse sociales, y de
       que duermen sobre un volcán.
     url: https://www.gutenberg.org/ebooks/37892
+    acceso: directo
   - tipo: historiografía
     autor: Christopher Clark
     obra: "Why should we think about the Revolutions of 1848 now?"
@@ -37,6 +38,7 @@ lecturas:
       Europa. Se vivió como un hecho europeo y fueron los historiadores
       de cada nación quienes la repartieron después.
     url: https://www.lrb.co.uk/v41/n05/christopher-clark/why-should-we-think-about-the-revolutions-of-1848-now
+    acceso: directo
   - tipo: historiografía
     autor: Edgar Straehle
     obra: "1848, una revolución europea"
@@ -46,6 +48,7 @@ lecturas:
       sin emblemas propios y la memoria la ha tratado peor que a otras
       revoluciones.
     url: https://nuso.org/articulo/312-1848-una-revolucion-europea/
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1830-julio

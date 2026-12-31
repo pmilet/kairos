@@ -33,7 +33,8 @@ lecturas:
       Propone un sistema de información distribuido, basado en
       hipertexto, para enlazar y consultar documentos entre ordenadores
       distintos.
-    url: https://www.w3.org/History.html
+    url: https://www.w3.org/History/1989/proposal.html
+    acceso: directo
   - tipo: fuente
     autor: Walter Hoogland y Helmut Weber
     obra: Declaración del CERN que pone la web en el dominio público
@@ -42,6 +43,7 @@ lecturas:
       La tecnología de la web podrá usarla cualquiera, sin pagar nada al
       CERN.
     url: https://home.cern/30-years-free-and-open-web/
+    acceso: indirecto
   - tipo: historiografía
     autor: CERN
     obra: A short history of the Web
@@ -50,6 +52,7 @@ lecturas:
       compartieran información de forma automática. Fue la liberación
       del software lo que le permitió crecer.
     url: https://home.cern/science/computing/the-birth-of-the-web/short-history-web/
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1968-engelbart

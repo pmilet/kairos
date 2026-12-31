@@ -31,8 +31,10 @@ lecturas:
     obra: Discurso «Cita con el destino»
     ref: "Asamblea Constituyente, Nueva Delhi, noche del 14 al 15 de agosto de 1947"
     tesis: >-
-      Al dar la medianoche, mientras el mundo duerme, la India despierta
-      a la vida y a la libertad.
+      La medianoche marca el despertar de la India a la libertad. Ahora
+      toca acabar con la pobreza, la ignorancia y la desigualdad.
+    url: https://sourcebooks.web.fordham.edu/mod/1947nehru1.asp
+    acceso: directo
   - tipo: historiografía
     autor: Yasmin Khan
     obra: "The Great Partition: The Making of India and Pakistan"
@@ -42,6 +44,7 @@ lecturas:
       tenían prisa por irse, se barajaron otras salidas, y la violencia
       la sufrieron quienes no habían decidido nada.
     url: https://www.lrb.co.uk/v31/n01/siddhartha-deb/enemy-citizens
+    acceso: indirecto
   - tipo: historiografía
     autor: Ayesha Jalal
     obra: "The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan"
@@ -51,6 +54,7 @@ lecturas:
       baza de negociación; la Partición fue menos una necesidad política
       que una tragedia.
     url: https://www.dawn.com/news/2032205
+    acceso: indirecto
   - tipo: historiografía
     autor: Vazira Zamindar
     obra: The Long Partition and the Making of Modern South Asia
@@ -60,6 +64,7 @@ lecturas:
       de después: burocracia, fronteras y una ciudadanía que acabó atada
       a la religión.
     url: https://www.lrb.co.uk/v31/n01/siddhartha-deb/enemy-citizens
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1857-rebelion-india

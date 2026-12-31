@@ -36,6 +36,7 @@ lecturas:
       El ejército se declara neutral en la disputa política y devuelve
       las tropas a sus cuarteles.
     url: https://www.brookings.edu/articles/the-iranian-revolution-a-timeline-of-events
+    acceso: indirecto
   - tipo: historiografía
     autor: Charles Kurzman
     obra: The Unthinkable Revolution in Iran
@@ -45,6 +46,7 @@ lecturas:
       debía haber ocurrido. Toda explicación retrospectiva falla: lo
       impensable se hizo posible cuando la gente empezó a pensarlo.
     url: https://www.timeshighereducation.com/node/84406
+    acceso: indirecto
   - tipo: historiografía
     autor: Siavush Randjbar-Daemi
     obra: "Return of the Ayatollah: Iran's Islamic Revolution"
@@ -55,6 +57,7 @@ lecturas:
       amplio, con un componente armado decisivo, del que Jomeini se
       adueñó en unos tres años.
     url: https://www.historytoday.com/archive/feature/return-ayatollah-irans-islamic-revolution
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1973-yom-kipur

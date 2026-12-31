@@ -28,6 +28,7 @@ lecturas:
       La ópera cuenta la revuelta de los napolitanos contra el dominio
       español. Su dúo patriótico fue coreado por el público de Bruselas.
     url: https://en.wikipedia.org/wiki/La_muette_de_Portici
+    acceso: indirecto
   - tipo: historiografía
     autor: Henri Pirenne
     obra: Histoire de Belgique
@@ -45,6 +46,7 @@ lecturas:
       sentimiento nacional belga. No hay que confundir el nacimiento del
       Estado con el del sentimiento.
     url: https://dbnl.org/tekst/_sep001200101_01/_sep001200101_01_0096.php
+    acceso: indirecto
   - tipo: historiografía
     autor: François Perin
     obra: "Y a-t-il une nation belge ?"
@@ -53,6 +55,7 @@ lecturas:
       Es dudoso que hubiera una nación belga antes de 1830. Esa nación no
       ha existido siempre ni existirá siempre.
     url: https://orbi.uliege.be/bitstream/2268/248357/1/pusl-5559.pdf
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1814-viena

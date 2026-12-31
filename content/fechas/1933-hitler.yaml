@@ -31,6 +31,7 @@ lecturas:
       Lo anota como algo casi soñado: la sede del poder en Berlín ya es
       suya.
     url: https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/dossier-nationalsozialismus/328591/machteroberung/
+    acceso: indirecto
   - tipo: historiografía
     autor: Henry Ashby Turner
     obra: "Hitler's Thirty Days to Power: January 1933"
@@ -39,6 +40,7 @@ lecturas:
       Nada lo hacía inevitable. Hitler ni tomó el poder ni lo ganó en
       las urnas: se lo dieron quienes creían poder controlarlo.
     url: https://www.kirkusreviews.com/book-reviews/a/caspar-peter-schweizer-weinberger-2/hitlers-thirty-days-to-power-january-1933
+    acceso: indirecto
   - tipo: historiografía
     autor: Friedrich Verlag, revista de didáctica de la historia
     obra: "«Machtergreifung», «Machtübernahme», «Machtübertragung»"
@@ -47,6 +49,7 @@ lecturas:
       foco en quienes entregaron el poder. Los dos enfoques no tienen
       por qué excluirse.
     url: https://www.friedrich-verlag.de/friedrich-plus/sekundarstufe/geschichte/methodik-didaktik/machtergreifung-machtuebernahme-machtuebertragung-10009
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1929-crac

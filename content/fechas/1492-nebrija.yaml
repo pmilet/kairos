@@ -34,6 +34,7 @@ lecturas:
       hasta el siglo XVIII. Tampoco fue la primera gramática de una lengua
       europea moderna, como suele decirse.
     url: https://ddd.uab.cat/pub/elies/elies_a2002v16/elies_a2002v16a13/elies_a2002v16a13.html
+    acceso: directo
   - tipo: historiografía
     autor: Javier Espino Martín
     obra: "De Europa a América: el latín de Nebrija, «compañero del imperio»"
@@ -43,6 +44,7 @@ lecturas:
       un mito. La que viajó de verdad fue la latina, las Introductiones
       Latinae, modelo de las gramáticas de las lenguas americanas.
     url: https://revistas-filologicas.unam.mx/nouatellus/index.php/nt/article/download/1077/1769/2253
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1492-granada

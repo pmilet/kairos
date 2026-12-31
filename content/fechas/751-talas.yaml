@@ -24,6 +24,7 @@ lecturas:
       Prisioneros chinos capturados por Ziyad ibn Salih introdujeron la
       fabricación de papel en Samarcanda tras la batalla.
     url: https://www.aliomarermes.co.uk/blogs/islamic-science-medicine/revolution-by-the-ream-1
+    acceso: indirecto
   - tipo: historiografía
     autor: Jonathan M. Bloom
     obra: Paper Before Print
@@ -33,6 +34,7 @@ lecturas:
       Samarcanda décadas antes de 751. Aun así, Bloom no descarta del todo
       la historia.
     url: https://iranicaonline.org/articles/paper-and-papermaking
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 750-zab

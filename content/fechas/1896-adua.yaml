@@ -29,6 +29,7 @@ lecturas:
       asuntos exteriores a través de Italia. Las dos versiones no dicen
       lo mismo, y de ahí sale la guerra.
     url: https://en.wikipedia.org/wiki/Battle_of_Adwa
+    acceso: indirecto
   - tipo: historiografía
     autor: Raymond Jonas
     obra: "The Battle of Adwa: African Victory in the Age of Empire"
@@ -37,6 +38,7 @@ lecturas:
       Al defender su independencia, Etiopía reabrió cuestiones de raza e
       imperio que se daban por cerradas.
     url: https://history.washington.edu/research/books/battle-adwa-african-victory-age-empire
+    acceso: indirecto
   - tipo: historiografía
     autor: Bahru Zewde
     obra: "Adwa: «A Milestone in the Creation of Modern Ethiopia»"
@@ -45,6 +47,7 @@ lecturas:
       Pocos hechos han marcado tanto el rumbo posterior de Etiopía como
       esta victoria.
     url: https://journals.codesria.org/index.php/arb/article/download/4865/5165
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1885-conferencia-berlin

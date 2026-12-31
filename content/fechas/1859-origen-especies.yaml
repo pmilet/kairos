@@ -26,7 +26,8 @@ lecturas:
     tesis: >-
       El libro entero es un solo argumento: las especies comparten
       antepasados y han cambiado con el tiempo por selección natural.
-    url: https://en.wikipedia.org/wiki/On_the_Origin_of_Species
+    url: https://www.gutenberg.org/ebooks/1228
+    acceso: directo
   - tipo: historiografía
     autor: Peter J. Bowler
     obra: "The Non-Darwinian Revolution: Reinterpreting a Historical Myth"
@@ -36,6 +37,7 @@ lecturas:
       mayoría no eran darwinistas. La «revolución darwiniana» inmediata
       es, para él, un mito histórico.
     url: https://muse.jhu.edu/article/650211/pdf
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1735-linneo

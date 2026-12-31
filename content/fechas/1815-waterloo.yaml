@@ -24,6 +24,7 @@ lecturas:
       Presenta Waterloo como la victoria de Wellington sobre Napoleón, un
       logro sin igual en los anales del país.
     url: https://blog.oup.com/2015/06/remember-battle-waterloo/
+    acceso: indirecto
   - tipo: historiografía
     autor: Alan Forrest
     obra: Waterloo
@@ -33,6 +34,7 @@ lecturas:
       Bretaña quedó unida a la identidad nacional durante un siglo; en los
       demás nunca alcanzó ese rango.
     url: https://www.nam.ac.uk/whats-on/battle-waterloo-national-memory
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1812-rusia
