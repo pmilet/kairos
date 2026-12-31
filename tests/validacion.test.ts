@@ -54,7 +54,7 @@ describe('validarAtlas', () => {
 
   it('rechaza entidades con el intervalo invertido', () => {
     const a = atlasDePrueba();
-    a.entidades[0] = { nombre: 'Reino imposible', desde: 800, hasta: 700 };
+    a.entidades[0] = { nombre: 'Reino imposible', region: 'Europa', desde: 800, hasta: 700 };
     expect(errores(a).join()).toMatch(/después de terminar/);
   });
 

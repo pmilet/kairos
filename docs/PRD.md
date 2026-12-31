@@ -182,13 +182,14 @@ El mapa dibuja el territorio de las entidades vigentes en el año, debajo de los
 La fuente nombra los territorios en inglés y de forma distinta según la foto (`Castile`, `Castille`, `Spain`). Cada entidad de `content/entidades.yaml` lista en `mapa` los nombres que la fuente le da:
 
 ```yaml
-- { nombre: Corona de Castilla, desde: 1230, hasta: 1715, mapa: ["Castile", "Castille", "Spain"] }
+- { nombre: Corona de Castilla, region: Iberia, desde: 1230, hasta: 1715, mapa: ["Castile", "Castille", "Spain"] }
 ```
 
 - Un territorio es de la entidad que lo nombra. Si ninguna lo nombra pero sí a su señor, se le atribuye como **dependiente** y se colorea más tenue.
 - Dos entidades pueden compartir territorio: la colonia y el estado que la sucede el mismo año.
 - Una entidad sin `mapa`, o cuyo territorio no está en la foto que toca, sigue en la lista con un punto hueco, y al elegirla se dice que no aparece. Pasa con lo que nace después de la foto (el califato abasí en 751, visto con las fronteras de 700) y con lo que la fuente no distingue (los dos Vietnam, Biafra, la Confederación Germánica).
 - Las vigencias salen de nuestro contenido, no de la fuente, que solo dice quién aparece en cada foto.
+- Cada entidad lleva una región de la misma lista cerrada que los eventos. La lista de entidades vigentes se agrupa por región: con más de ocho entidades las regiones salen plegadas, cada una con sus nombres en una línea, y se despliegan al tocarlas o al elegir en el mapa un territorio suyo.
 - El build comprueba que cada nombre de `mapa` existe en alguna foto.
 
 Desajustes conocidos de la fuente, que el contenido no corrige:
