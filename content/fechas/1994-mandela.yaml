@@ -34,6 +34,7 @@ lecturas:
       de la que toda la humanidad se sienta orgullosa. Ha llegado el
       momento de curar las heridas.
     url: https://www.history.com/this-day-in-history/may-10/nelson-mandela-inaugurated
+    acceso: indirecto
   - tipo: historiografía
     autor: Christopher Saunders
     obra: "Negotiation, Transition and Freedom, capítulo 1"
@@ -43,6 +44,7 @@ lecturas:
       términos relativos y, a la vez, un compromiso: el nuevo gobierno
       mantuvo en lo esencial la política económica.
     url: https://www.sahistory.org.za/archive/book-6-negotiation-transition-and-freedom-chapter-1-transition-context-christopher-saunders
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1990-mandela-libre

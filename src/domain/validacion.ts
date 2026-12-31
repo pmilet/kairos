@@ -41,6 +41,11 @@ export function validarAtlas(crudo: unknown): ResultadoValidacion {
       errores.push(`${f.id}: al menos una lectura debe enlazar su fuente (url)`);
     }
 
+    for (const l of f.lecturas) {
+      if (l.url && !l.acceso) errores.push(`${f.id}: la lectura de ${l.autor} enlaza sin decir si el acceso es directo o indirecto`);
+      if (!l.url && l.acceso) errores.push(`${f.id}: la lectura de ${l.autor} declara acceso sin enlace`);
+    }
+
     const vistos = new Set<string>();
     for (const r of f.relaciones) {
       if (r.id === f.id) {

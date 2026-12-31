@@ -33,6 +33,7 @@ lecturas:
       su vida la lealtad del pueblo y que otros volverán a abrir el
       camino hacia una sociedad mejor.
     url: https://es.wikisource.org/wiki/%C3%9Altima_alocuci%C3%B3n_de_Salvador_Allende
+    acceso: directo
   - tipo: fuente
     autor: Senado de Estados Unidos, Comité Church
     obra: "Covert Action in Chile, 1963–1973"
@@ -42,6 +43,7 @@ lecturas:
       una década. No hay pruebas de participación directa en el golpe de
       1973.
     url: https://www.intelligence.senate.gov/sites/default/files/94chile.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Tanya Harmer
     obra: "Allende's Chile and the Inter-American Cold War"
@@ -51,6 +53,7 @@ lecturas:
       con dinámica propia, no un reflejo del pulso entre las dos
       superpotencias.
     url: https://researchonline.lse.ac.uk/id/eprint/41549
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1970-allende

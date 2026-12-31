@@ -32,6 +32,7 @@ lecturas:
       como respuesta a Pearl Harbor. Amenaza con destruir por completo
       la capacidad japonesa de hacer la guerra.
     url: https://history.state.gov/historicaldocuments/frus1945v06/d401
+    acceso: directo
   - tipo: historiografía
     autor: Gar Alperovitz
     obra: "Atomic Diplomacy: Hiroshima and Potsdam"
@@ -41,6 +42,7 @@ lecturas:
       sirvió ante todo como arma diplomática frente a la Unión
       Soviética.
     url: https://ahf.nuclearmuseum.org/ahf/history/debate-over-bomb-annotated-bibliography/
+    acceso: indirecto
   - tipo: historiografía
     autor: Richard B. Frank
     obra: "Downfall: The End of the Imperial Japanese Empire"
@@ -48,6 +50,7 @@ lecturas:
     tesis: >-
       Antes de Hiroshima los japoneses no estaban cerca de rendirse.
     url: https://ahf.nuclearmuseum.org/ahf/history/debate-over-bomb-annotated-bibliography/
+    acceso: indirecto
   - tipo: historiografía
     autor: Tsuyoshi Hasegawa
     obra: "The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?"
@@ -57,6 +60,7 @@ lecturas:
       rendirse, y Nagasaki apenas contó. Ninguna fue un golpe definitivo
       por sí sola.
     url: https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/0E9580B3E03434472A15432EB6D8AE05/S1557466007021742a.pdf/the-atomic-bombs-and-the-soviet-invasion-what-drove-japans-decision-to-surrender.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Alex Wellerstein
     obra: Counting the dead at Hiroshima and Nagasaki
@@ -66,6 +70,7 @@ lecturas:
       de 1977, y la segunda casi dobla a la primera. No hay razón
       objetiva para quedarse con una.
     url: https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1941-pearl-harbor

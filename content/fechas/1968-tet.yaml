@@ -32,6 +32,7 @@ lecturas:
       La prensa dramatizó en exceso combates de pequeña escala y los
       presentó como grandes derrotas estadounidenses.
     url: https://www.pbs.org/newshour/world/the-campaign-that-changed-how-americans-saw-the-vietnam-war
+    acceso: indirecto
   - tipo: historiografía
     autor: Daniel C. Hallin
     obra: "The Uncensored War: The Media and Vietnam"
@@ -40,6 +41,7 @@ lecturas:
       La cobertura siguió en lo esencial la agenda política de Washington
       y pesó poco en la opinión pública.
     url: https://vtechworks.lib.vt.edu/server/api/core/bitstreams/c88fcc84-32af-432b-bc53-4875614f2301/content
+    acceso: indirecto
   - tipo: historiografía
     autor: Edwin E. Moïse
     obra: "The Myths of Tet: The Most Misunderstood Event of the Vietnam War"
@@ -49,6 +51,7 @@ lecturas:
       inteligencia militar, presionada durante 1967 para rebajar la fuerza
       del enemigo y demostrar que la guerra se ganaba.
     url: https://muse.jhu.edu/book/56914
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1964-tonkin

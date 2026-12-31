@@ -32,6 +32,7 @@ lecturas:
       está dispuesto a establecer relaciones diplomáticas con otros
       gobiernos.
     url: https://www.marxists.org/reference/archive/mao/works/1949/10/01.htm
+    acceso: directo
   - tipo: historiografía
     autor: Joseph W. Esherick
     obra: Ten Theses on the Chinese Revolution
@@ -40,6 +41,7 @@ lecturas:
       Hay que romper la barrera de 1949 y dejar de escribir la
       revolución como si hubiera sido inevitable.
     url: https://fairbank.fas.harvard.edu/events/joseph-esherick-rethinking-the-chinese-revolution/
+    acceso: indirecto
   - tipo: historiografía
     autor: Paul A. Cohen
     obra: The 1949 Divide in Chinese History
@@ -49,6 +51,7 @@ lecturas:
       revela. Buena parte de la obra inicial de la República Popular
       respondía a una agenda china compartida con los nacionalistas.
     url: https://muse.jhu.edu/journals/journal_of_colonialism_and_colonial_history/v005/5.1hershatter.html
+    acceso: indirecto
   - tipo: historiografía
     autor: Odd Arne Westad
     obra: "Decisive Encounters: The Chinese Civil War, 1946–1950"
@@ -58,6 +61,7 @@ lecturas:
       militar, lo político y lo diplomático. No estaba escrita de
       antemano.
     url: https://muse.jhu.edu/article/171166
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1927-shanghai

@@ -31,6 +31,7 @@ lecturas:
       pasos fronterizos. A la pregunta de cuándo, responde que
       enseguida, sin demora.
     url: https://blogs.loc.gov/international-collections/2019/11/the-rise-and-fall-of-the-berlin-wall/
+    acceso: indirecto
   - tipo: historiografía
     autor: Mary Elise Sarotte
     obra: "The Collapse: The Accidental Opening of the Berlin Wall"
@@ -40,6 +41,7 @@ lecturas:
       oficiales descontentos y jerarcas torpes. No fue la culminación de
       la diplomacia entre potencias.
     url: https://origins.osu.edu/review/and-walls-came-tumbling-down-history-contingency-and-happenstance
+    acceso: indirecto
   - tipo: historiografía
     autor: Hans-Hermann Hertle
     obra: "Sofort, unverzüglich. Die Chronik des Mauerfalls"
@@ -48,6 +50,7 @@ lecturas:
       Pocas horas después del anuncio, los berlineses del Este que se
       agolpaban en la frontera forzaron su apertura.
     url: https://www.bpb.de/system/files/dokument_pdf/Leseprobe_Hertle%20Sofort%20unverz%C3%BCglich.pdf
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1985-gorbachov

@@ -27,6 +27,7 @@ lecturas:
       Escrito tres años después, da como cifra más aceptada la de 50.000
       familias expulsadas y cuenta el destino de los exiliados.
     url: https://sourcebooks.web.fordham.edu/jewish/1492-jews-spain1.asp
+    acceso: directo
   - tipo: historiografía
     autor: Henry Kamen
     obra: Estimación recogida en «Jews, Expulsion of (Spain; Portugal)»
@@ -35,6 +36,7 @@ lecturas:
       Rebaja las cifras tradicionales: calcula que en Castilla no había más
       de 70.000 judíos.
     url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jews-expulsion-spain-portugal
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1478-inquisicion

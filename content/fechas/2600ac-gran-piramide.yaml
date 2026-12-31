@@ -35,6 +35,8 @@ lecturas:
     tesis: >-
       Keops hundió Egipto en la miseria y obligó a cien mil hombres, en
       turnos de tres meses, a trabajar veinte años en la pirámide.
+    url: https://www.gutenberg.org/ebooks/2707
+    acceso: directo
   - tipo: historiografía
     autor: Pierre Tallet y Mark Lehner
     obra: "The Red Sea Scrolls: How Ancient Papyri Reveal the Secrets of the Pyramids"
@@ -43,3 +45,4 @@ lecturas:
       Los papiros son un testimonio de primera mano de quienes construyeron
       la pirámide y muestran la obra como una empresa del Estado.
     url: https://www.lrb.co.uk/the-paper/v47/n08/robert-cioffi/in-gold-and-lapis-lazuli
+    acceso: indirecto

@@ -30,6 +30,7 @@ lecturas:
       Los autores fueron una célula yihadista. No hubo conexión alguna
       entre ella y ETA.
     url: https://maldita.es/malditobulo/20240310/atentado-11-M-20-anos-historia-espana-datos-claves/
+    acceso: indirecto
   - tipo: historiografía
     autor: Diego Iturriaga Barco
     obra: "Más que cuatro días: los 11-14 M"
@@ -40,6 +41,7 @@ lecturas:
       a buena parte del PSOE. El atentado fue decisivo en el resultado,
       aunque no su única causa.
     url: https://dialnet.unirioja.es/descarga/articulo/4847534.pdf
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 2001-11-s

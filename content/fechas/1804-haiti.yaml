@@ -26,6 +26,8 @@ lecturas:
     tesis: >-
       Declara rota para siempre la dependencia de Francia y devuelve al
       país su nombre indígena.
+    url: https://today.duke.edu/showcase/haitideclaration/declarationstext.html
+    acceso: directo
   - tipo: historiografía
     autor: Michel-Rolph Trouillot
     obra: "Silencing the Past: Power and the Production of History"
@@ -35,6 +37,7 @@ lecturas:
       sucedía. Todo relato histórico omite partes del pasado, y los
       archivos suelen silenciar a los vencidos.
     url: https://muse.jhu.edu/article/543191
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1791-saint-domingue

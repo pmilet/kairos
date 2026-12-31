@@ -34,6 +34,7 @@ lecturas:
       idea de Asia, y el Nuevo Mundo es una construcción posterior del
       pensamiento europeo.
     url: https://doi.org/10.30554/escribania.v24i1.5532
+    acceso: indirecto
   - tipo: historiografía
     autor: Patrick Boucheron
     obra: Quand l'histoire fait dates, episodio sobre 1492
@@ -42,6 +43,7 @@ lecturas:
       Toma 1492 como la bisagra convencional entre Edad Media y modernidad
       y examina cómo la memoria ha fabricado esa fecha.
     url: https://tv.apple.com/gb/show/dates-that-made-history/umc.cmc.6za2gj0gchhoev191uhaa8w36
+    acceso: indirecto
   - tipo: historiografía
     autor: Sergio Díaz
     obra: Celebrar la raza. De la conmemoración del IV Centenario a la institucionalización del «12 de octubre» en la Argentina
@@ -50,6 +52,7 @@ lecturas:
       Sigue el paso de la conmemoración de 1892 a la fiesta nacional
       argentina de 1917 y cómo la idea de «raza» condicionó su sentido.
     url: https://revele.uncoma.edu.ar/index.php/historia/article/download/3531/pdf/64093
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1492-santa-fe

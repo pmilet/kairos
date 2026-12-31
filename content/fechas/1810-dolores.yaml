@@ -27,6 +27,7 @@ lecturas:
       Propone solemnizar cada 16 de septiembre como aniversario del día en
       que se alzó la voz de la independencia.
     url: https://www.mediotiempo.com/otros-mundos/por-que-celebramos-la-independencia-de-mexico-el-15-de-septiembre
+    acceso: indirecto
   - tipo: historiografía
     autor: Carlos Herrejón
     obra: "Declaraciones en «Grito de Dolores: 5 mitos y verdades»"
@@ -37,6 +38,7 @@ lecturas:
       El 27 de septiembre se suprimió más tarde por motivos políticos e
       ideológicos.
     url: https://laopinion.com/2025/09/15/grito-de-dolores-5-mitos-y-verdades-del-hito-que-marca-el-inicio-de-la-independencia-de-mexico/
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1808-bayona

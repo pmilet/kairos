@@ -34,6 +34,7 @@ lecturas:
       de las otras y crean la Comunidad de Estados Independientes en
       lugar de la Unión Soviética.
     url: https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union
+    acceso: indirecto
   - tipo: historiografía
     autor: Serhii Plokhy
     obra: "The Last Empire: The Final Days of the Soviet Union"
@@ -43,6 +44,7 @@ lecturas:
       mientras este resistía a los movimientos independentistas. Lo
       decisivo ocurrió en las repúblicas, y sobre todo en Ucrania.
     url: https://wcfia.harvard.edu/publications/last-empire-final-days-soviet-union
+    acceso: indirecto
   - tipo: historiografía
     autor: Lewis Siegelbaum
     obra: The End of the Soviet Union
@@ -52,6 +54,7 @@ lecturas:
       precipitó la disolución. Diciembre fue el mes de los golpes
       mortales, empezando por el referéndum ucraniano.
     url: https://soviethistory.msu.edu/1991/end-of-the-soviet-union/
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1985-gorbachov

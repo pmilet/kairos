@@ -28,6 +28,7 @@ lecturas:
       Acusa uno por uno a los militares que condenaron a un inocente y
       encubrieron al culpable, y asume que lo procesarán por decirlo.
     url: https://www.gutenberg.org/ebooks/76045
+    acceso: directo
   - tipo: historiografía
     autor: Christophe Charle
     obra: "Naissance des « intellectuels », 1880-1900"
@@ -37,6 +38,7 @@ lecturas:
       una vanguardia que desafía el orden establecido. Las ambigüedades
       del concepto venían de antes.
     url: https://www.ihmc.ens.psl.eu/Birth-of-the-Intellectuals-1880-1900
+    acceso: indirecto
   - tipo: historiografía
     autor: Joseph Jurt
     obra: "Au nom de la vérité et de la justice. Les valeurs littéraires dans le champ politique au moment de l'affaire Dreyfus"
@@ -45,6 +47,7 @@ lecturas:
       político. A la vez, 1898 empieza con disturbios antisemitas, y Zola
       reprocha al gobierno no hacer nada contra quienes los alientan.
     url: https://freidok.uni-freiburg.de/dnb/download/10667
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1871-imperio-aleman

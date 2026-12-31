@@ -34,6 +34,7 @@ lecturas:
       el desorden. Es una conspiración planificada para negar la
       dirección del Partido.
     url: https://www.pbs.org/wgbh/frontline/article/timeline-tiananmen-square
+    acceso: indirecto
   - tipo: fuente
     autor: Amnistía Internacional
     obra: Informe sobre las muertes de civiles en Pekín desde el 3 de junio de 1989
@@ -43,6 +44,7 @@ lecturas:
       Muxidi a Xidan. La represión posterior hace imposible establecer
       el número real de muertos.
     url: https://www.amnesty.org/en/wp-content/uploads/2024/08/ASA170601989ENGLISH.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Jeremy Brown
     obra: "June Fourth: The Tiananmen Protests and Beijing Massacre of 1989"
@@ -52,6 +54,7 @@ lecturas:
       que sacarla de la plaza, llevarla a las avenidas y callejones de
       Pekín y situar las protestas a escala nacional.
     url: https://www.cambridge.org/core/books/june-fourth/16298ECC22F7199BF4F757E14A005874
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1978-reformas-deng

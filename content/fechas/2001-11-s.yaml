@@ -30,6 +30,7 @@ lecturas:
       que llevaba tiempo creciendo. Fallaron la política, la gestión y
       los medios, y sobre todo la imaginación.
     url: https://www.9-11commission.gov/report/911Report_Statement.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Mary L. Dudziak (ed.)
     obra: "September 11 in History: A Watershed Moment?"
@@ -39,6 +40,7 @@ lecturas:
       afirmar que había cambiado, porque sirvió para justificar medidas
       que debilitaron la legitimidad democrática.
     url: https://dukeupress.edu/september-11-in-history
+    acceso: indirecto
   - tipo: historiografía
     autor: Joanne Meyerowitz
     obra: No clean break
@@ -48,6 +50,7 @@ lecturas:
       contra guerras largas. El hilo común es que el 11 de septiembre no
       partió la historia en dos.
     url: https://news.yale.edu/2021/09/09/no-clean-break
+    acceso: directo
 relaciones:
   - tipo: consecuencia
     id: 2003-invasion-irak

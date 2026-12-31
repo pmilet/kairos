@@ -38,7 +38,8 @@ lecturas:
       Proclama un Estado judío en la Tierra de Israel, abierto a la
       inmigración judía, y promete igualdad de derechos a todos sus
       habitantes.
-    url: https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence
+    url: https://avalon.law.yale.edu/20th_century/israel.asp
+    acceso: directo
   - tipo: historiografía
     autor: Benny Morris
     obra: The Birth of the Palestinian Refugee Problem Revisited
@@ -48,6 +49,7 @@ lecturas:
       traslado. El problema de los refugiados nació de la guerra, no de
       un plan.
     url: https://www.cambridge.org/core/books/birth-of-the-palestinian-refugee-problem-revisited/8AE72A6813CEA7DDDE8F9386313F0D97
+    acceso: indirecto
   - tipo: historiografía
     autor: Ilan Pappé
     obra: The Ethnic Cleansing of Palestine
@@ -56,6 +58,7 @@ lecturas:
       Los dirigentes sionistas se proponían desplazar a la mayor parte
       de los árabes palestinos. Fue una limpieza étnica.
     url: https://www.wikipedia.org/wiki/Causes_of_the_1948_Palestinian_exodus
+    acceso: indirecto
   - tipo: historiografía
     autor: Efraim Karsh
     obra: Palestine Betrayed
@@ -66,6 +69,7 @@ lecturas:
       del territorio. La sociedad árabe palestina empezó a hundirse
       antes del fin del Mandato.
     url: https://yalebooks.yale.edu/9780300172348/palestine-betrayed
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1942-wannsee

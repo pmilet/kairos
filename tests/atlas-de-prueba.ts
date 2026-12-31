@@ -24,6 +24,7 @@ export function atlasDePrueba(): Atlas {
             obra: 'Paper Before Print',
             tesis: 'El papel ya se usaba en Samarcanda antes de 751.',
             url: 'https://iranicaonline.org/articles/paper-and-papermaking',
+            acceso: 'indirecto',
           },
         ],
         relaciones: [
@@ -46,6 +47,7 @@ export function atlasDePrueba(): Atlas {
             obra: 'The Illusion of Royal Power',
             tesis: 'Los Anales construyen una versión.',
             url: 'https://www.medievalists.net/?p=6373',
+            acceso: 'indirecto',
           },
         ],
         relaciones: [{ tipo: 'consecuencia', id: '756-donacion' }],

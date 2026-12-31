@@ -33,6 +33,7 @@ lecturas:
       Pide perdón a todos, se declara hijo fiel de la Iglesia y exhorta
       a apoyar con firmeza al nuevo rey.
     url: https://es.wikisource.org/wiki/Testamento_de_Francisco_Franco
+    acceso: directo
   - tipo: historiografía
     autor: Pere Ysàs
     obra: "La transición española en la democracia: historia y mitos"
@@ -42,6 +43,7 @@ lecturas:
       régimen no eran demócratas de partida: aceptaron cambiarlo cuando
       vieron que reformarlo no bastaba.
     url: https://vlex.es/vid/transicion-democracia-historia-mitos-193992673
+    acceso: directo
   - tipo: historiografía
     autor: Andrea Davis
     obra: The Death of Franco
@@ -51,6 +53,7 @@ lecturas:
       oposición. La Ley de Amnistía de 1977 sigue en vigor y dificulta
       investigar los crímenes de la dictadura.
     url: https://origins.osu.edu/milestones/death-franco-spanish-civil-war
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1936-golpe-julio

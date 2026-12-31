@@ -31,6 +31,7 @@ lecturas:
       artículos 34 y 35 establecen que una posesión en la costa solo vale
       si se ocupa de hecho y se notifica a las demás potencias.
     url: https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414
+    acceso: indirecto
   - tipo: historiografía
     autor: Sarah Van Beurden
     obra: "1885: A European Colonial Dream and an African Nightmare"
@@ -40,6 +41,7 @@ lecturas:
       la rivalidad entre potencias. Su lenguaje jurídico esconde una
       historia violenta, la del Estado Libre del Congo.
     url: https://origins.osu.edu/index.php/read/1885-colonial-dream-african-nightmare
+    acceso: directo
   - tipo: historiografía
     autor: Matthew Craven
     obra: "Between law and history: the Berlin Conference of 1884-1885 and the logic of free trade"
@@ -49,6 +51,7 @@ lecturas:
       en los de los historiadores. Propone releerla desde la lógica del
       libre comercio.
     url: https://soas-repository.worktribe.com/OutputFile/431744
+    acceso: directo
 relaciones:
   - tipo: contexto
     id: 1882-egipto

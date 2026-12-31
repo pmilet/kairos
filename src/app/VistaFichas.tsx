@@ -78,13 +78,13 @@ export function VistaFichas({ año, fichas, alIr }: { año: number; fichas: Fich
                     <div className="lectura-obra">
                       <cite>{l.obra}</cite>
                       {l.ref && <> · {l.ref}</>}
-                      {l.url && (
-                        <>
-                          {' · '}
-                          <a href={l.url} target="_blank" rel="noopener noreferrer">
-                            fuente
-                          </a>
-                        </>
+                      {' · '}
+                      {l.url ? (
+                        <a href={l.url} target="_blank" rel="noopener noreferrer">
+                          {l.acceso === 'directo' ? 'leer la obra' : 'a través de terceros'}
+                        </a>
+                      ) : (
+                        'sin enlace'
                       )}
                     </div>
                     <p>{l.tesis}</p>

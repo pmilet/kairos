@@ -28,6 +28,7 @@ lecturas:
       dure la guerra, y los empleados que el gobierno confirme siguen en
       sus puestos.
     url: https://es.wikisource.org/wiki/Capitulaci%C3%B3n_de_Ayacucho
+    acceso: directo
   - tipo: historiografía
     autor: Heraclio Bonilla y Karen Spalding
     obra: "La independencia en el Perú: las palabras y los hechos"
@@ -45,6 +46,7 @@ lecturas:
       pero el papel de la ciudad, de su gente y de las regiones no se ha
       valorado en su medida.
     url: https://revistas.upch.edu.pe/index.php/AH/article/download/4266/4838/11878
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1819-boyaca

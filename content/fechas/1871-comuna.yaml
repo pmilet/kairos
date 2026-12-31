@@ -33,6 +33,7 @@ lecturas:
       iniciativa social. Fue Thiers quien abrió la guerra civil al
       enviar tropas contra París.
     url: https://www.marxists.org/francais/ait/1871/05/km18710530c.htm
+    acceso: directo
   - tipo: historiografía
     autor: Robert Tombs
     obra: The Paris Commune 1871
@@ -43,6 +44,7 @@ lecturas:
       asedio. Revisa a la baja las muertes de la represión sin restarle
       gravedad.
     url: https://laviedesidees.fr/La-Commune-loin-des-mythes
+    acceso: indirecto
   - tipo: historiografía
     autor: Jacques Rougerie
     obra: "La Commune: 1871"
@@ -52,6 +54,7 @@ lecturas:
       movimiento de artesanos, la explica como una amalgama de las dos
       cosas.
     url: https://en.wikipedia.org/wiki/Historiography_of_the_Paris_Commune
+    acceso: indirecto
 relaciones:
   - tipo: causa
     id: 1871-imperio-aleman

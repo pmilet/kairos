@@ -28,6 +28,7 @@ lecturas:
     tesis: >-
       Gana la salida con algo menos del 52 % de los votos.
     url: https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum
+    acceso: indirecto
   - tipo: historiografía
     autor: Matthew Goodwin y Oliver Heath
     obra: "The 2016 Referendum, Brexit and the Left Behind: An Aggregate-level Analysis of the Result"
@@ -37,6 +38,7 @@ lecturas:
       referéndum amplificó divisiones de clase que ya existían y que el
       UKIP venía cultivando.
     url: https://blogs.lse.ac.uk/europpblog/2016/07/27/a-tale-of-two-countries-brexit-and-the-left-behind-thesis
+    acceso: indirecto
   - tipo: historiografía
     autor: Maria Sobolewska y Robert Ford
     obra: "Brexitland: Identity, Diversity and the Reshaping of British Politics"
@@ -47,6 +49,7 @@ lecturas:
       liberales de identidad; el referéndum los volvió conscientes de lo
       que los separa.
     url: https://newbooksnetwork.com/m-sobolewska-and-r-ford-brexitland-identity-diversity-and-the-reshaping-of-british-politics-cambridge-up-2020
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1992-maastricht

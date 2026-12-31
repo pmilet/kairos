@@ -35,6 +35,7 @@ lecturas:
       España dependiera del imperio francés. Ese mito fue el eje retórico
       del nacionalismo español durante un siglo.
     url: https://revistas.usal.es/index.php/0213-2087/article/download/5802/5830
+    acceso: directo
   - tipo: historiografía
     autor: Casa de Velázquez (obra colectiva)
     obra: Sombras de Mayo. Mitos y memorias de la Guerra de la Independencia en España (1808-1908)
@@ -43,6 +44,7 @@ lecturas:
       Sigue cómo el siglo XIX elevó la guerra a mito fundador y cómo cada
       cultura política se apropió de su memoria.
     url: https://books.openedition.org/cvz/14057
+    acceso: directo
   - tipo: historiografía
     autor: Antonio Morales Moya
     obra: "Dos de mayo de 1808: en torno a un bicentenario"
@@ -51,6 +53,7 @@ lecturas:
       fue para el liberalismo el símbolo de la nación en armas y discute
       que hablar de «invención» se haya vuelto lugar común.
     url: https://revistas.psi.unc.edu.ar/index.php/refa/article/download/34174/34622/117854
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1808-aranjuez

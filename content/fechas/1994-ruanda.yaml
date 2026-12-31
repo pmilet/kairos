@@ -34,6 +34,7 @@ lecturas:
       atentado, el ejército eliminó a los dirigentes que se oponían al
       Poder Hutu.
     url: https://www.hrw.org/legacy/reports/1999/rwanda/
+    acceso: directo
   - tipo: historiografía
     autor: Scott Straus
     obra: "The Order of Genocide: Race, Power, and War in Rwanda"
@@ -44,6 +45,7 @@ lecturas:
       inseguridad. Los ejecutores fueron en su mayoría campesinos
       corrientes.
     url: https://martinshaw.org/2009/12/12/review-of-straus-the-order-of-genocide-in-world-politics-2007/
+    acceso: indirecto
   - tipo: fuente
     autor: Naciones Unidas
     obra: Informe de la investigación independiente sobre la actuación de la ONU en Ruanda
@@ -53,6 +55,7 @@ lecturas:
       indicios de que se preparaba un genocidio y no actuaron cuando
       empezó.
     url: https://theweek.com/history/rwandas-killing-fields-genocide
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1994-mandela

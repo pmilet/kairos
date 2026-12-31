@@ -35,6 +35,7 @@ lecturas:
       difunde desde mediados del siglo XIX, ligado a la construcción de la
       identidad nacional; antes se hablaba de restauración.
     url: https://historicas.unam.mx/publicaciones/publicadigital/libros/reconquista/historiografica.html
+    acceso: directo
   - tipo: historiografía
     autor: Isabelle Poutrin
     obra: "Los derechos de los vencidos: las capitulaciones de Granada (1491)"
@@ -44,6 +45,7 @@ lecturas:
       recoge el juicio de otros historiadores: las conversiones de 1499 las
       contravenían.
     url: https://core.ac.uk/download/32325094.pdf
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1482-alhama

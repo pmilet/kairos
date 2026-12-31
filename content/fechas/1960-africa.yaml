@@ -40,6 +40,7 @@ lecturas:
       Afirma el derecho de los pueblos colonizados a la libre
       determinación y pide poner fin al colonialismo sin demora.
     url: https://digitallibrary.un.org/record/206145
+    acceso: directo
   - tipo: fuente
     autor: Harold Macmillan
     obra: Discurso del «viento de cambio»
@@ -48,6 +49,7 @@ lecturas:
       La conciencia nacional africana es un hecho político, guste o no,
       y hay que contar con él.
     url: https://origins.osu.edu/article/year-of-africa-1960-rumba-pan-africanism-Kariba
+    acceso: indirecto
   - tipo: historiografía
     autor: Katherine Everett
     obra: "Reframing the Year of Africa: Independence as a Process"
@@ -56,6 +58,7 @@ lecturas:
       La independencia fue un proceso y no un momento. Conviene estudiar
       juntas las luchas de liberación, no país por país.
     url: https://origins.osu.edu/article/year-of-africa-1960-rumba-pan-africanism-Kariba
+    acceso: directo
   - tipo: historiografía
     autor: Frederick Cooper
     obra: "Africa in the World: Capitalism, Empire, Nation-State"
@@ -65,6 +68,7 @@ lecturas:
       federaciones de iguales. Un continente de Estados nación no era el
       resultado inevitable de la descolonización.
     url: https://laviedesidees.fr/African-Independence-Reconsidered
+    acceso: indirecto
 relaciones:
   - tipo: contexto
     id: 1885-conferencia-berlin
