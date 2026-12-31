@@ -150,7 +150,7 @@ Los cortes atribuidos a Asimov proceden del esquema del libro publicado por un l
 
 ### Escalera de fechas
 
-La cantidad de fechas crece hacia el presente. No hay una escala aparte: como los tramos son cada vez más cortos, basta una **cuota mínima por tramo**.
+La cantidad de fechas crece hacia el presente. Hasta 1970 no hace falta una escala aparte: como los tramos son cada vez más cortos, basta una **cuota mínima por tramo**. Desde 1970 los tramos son décadas y ya no se acortan, así que la que sube es la cuota.
 
 | Tramos | Cuota | Fechas por siglo, aproximadamente |
 | --- | --- | --- |
@@ -158,7 +158,10 @@ La cantidad de fechas crece hacia el presente. No hay una escala aparte: como lo
 | 600 a. C. – 1700 | 4 | 8 |
 | 1700 – 1800 | 4 | 16 |
 | 1800 – 1900 | 6 | 36 |
-| Desde 1900 | 6 | 70 |
+| 1900 – 1970 | 6 | 70 |
+| 1970 – 1990 | 14 | 140 |
+| 1990 – 2010 | 18 | 180 |
+| Desde 2010 | 22 | 220 |
 
 La cuota es un mínimo: un tramo trabajado a fondo puede tener muchas más. Como mucho la mitad de las fechas de un tramo caen en Europa e Iberia. Estas fechas entran como eventos de contexto y se revisan en el pull request, no en una lista previa.
 
