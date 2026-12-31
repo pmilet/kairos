@@ -30,10 +30,11 @@ lecturas:
     obra: La invención de la Guerra de la Independencia
     ref: Studia Historica. Historia Contemporánea 12 (1994)
     tesis: >-
-      Desde mediados del XIX, un conflicto complejo quedó convertido en
-      guerra de independencia nacional, aunque no estaba en juego que
-      España dependiera del imperio francés. Ese mito fue el eje retórico
-      del nacionalismo español durante un siglo.
+      El nombre de «Guerra de la Independencia» es de décadas después:
+      los contemporáneos hablaban de «revolución». Fue a la vez guerra
+      entre Francia e Inglaterra, guerra civil, rechazo a lo francés y
+      protesta religiosa. El mito sostuvo el nacionalismo español hasta
+      la Guerra Civil.
     url: https://revistas.usal.es/index.php/0213-2087/article/download/5802/5830
     acceso: directo
   - tipo: historiografía
@@ -52,7 +53,7 @@ lecturas:
       Contrapeso a la tesis de la invención: recuerda que el Dos de Mayo
       fue para el liberalismo el símbolo de la nación en armas y discute
       que hablar de «invención» se haya vuelto lugar común.
-    url: https://revistas.psi.unc.edu.ar/index.php/refa/article/download/34174/34622/117854
+    url: https://doi.org/10.70629/1853.4503.v.n1.34174
     acceso: directo
 relaciones:
   - tipo: causa
