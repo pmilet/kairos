@@ -29,7 +29,7 @@ lecturas:
   - tipo: fuente
     autor: Irving Fisher
     obra: Declaración sobre las cotizaciones
-    ref: "Octubre de 1929; citada por Federal Reserve History"
+    ref: "Octubre de 1929; recogida por The New York Times el día 16 y citada por Federal Reserve History"
     tesis: >-
       Las acciones han alcanzado lo que parece una meseta alta y
       permanente.
@@ -49,8 +49,9 @@ lecturas:
     obra: "Golden Fetters: The Gold Standard and the Great Depression"
     ref: "1992; citado por Federal Reserve History"
     tesis: >-
-      El patrón oro transmitió la restricción monetaria estadounidense
-      al resto del mundo.
+      El patrón oro transmitió la restricción monetaria estadounidense:
+      al subir los tipos la Reserva Federal, los demás bancos centrales
+      tuvieron que subirlos también.
     url: https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
     acceso: indirecto
   - tipo: historiografía

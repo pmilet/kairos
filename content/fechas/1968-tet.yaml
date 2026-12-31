@@ -12,12 +12,14 @@ quePaso: >-
   Vietnam del Sur, incluida la embajada de Estados Unidos en Saigón. En
   términos militares la ofensiva es un desastre para los atacantes.
 porQueEsFecha: >-
-  Es el caso de manual de una derrota en el campo de batalla que acaba en
-  victoria. Mostró que la guerra no se estaba ganando, como venía repitiendo
-  Washington, y dos meses después Johnson anunció que no se presentaría a
-  la reelección. Desde entonces se discute quién convirtió la derrota en
-  victoria: para unos fue la prensa; para otros, el propio optimismo oficial
-  de 1967, que dejó sin crédito cualquier explicación posterior.
+  Es el caso de manual de una derrota en el campo de batalla que acaba
+  en victoria. Mostró que la guerra no se estaba ganando, como venía
+  repitiendo Washington, y dos meses después Johnson anunció que no se
+  presentaría a la reelección. Desde entonces se discute quién convirtió
+  la derrota en victoria: para unos fue la prensa; para otros, el propio
+  optimismo oficial de 1967, que dejó sin crédito cualquier explicación
+  posterior. Moïse añade una tercera respuesta: la ofensiva fue de
+  verdad más larga y más costosa de lo que se recuerda.
 lecturas:
   - tipo: fuente
     autor: Walter Cronkite
@@ -40,8 +42,9 @@ lecturas:
     obra: "The Uncensored War: The Media and Vietnam"
     ref: Resumido por Jack Riggins, Virginia Tech
     tesis: >-
-      La cobertura siguió en lo esencial la agenda política de Washington
-      y pesó poco en la opinión pública.
+      La cobertura siguió en lo esencial la agenda política de
+      Washington, fue más bien favorable a la guerra y pesó poco en la
+      opinión pública.
     url: https://vtechworks.lib.vt.edu/server/api/core/bitstreams/c88fcc84-32af-432b-bc53-4875614f2301/content
     acceso: indirecto
   - tipo: historiografía
@@ -49,9 +52,11 @@ lecturas:
     obra: "The Myths of Tet: The Most Misunderstood Event of the Vietnam War"
     ref: University Press of Kansas, 2017
     tesis: >-
-      El tópico es correcto en lo esencial. Lo que lo hizo posible fue la
-      inteligencia militar, presionada durante 1967 para rebajar la fuerza
-      del enemigo y demostrar que la guerra se ganaba.
+      El tópico es correcto en lo esencial: derrota militar comunista y
+      victoria política. Pero la conmoción no vino de la prensa, sino de
+      una campaña más larga, más amplia y con más bajas estadounidenses
+      de lo que se suele contar. El mando había rebajado en 1967 la
+      fuerza del enemigo.
     url: https://muse.jhu.edu/book/56914
     acceso: indirecto
 relaciones:
