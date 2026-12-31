@@ -11,13 +11,14 @@ quePaso: >-
   guarnición, las ciudades se rinden una tras otra; Jerusalén lo hace el
   2 de octubre, y Saladino deja marchar a los que pagan rescate.
 porQueEsFecha: >-
-  El caballero musulmán que Europa quiso admirar nació de comparar 1187
-  con 1099. Andrew Ehrenkreutz, en 1972, lo bajó del pedestal: un señor
-  de la guerra que se había pasado la vida peleando contra otros
-  musulmanes, y Hattin, un golpe de suerte. Lyons y Jackson equilibraron
-  la balanza, y Jonathan Phillips separa al hombre de la leyenda y sigue
-  a las dos, desde los cronistas a sueldo hasta Walter Scott y los
-  presidentes árabes del siglo XX. La victoria trajo la tercera cruzada.
+  De Hattin sale un vencedor al que hasta sus enemigos acabaron
+  admirando. Andrew Ehrenkreutz, en 1972, bajó a Saladino del pedestal:
+  un señor de la guerra que se había pasado la vida peleando contra
+  otros musulmanes, y Hattin, un golpe de suerte. Lyons y Jackson
+  equilibraron la balanza, y Jonathan Phillips sigue también la leyenda:
+  en Occidente, de villano a modelo de caballeros; en Oriente Próximo,
+  un ejemplo que no se olvidó y que volvió con fuerza contra el
+  colonialismo. La victoria trajo la tercera cruzada.
 lecturas:
   - tipo: fuente
     autor: "Anónimo"
@@ -31,10 +32,10 @@ lecturas:
   - tipo: historiografía
     autor: "Jonathan Phillips"
     obra: "The Life and Legend of the Sultan Saladin"
-    ref: "2019; reseña en The Medieval Review"
+    ref: "2019; reseña de Niall Christie en The Medieval Review"
     tesis: >-
-      Hay que contar dos veces a Saladino: su vida y cómo se convirtió
-      en una figura tan atractiva.
+      Una vida contada sin idealizarla y una memoria que cambia con
+      quien la usa, en Europa y en Oriente Próximo.
     url: https://scholarworks.iu.edu/journals/index.php/tmr/article/view/31344
     acceso: indirecto
   - tipo: historiografía
@@ -43,9 +44,10 @@ lecturas:
     ref: "Literary Review"
     tesis: >-
       Repasa las biografías: la de Ehrenkreutz, audaz y poco
-      convincente; la de Lyons y Jackson, más sólida.
+      convincente; la de Lyons y Jackson, más sólida; la de Phillips,
+      sin idealización.
     url: https://literaryreview.co.uk/a-jihadist-a-gentleman
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1099-jerusalen

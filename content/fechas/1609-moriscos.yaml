@@ -19,9 +19,9 @@ porQueEsFecha: >-
   mucho que pensar. El bando habla de religión y de conjuras con el
   turco; Benítez Sánchez-Blanco ve sobre todo razón de Estado, y Lomas
   Cortés, un régimen, el de Lerma, necesitado de tapar escándalos. No
-  todos creen que fuera inevitable. Y la memoria ha cambiado de
-  pregunta: ya no solo quiénes se fueron, sino cuántos se quedaron o
-  volvieron.
+  todos creen que fuera inevitable, ni los cristianos fueron unánimes,
+  recuerda García Cárcel. Y la memoria ha cambiado de pregunta: ya no
+  solo quiénes se fueron, sino cuántos se quedaron o volvieron.
 lecturas:
   - tipo: fuente
     autor: "Felipe III y el marqués de Caracena"
@@ -57,10 +57,11 @@ lecturas:
     obra: "La memoria histórica sobre la expulsión de los moriscos"
     ref: "eHumanista/Conversos, 2"
     tesis: >-
-      El interés se ha desplazado hacia los que se quedaron o
-      regresaron, que calcula en unos 30.000.
+      Se han enterrado dos mitos, el de unos moriscos unidos y el de
+      unos cristianos unánimes. Hoy interesan los que se quedaron o
+      volvieron, unos 30.000, cifra que da sin citar fuente.
     url: https://www.ehumanista.ucsb.edu/sites/secure.lsit.ucsb.edu.span.d7_eh/files/sitefiles/conversos/volume2/08ehumanconv.GarciaCarcel.pdf
-    acceso: indirecto
+    acceso: directo
 relaciones:
   - tipo: causa
     id: 1492-granada
