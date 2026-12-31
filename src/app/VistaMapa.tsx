@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
-import type { Evento } from '../domain/consultas';
-import type { EntidadPolitica } from '../domain/esquema';
+import { entidadesPorRegion, type Evento } from '../domain/consultas';
+import { REGIONES, type EntidadPolitica, type Region } from '../domain/esquema';
 import { etiquetaAño } from '../domain/fechas';
 import {
   asignarTerritorios,
@@ -9,7 +9,7 @@ import {
   territoriosDesdeGeoJson,
   type Territorio,
 } from '../domain/fronteras';
-import { atlas } from './atlas';
+import { atlas, COLOR_REGION } from './atlas';
 import { MASCARA } from './mascaraTierra';
 
 const ENCUADRES = {
@@ -80,11 +80,16 @@ interface Props {
   entidades: EntidadPolitica[];
 }
 
+/** Hasta este número de entidades la lista se muestra entera, sin plegar por región. */
+const LISTA_CORTA = 8;
+
 export function VistaMapa({ año, eventos, entidades }: Props) {
   const [encuadre, setEncuadre] = useState<Encuadre>(() => encuadreInicial(eventos, año));
   const [territorios, setTerritorios] = useState<Territorio[] | null>(null);
   const [sinFronteras, setSinFronteras] = useState(false);
   const [entidadElegida, setEntidadElegida] = useState<string | null>(null);
+  // Regiones desplegadas en la lista. Al cambiar de año la lista vuelve plegada.
+  const [abiertas, setAbiertas] = useState<ReadonlySet<string>>(new Set());
   const lienzo = useRef<HTMLCanvasElement>(null);
   const marco = useRef<HTMLDivElement>(null);
 
@@ -239,6 +244,24 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
     };
   }, [año, eventos, encuadre, territorios, asignados, entidadElegida]);
 
+  const grupos = useMemo(() => entidadesPorRegion(entidades, REGIONES), [entidades]);
+  // Con pocas entidades no compensa plegar: se ven todas de un vistazo.
+  const plegable = entidades.length > LISTA_CORTA;
+
+  // Si la elegida está en una región plegada (se eligió tocando el mapa), se despliega.
+  useEffect(() => {
+    const region = entidades.find((e) => e.nombre === entidadElegida)?.region;
+    if (region) setAbiertas((antes) => (antes.has(region) ? antes : new Set(antes).add(region)));
+  }, [entidadElegida, entidades]);
+
+  function alternar(region: string) {
+    setAbiertas((antes) => {
+      const despues = new Set(antes);
+      if (!despues.delete(region)) despues.add(region);
+      return despues;
+    });
+  }
+
   /** Elige una entidad (o la suelta si ya lo estaba) y lleva el mapa a donde se vea bien. */
   function elegir(nombre: string | null) {
     const nueva = nombre === entidadElegida ? null : nombre;
@@ -338,25 +361,50 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
       {entidades.length === 0 ? (
         <p className="nota">No hay entidades registradas para ese año.</p>
       ) : (
-        <ul className="entidades">
-          {entidades.map((e) => (
-            <li key={e.nombre}>
-              <button aria-pressed={e.nombre === entidadElegida} onClick={() => elegir(e.nombre)}>
-                <span>
-                  <i className={enMapa.has(e.nombre) ? 'en-mapa' : 'en-mapa en-mapa-no'} aria-hidden="true" />
-                  {e.nombre}
-                  {e.desde === año && <span className="chip">nace</span>}
-                  {e.hasta === año && <span className="chip tenue">termina</span>}
-                </span>
-                <span className="vigencia">
-                  {etiquetaAño(e.desde)}–{e.hasta === undefined ? 'hoy' : etiquetaAño(e.hasta)}
-                  {/* Si la vigencia cruza el cambio de era, se dice a qué lado cae el final. */}
-                  {e.desde <= 0 && e.hasta !== undefined && e.hasta > 0 && ' d. C.'}
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
+        <div className="regiones">
+          {grupos.map((g) => {
+            const abierta = !plegable || abiertas.has(g.region);
+            const conElegida = g.entidades.some((e) => e.nombre === entidadElegida);
+            return (
+              <section key={g.region} style={{ borderLeftColor: COLOR_REGION[g.region as Region] }}>
+                {plegable ? (
+                  <button className="region" aria-expanded={abierta} onClick={() => alternar(g.region)}>
+                    <span>
+                      {g.region}
+                      {conElegida && !abierta && <i className="en-mapa elegida" aria-hidden="true" />}
+                    </span>
+                    <span className="vigencia">{g.entidades.length}</span>
+                    {/* Plegada, la región sigue diciendo quién hay: los nombres en una línea. */}
+                    {!abierta && <span className="resumen">{g.entidades.map((e) => e.nombre).join(' · ')}</span>}
+                  </button>
+                ) : (
+                  <h4 className="region">{g.region}</h4>
+                )}
+                {abierta && (
+                  <ul className="entidades">
+                    {g.entidades.map((e) => (
+                <li key={e.nombre}>
+                  <button aria-pressed={e.nombre === entidadElegida} onClick={() => elegir(e.nombre)}>
+                    <span>
+                      <i className={enMapa.has(e.nombre) ? 'en-mapa' : 'en-mapa en-mapa-no'} aria-hidden="true" />
+                      {e.nombre}
+                      {e.desde === año && <span className="chip">nace</span>}
+                      {e.hasta === año && <span className="chip tenue">termina</span>}
+                    </span>
+                    <span className="vigencia">
+                      {etiquetaAño(e.desde)}–{e.hasta === undefined ? 'hoy' : etiquetaAño(e.hasta)}
+                      {/* Si la vigencia cruza el cambio de era, se dice a qué lado cae el final. */}
+                      {e.desde <= 0 && e.hasta !== undefined && e.hasta > 0 && ' d. C.'}
+                    </span>
+                  </button>
+                </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            );
+          })}
+        </div>
       )}
       <p className="nota">
         El mapa solo dibuja las entidades de esta lista; las que llevan un punto hueco no tienen territorio en la

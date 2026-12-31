@@ -100,6 +100,26 @@ export function entidadesVigentes(atlas: Atlas, año: number): EntidadPolitica[]
     .sort((a, b) => a.desde - b.desde || a.nombre.localeCompare(b.nombre));
 }
 
+/**
+ * Agrupa entidades por región, que es como se recorre una lista larga. Las
+ * regiones salen en el orden de la lista cerrada; dentro de cada una se conserva
+ * el orden recibido.
+ */
+export function entidadesPorRegion(
+  entidades: EntidadPolitica[],
+  orden: readonly string[],
+): { region: string; entidades: EntidadPolitica[] }[] {
+  const grupos = new Map<string, EntidadPolitica[]>();
+  for (const e of entidades) {
+    const lista = grupos.get(e.region);
+    if (lista) lista.push(e);
+    else grupos.set(e.region, [e]);
+  }
+  return [...grupos.entries()]
+    .sort(([a], [b]) => orden.indexOf(a) - orden.indexOf(b))
+    .map(([region, lista]) => ({ region, entidades: lista }));
+}
+
 export function eventoPorId(atlas: Atlas, id: string): Evento | undefined {
   return eventosDe(atlas).find((e) => e.id === id);
 }

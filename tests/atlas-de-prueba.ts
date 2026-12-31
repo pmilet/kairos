@@ -58,10 +58,10 @@ export function atlasDePrueba(): Atlas {
       { id: '762-bagdad', fecha: { año: 762, precision: 'año' }, titulo: 'Fundación de Bagdad', region: 'Islam', lat: 33.31, lon: 44.36, fuente: 'https://example.org/bagdad' },
     ],
     entidades: [
-      { nombre: 'Reino franco merovingio', desde: 481, hasta: 751 },
-      { nombre: 'Reino franco carolingio', desde: 751, hasta: 843 },
-      { nombre: 'Califato omeya', desde: 661, hasta: 750 },
-      { nombre: 'Emirato de Córdoba', desde: 756, hasta: 929 },
+      { nombre: 'Reino franco merovingio', region: 'Europa', desde: 481, hasta: 751 },
+      { nombre: 'Reino franco carolingio', region: 'Europa', desde: 751, hasta: 843 },
+      { nombre: 'Califato omeya', region: 'Islam', desde: 661, hasta: 750 },
+      { nombre: 'Emirato de Córdoba', region: 'Iberia', desde: 756, hasta: 929 },
     ],
   };
 }

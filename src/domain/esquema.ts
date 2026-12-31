@@ -106,6 +106,8 @@ export const esquemaEventoContexto = z.strictObject({
 
 export const esquemaEntidad = z.strictObject({
   nombre: z.string().min(1),
+  /** Región con la que se lee la entidad; es la misma lista cerrada de los eventos. */
+  region: z.enum(REGIONES),
   desde: año,
   /** Sin `hasta`, la entidad sigue vigente hoy. */
   hasta: año.optional(),

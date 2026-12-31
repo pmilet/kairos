@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { entidadesVigentes, fichaMasCercana, fichasDe, sincronia, vecinos } from '../src/domain/consultas';
+import { entidadesPorRegion, entidadesVigentes, fichaMasCercana, fichasDe, sincronia, vecinos } from '../src/domain/consultas';
 import { atlasDePrueba } from './atlas-de-prueba';
 
 const atlas = atlasDePrueba();
@@ -70,7 +70,7 @@ describe('entidadesVigentes', () => {
   });
 
   it('una entidad sin fecha de fin sigue vigente', () => {
-    const conAbierta = { ...atlas, entidades: [...atlas.entidades, { nombre: 'Quinta República francesa', desde: 1958 }] };
+    const conAbierta = { ...atlas, entidades: [...atlas.entidades, { nombre: 'Quinta República francesa', region: 'Europa' as const, desde: 1958 }] };
     expect(entidadesVigentes(conAbierta, 1968).map((e) => e.nombre)).toContain('Quinta República francesa');
     expect(entidadesVigentes(conAbierta, 2026).map((e) => e.nombre)).toContain('Quinta República francesa');
     expect(entidadesVigentes(conAbierta, 1957).map((e) => e.nombre)).not.toContain('Quinta República francesa');
@@ -80,5 +80,21 @@ describe('entidadesVigentes', () => {
     const nombres = entidadesVigentes(atlas, 751).map((e) => e.nombre);
     expect(nombres).not.toContain('Califato omeya');
     expect(nombres).not.toContain('Emirato de Córdoba');
+  });
+});
+
+describe('entidadesPorRegion', () => {
+  const orden = ['Iberia', 'Europa', 'Islam'];
+
+  it('agrupa por región en el orden de la lista cerrada', () => {
+    const grupos = entidadesPorRegion(entidadesVigentes(atlasDePrueba(), 760), orden);
+    expect(grupos.map((g) => g.region)).toEqual(['Iberia', 'Europa']);
+    expect(grupos[0].entidades.map((e) => e.nombre)).toEqual(['Emirato de Córdoba']);
+  });
+
+  it('conserva dentro de cada región el orden recibido', () => {
+    const grupos = entidadesPorRegion(entidadesVigentes(atlasDePrueba(), 751), orden);
+    const europa = grupos.find((g) => g.region === 'Europa');
+    expect(europa?.entidades.map((e) => e.nombre)).toEqual(['Reino franco merovingio', 'Reino franco carolingio']);
   });
 });
