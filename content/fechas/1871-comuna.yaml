@@ -48,12 +48,13 @@ lecturas:
   - tipo: historiografía
     autor: Jacques Rougerie
     obra: "La Commune: 1871"
-    ref: "1988"
+    ref: "1988; según Laure Godineau, entrevista en paris.fr"
     tesis: >-
-      Frente a quienes discutían si fue socialismo revolucionario o un
-      movimiento de artesanos, la explica como una amalgama de las dos
-      cosas.
-    url: https://en.wikipedia.org/wiki/Historiography_of_the_Paris_Commune
+      El pueblo de la Comuna salió del mundo del trabajo del París de
+      entonces y no era el proletariado moderno. De ahí la pregunta que
+      divide a los historiadores: si fue aurora de las revoluciones
+      socialistas o crepúsculo de las del XIX.
+    url: https://www.paris.fr/pages/la-commune-mythe-mondial-et-objet-d-histoire-17618
     acceso: indirecto
 relaciones:
   - tipo: causa
