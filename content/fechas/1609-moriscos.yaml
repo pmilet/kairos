@@ -1,0 +1,73 @@
+id: 1609-moriscos
+titulo: "Bando de expulsión de los moriscos de Valencia"
+rotulo: "Moriscos"
+fecha: { año: 1609, mes: 9, dia: 22, precision: dia }
+notaFecha: >-
+  El título de la transcripción enlazada dice «22-11»; el propio texto
+  fecha la publicación el 22 de septiembre.
+lugar: { nombre: "Valencia", lat: 39.47, lon: -0.376 }
+region: Iberia
+quePaso: >-
+  El virrey de Valencia hace pregonar la orden de Felipe III: los
+  moriscos, descendientes de musulmanes bautizados a la fuerza un siglo
+  antes, deben embarcar hacia el norte de África. Después les tocará a
+  los de Castilla, Aragón y los demás reinos. En menos de cinco años
+  salen unas 300.000 personas.
+porQueEsFecha: >-
+  La decisión se había tomado el 9 de abril, el mismo día en que se
+  firmaba la tregua con los rebeldes holandeses. La coincidencia ha dado
+  mucho que pensar. El bando habla de religión y de conjuras con el
+  turco; Benítez Sánchez-Blanco ve sobre todo razón de Estado, y Lomas
+  Cortés, un régimen, el de Lerma, necesitado de tapar escándalos. No
+  todos creen que fuera inevitable. Y la memoria ha cambiado de
+  pregunta: ya no solo quiénes se fueron, sino cuántos se quedaron o
+  volvieron.
+lecturas:
+  - tipo: fuente
+    autor: "Felipe III y el marqués de Caracena"
+    obra: "Bando de la expulsión de los moriscos del reino de Valencia"
+    ref: "Publicado el 22 de septiembre de 1609"
+    tesis: >-
+      El rey dice haber intentado durante años convertirlos, con edictos
+      de gracia y predicación, y justifica así la orden.
+    url: https://es.wikisource.org/wiki/Bando_de_la_expulsión_de_los_moriscos_del_reino_de_Valencia_(22-11-1609)
+    acceso: directo
+  - tipo: historiografía
+    autor: "Rafael Benítez Sánchez-Blanco"
+    obra: "Tríptico de la expulsión de los moriscos. El triunfo de la razón de estado"
+    ref: "Presses universitaires de la Méditerranée, 2012"
+    tesis: >-
+      La seguridad del reino y la defensa de la fe se mezclaron en los
+      argumentos, pero dominó la razón de Estado, con hechos y
+      documentos manipulados.
+    url: https://doi.org/10.4000/books.pulm.1135
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Manuel Lomas Cortés"
+    obra: "El proceso de expulsión de los moriscos de España (1609-1614)"
+    ref: "2011"
+    tesis: >-
+      Decisión política para acallar los escándalos del régimen de Lerma
+      y su falta de éxitos en el exterior; una de las mayores
+      deportaciones organizadas de la Europa moderna.
+    url: https://secretariageneral.ugr.es/print/pdf/node/30529
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Ricardo García Cárcel"
+    obra: "La memoria histórica sobre la expulsión de los moriscos"
+    ref: "eHumanista/Conversos, 2"
+    tesis: >-
+      El interés se ha desplazado hacia los que se quedaron o
+      regresaron, que calcula en unos 30.000.
+    url: https://www.ehumanista.ucsb.edu/sites/secure.lsit.ucsb.edu.span.d7_eh/files/sitefiles/conversos/volume2/08ehumanconv.GarciaCarcel.pdf
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1492-granada
+    nota: "Las capitulaciones prometían respetar su fe."
+  - tipo: causa
+    id: 1502-pragmatica
+    nota: "El bautismo forzoso en Castilla."
+  - tipo: contrapunto
+    id: 1492-expulsion
+    nota: "A los judíos se los echó por no bautizarse; a los moriscos, estando bautizados."

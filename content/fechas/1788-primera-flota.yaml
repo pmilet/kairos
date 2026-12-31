@@ -1,0 +1,56 @@
+id: 1788-primera-flota
+titulo: "La Primera Flota británica funda la colonia de Nueva Gales del Sur"
+rotulo: "Sídney, 1788"
+fecha: { año: 1788, mes: 1, dia: 26, precision: dia }
+lugar: { nombre: "Sydney Cove", lat: -33.859, lon: 151.211 }
+region: Oceanía
+quePaso: >-
+  Once barcos con presidiarios, soldados y funcionarios han tardado ocho
+  meses en llegar. Botany Bay, el destino previsto, no sirve; el
+  gobernador Arthur Phillip prueba más al norte y, el 26 de enero, hace
+  izar la bandera en Sydney Cove. La colonia se proclama formalmente el
+  7 de febrero. Allí vivían los gadigal, a quienes nadie pregunta.
+porQueEsFecha: >-
+  El 26 de enero es la fiesta nacional de Australia, y también la más
+  discutida. Se celebraba ya en 1818 en Sídney, pero no fue festivo en
+  la fecha exacta y en todos los estados hasta 1994. En 1938, los
+  activistas aborígenes la declararon Día de Luto; hoy muchos la llaman
+  Día de la Invasión o de la Supervivencia. Unos ven el nacimiento de un
+  país. Otros, el comienzo de un despojo. La bandera subió una sola vez.
+  Lo que se discute cada año es qué se celebra.
+lecturas:
+  - tipo: fuente
+    autor: "Watkin Tench"
+    obra: "A Narrative of the Expedition to Botany Bay"
+    ref: "1789"
+    tesis: >-
+      Un capitán de infantería de marina cuenta el viaje, el desembarco
+      y los primeros tratos con los habitantes.
+    url: https://www.gutenberg.org/ebooks/3535
+    acceso: directo
+  - tipo: historiografía
+    autor: "Biblioteca del Parlamento de Australia"
+    obra: "Australia Day: Indigenous reactions"
+    ref: "FlagPost, 2018"
+    tesis: >-
+      Repasa la fecha desde 1818 y la protesta indígena, del Día de Luto
+      de 1938 a los nombres actuales.
+    url: https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/FlagPost/2018/January/Australia_Day_Indigenous_reactions
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "The Conversation"
+    obra: "Australia Day, Invasion Day, Survival Day: a long history of celebration and contestation"
+    tesis: >-
+      La fiesta y su impugnación tienen las dos una larga historia, y el
+      festivo común a todos los estados es muy reciente.
+    url: https://theconversation.com/australia-day-invasion-day-survival-day-a-long-history-of-celebration-and-contestation-70278
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1770-cook
+  - tipo: causa
+    id: 1783-paris
+    nota: "Perdidas las trece colonias, había que mandar los presos a otra parte."
+  - tipo: contrapunto
+    id: 1840-waitangi
+    nota: "En Nueva Zelanda sí hubo tratado."

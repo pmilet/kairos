@@ -1,0 +1,60 @@
+id: 1757-plassey
+titulo: "Batalla de Plassey: la Compañía británica se hace con Bengala"
+rotulo: "Plassey"
+fecha: { año: 1757, mes: 6, dia: 23, precision: dia }
+lugar: { nombre: "Palashi", lat: 23.8, lon: 88.25 }
+region: Asia del Sur
+quePaso: >-
+  Robert Clive, con unos tres mil hombres, derrota al nabab de Bengala,
+  Siraj-ud-Daula, que lleva muchos más. Casi no hay batalla: Mir Jafar,
+  uno de los generales del nabab, ha pactado con los británicos y no
+  combate. Clive cuenta 22 muertos propios. Mir Jafar recibe el trono, y
+  la Compañía, dinero, tierras y la llave del país más rico de la India.
+porQueEsFecha: >-
+  Una compañía mercantil empieza a gobernar. ¿Fue una conquista o un
+  golpe palaciego con ayuda extranjera? Clive escribió que los
+  conjurados acudieron a él, y varios historiadores ven una crisis de la
+  corte bengalí que los británicos aprovecharon. Sushil Chaudhury lee
+  los papeles de la propia Compañía y concluye lo contrario: los
+  ingleses montaron la trama y apretaron a unos cómplices que dudaban.
+  De ahí salió un poder que, trece años después, seguía cobrando
+  impuestos en plena hambruna.
+lecturas:
+  - tipo: fuente
+    autor: "Robert Clive"
+    obra: "Carta sobre la batalla de Plassey"
+    ref: "1757"
+    tesis: >-
+      Atribuye la iniciativa a los oficiales del nabab, que le
+      propusieron destronarlo, y cifra las bajas propias en 22 muertos y
+      50 heridos.
+    url: https://sourcebooks.web.fordham.edu/mod/1757plassey.asp
+    acceso: directo
+  - tipo: historiografía
+    autor: "Sushil Chaudhury"
+    obra: "The Road to Plassey"
+    ref: "The Daily Star, Daca"
+    tesis: >-
+      Los británicos fueron los autores de la conjura y arrastraron a
+      ella a parte de la corte.
+    url: https://www.thedailystar.net/in-focus/news/the-road-plassey-1918161
+    acceso: directo
+  - tipo: historiografía
+    autor: "The Daily Star"
+    obra: "Plassey: Myths and Reality"
+    tesis: >-
+      La conjura es anterior a Clive, que se encontró con el terreno
+      preparado.
+    url: https://www.thedailystar.net/views/in-focus/news/plassey-myths-and-reality-3057051
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1707-aurangzeb
+    nota: "El imperio mogol se deshace en poderes regionales."
+  - tipo: contexto
+    id: 1756-siete-anos
+  - tipo: consecuencia
+    id: 1770-bengala
+  - tipo: consecuencia
+    id: 1857-rebelion-india
+    nota: "Cien años justos después."

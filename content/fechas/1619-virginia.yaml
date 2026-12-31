@@ -1,0 +1,52 @@
+id: 1619-virginia
+titulo: "Desembarcan en Virginia los primeros africanos cautivos"
+rotulo: "Virginia, 1619"
+fecha: { año: 1619, mes: 8, precision: mes }
+lugar: { nombre: "Point Comfort", lat: 37.0, lon: -76.31 }
+region: América del Norte
+quePaso: >-
+  Un corsario inglés llega a Point Comfort, en la bahía de Chesapeake,
+  con una veintena larga de africanos arrebatados a un barco negrero
+  portugués que venía de Luanda. El gobernador y un comerciante de la
+  colonia los compran a cambio de víveres. Ese mismo verano se había
+  reunido en Jamestown la primera asamblea de colonos.
+porQueEsFecha: >-
+  Libertad para unos y esclavitud para otros, en el mismo lugar y con
+  semanas de diferencia: la coincidencia ha hecho de 1619 una fecha
+  fundacional alternativa a 1776. El historiador Michael Guasco advierte
+  del precio. Había africanos en América mucho antes, y en 1526 unos
+  esclavos se sublevaron en un asentamiento español de la actual
+  Carolina del Sur. Empezar en 1619 convierte una historia atlántica en
+  una historia inglesa y da por hecho que los ingleses ya estaban en su
+  casa. Punto de inflexión, quizá; comienzo, no.
+lecturas:
+  - tipo: fuente
+    autor: "John Rolfe"
+    obra: "Carta a sir Edwin Sandys"
+    ref: "1619/1620"
+    tesis: >-
+      Anota de pasada, entre otras noticias de la colonia, la llegada de
+      «20. and odd Negroes», comprados por víveres.
+    url: https://encyclopediavirginia.org/primary-documents/twenty-and-odd-negroes-an-excerpt-from-a-letter-from-john-rolfe-to-sir-edwin-sandys-1619-1620/
+    acceso: directo
+  - tipo: historiografía
+    autor: "Michael Guasco"
+    obra: "The Misguided Focus on 1619 as the Beginning of Slavery in the U.S. Damages Our Understanding of American History"
+    ref: "Smithsonian Magazine, 2017"
+    tesis: >-
+      Fijar ahí el origen borra la presencia africana anterior, deja a
+      los africanos sin iniciativa y hace parecer inevitable la América
+      inglesa.
+    url: https://www.smithsonianmag.com/history/misguided-focus-1619-beginning-slavery-us-damages-our-understanding-american-history-180964873/
+    acceso: directo
+relaciones:
+  - tipo: contexto
+    id: 1492-guanahani
+  - tipo: consecuencia
+    id: 1739-stono
+    nota: "La mayor revuelta de esclavos de las trece colonias."
+  - tipo: contrapunto
+    id: 1776-eeuu
+    nota: "La otra fecha de nacimiento."
+  - tipo: consecuencia
+    id: 1865-juneteenth

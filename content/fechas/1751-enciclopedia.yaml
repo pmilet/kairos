@@ -1,0 +1,52 @@
+id: 1751-enciclopedia
+titulo: "Sale el primer tomo de la Encyclopédie"
+rotulo: "Encyclopédie"
+fecha: { año: 1751, precision: año }
+lugar: { nombre: "París", lat: 48.853, lon: 2.341 }
+region: Europa
+quePaso: >-
+  Diderot y D'Alembert publican el primer volumen de un «diccionario
+  razonado de las ciencias, las artes y los oficios». Lo que iba a ser
+  la traducción de una obra inglesa acaba en 17 tomos de texto y 11 de
+  láminas, terminados en 1772. En 1759 el Parlamento de París la
+  condena, el rey retira el permiso y el papa la prohíbe. Se sigue
+  imprimiendo.
+porQueEsFecha: >-
+  Se recuerda como máquina de guerra de la Ilustración: el saber
+  ordenado por la razón, con la teología como una rama más y el taller
+  del artesano al lado de la filosofía. Robert Darnton la miró desde la
+  contabilidad. Era también un negocio enorme, con piratas, sobornos y
+  ediciones baratas, y fueron estas, y no los tomos de lujo, las que la
+  extendieron: unos 25.000 ejemplares antes de 1789. Quiénes la
+  compraban importa tanto como quiénes la escribían.
+lecturas:
+  - tipo: fuente
+    autor: "Jean le Rond d'Alembert"
+    obra: "Discours préliminaire"
+    ref: "Encyclopédie, tomo I, 1751"
+    tesis: >-
+      Dos propósitos: mostrar el orden y el encadenamiento de los
+      conocimientos, y explicar los principios de cada ciencia y cada
+      oficio.
+    url: https://fr.wikisource.org/wiki/L’Encyclopédie/1re_édition/Discours_préliminaire
+    acceso: directo
+  - tipo: historiografía
+    autor: "Robert Darnton"
+    obra: "The Business of Enlightenment. A Publishing History of the Encyclopédie"
+    ref: "Harvard University Press, 1979"
+    tesis: >-
+      La Ilustración como negocio editorial: más de la mitad de los
+      ejemplares eran de formato pequeño y barato.
+    url: https://www.degruyterbrill.com/document/doi/10.4159/9780674030183/html
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 1455-biblia-gutenberg
+  - tipo: contexto
+    id: 1687-principia
+    nota: "El modelo de saber que admiraban."
+  - tipo: consecuencia
+    id: 1762-contrato-social
+    nota: "Rousseau escribió para ella, y rompió con ella."
+  - tipo: contexto
+    id: 1755-lisboa

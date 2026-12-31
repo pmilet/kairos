@@ -1,0 +1,61 @@
+id: 1633-galileo
+titulo: "Galileo abjura ante la Inquisición"
+rotulo: "Galileo"
+fecha: { año: 1633, mes: 6, dia: 22, precision: dia }
+lugar: { nombre: "Roma", lat: 41.898, lon: 12.478 }
+region: Europa
+quePaso: >-
+  En el convento de la Minerva, de rodillas, Galileo oye la sentencia
+  que lo declara «vehementemente sospechoso de herejía» por sostener que
+  la Tierra se mueve, y abjura. Su «Diálogo» queda prohibido. La cárcel
+  se le conmuta enseguida por un arresto en casa que durará hasta su
+  muerte, en 1642.
+porQueEsFecha: >-
+  Es la escena primordial del choque entre ciencia y religión.
+  Finocchiaro, que ha seguido cuatro siglos de disputa, dice que ese
+  relato y su contrario, el de la armonía, se apoyan los dos en pruebas
+  parciales; el propio pleito por el significado del caso es ya parte de
+  su historia. H. A. Kelly mira el procedimiento: en 1616 no hubo
+  juicio, y en abril de 1633 se interrogó a Galileo sin haberlo acusado.
+  El juicio formal duró un día, el 10 de mayo, y le siguió un examen
+  bajo amenaza de tortura. El «y sin embargo se mueve» no consta en los
+  documentos del proceso.
+lecturas:
+  - tipo: fuente
+    autor: "Tribunal de la Inquisición y Galileo Galilei"
+    obra: "Sentencia y abjuración"
+    ref: "22 de junio de 1633"
+    tesis: >-
+      El tribunal llama absurda y contraria a la Escritura la idea de
+      que el Sol está quieto; Galileo jura no volver a sostenerla.
+    url: https://sourcebooks.web.fordham.edu/mod/1630galileo.asp
+    acceso: directo
+  - tipo: historiografía
+    autor: "Maurice A. Finocchiaro"
+    obra: "Retrying Galileo, 1633-1992"
+    ref: "University of California Press, 2005"
+    tesis: >-
+      La condena abrió otro proceso, el de su interpretación, que sigue
+      sin cerrarse.
+    url: https://www.ucpress.edu/books/retrying-galileo-1633-1992/paper
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Henry Ansgar Kelly"
+    obra: "Galileo's Non-Trial (1616), Pre-Trial (1632-1633), and Trial (May 10, 1633)"
+    ref: "2016"
+    tesis: >-
+      Lo de 1616 no fue un juicio, y en el de 1633 abundaron las
+      irregularidades, corrientes en la Inquisición de la época.
+    url: https://escholarship.org/uc/item/4k20s5h7
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 1543-copernico
+  - tipo: contexto
+    id: 1582-calendario-gregoriano
+    nota: "La misma Iglesia que financiaba astrónomos."
+  - tipo: consecuencia
+    id: 1687-principia
+  - tipo: contrapunto
+    id: 1859-origen-especies
+    nota: "La otra escena canónica del conflicto."

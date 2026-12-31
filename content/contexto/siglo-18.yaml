@@ -1,7 +1,5 @@
 # Eventos de contexto de finales del siglo XVIII. Wikipedia es fuente provisional.
 - { id: 1789-bastilla, fecha: { año: 1789, mes: 7, dia: 14, precision: dia }, titulo: "Toma de la Bastilla", region: Europa, lat: 48.85, lon: 2.37, fuente: "https://en.wikipedia.org/wiki/Storming_of_the_Bastille" }
-- { id: 1791-saint-domingue, fecha: { año: 1791, mes: 8, precision: mes }, titulo: "Insurrección de los esclavos de Saint-Domingue", region: Caribe, lat: 19.76, lon: -72.2, fuente: "https://en.wikipedia.org/wiki/Haitian_Revolution" }
-- { id: 1793-luis-xvi, fecha: { año: 1793, mes: 1, dia: 21, precision: dia }, titulo: "Ejecución de Luis XVI", region: Europa, lat: 48.87, lon: 2.32, fuente: "https://en.wikipedia.org/wiki/Execution_of_Louis_XVI" }
 - { id: 1794-abolicion, fecha: { año: 1794, mes: 2, dia: 4, precision: dia }, titulo: "La Convención francesa abole la esclavitud en las colonias", region: Europa, lat: 48.86, lon: 2.33, fuente: "https://en.wikipedia.org/wiki/Law_of_4_February_1794" }
 - { id: 1796-loto-blanco, fecha: { año: 1796, precision: año }, titulo: "Rebelión del Loto Blanco contra los Qing", region: China, lat: 31.0, lon: 110.5, fuente: "https://en.wikipedia.org/wiki/White_Lotus_Rebellion" }
 - { id: 1798-egipto, fecha: { año: 1798, mes: 7, precision: mes }, titulo: "Napoleón desembarca en Egipto", region: Islam, lat: 31.2, lon: 29.92, fuente: "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria" }

@@ -1,0 +1,56 @@
+id: 1755-lisboa
+titulo: "Terremoto de Lisboa"
+rotulo: "Lisboa, 1755"
+fecha: { año: 1755, mes: 11, dia: 1, precision: dia }
+lugar: { nombre: "Lisboa", lat: 38.71, lon: -9.137 }
+region: Iberia
+quePaso: >-
+  Mañana de Todos los Santos, con las iglesias llenas. Tiembla la
+  tierra, el mar se retira y vuelve, y el fuego de las velas y las
+  cocinas arde durante días. Nadie sabrá cuántos murieron. El futuro
+  marqués de Pombal toma el mando: entierra, raciona, persigue el saqueo
+  y, sobre el solar, traza una ciudad de calles rectas y casas pensadas
+  para resistir.
+porQueEsFecha: >-
+  El terremoto que sacudió el optimismo: Voltaire lo convirtió en un
+  poema contra el «todo está bien», y Rousseau le contestó que la
+  naturaleza no había juntado allí tantas casas. Russell Dynes lo
+  considera el primer desastre moderno, porque el Estado asume la
+  respuesta y reconstruye para prevenir. Ana Cristina Araújo añade el
+  otro lado: Pombal supo usarlo, con prensa y propaganda, a favor del
+  absolutismo ilustrado, y ayudó a que una catástrofe dejara de leerse
+  como castigo.
+lecturas:
+  - tipo: fuente
+    autor: "Voltaire"
+    obra: "Poème sur le désastre de Lisbonne"
+    ref: "1756"
+    tesis: >-
+      Contra los filósofos que repiten que todo está bien, muestra los
+      cadáveres y pregunta.
+    url: https://fr.wikisource.org/wiki/Poème_sur_le_désastre_de_Lisbonne/Édition_Garnier
+    acceso: directo
+  - tipo: historiografía
+    autor: "Russell R. Dynes"
+    obra: "The Lisbon Earthquake in 1755: The First Modern Disaster"
+    ref: "University of Delaware"
+    tesis: >-
+      El primer desastre moderno: respuesta coordinada del Estado y
+      reconstrucción con ánimo de prevenir.
+    url: https://udspace.udel.edu/items/bc62093d-d754-4564-a732-e15ee9ffd4d1
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Ana Cristina Araújo"
+    obra: "The Lisbon Earthquake of 1755: Public Distress and Political Propaganda"
+    ref: "e-Journal of Portuguese History, 4 (1), 2006"
+    tesis: >-
+      Pombal hizo del desastre un acto político y favoreció una lectura
+      secular frente a la providencial.
+    url: https://estudogeral.uc.pt/handle/10316/13574
+    acceso: indirecto
+relaciones:
+  - tipo: contrapunto
+    id: 79-vesubio
+    nota: "Otra ciudad borrada en un día."
+  - tipo: contexto
+    id: 1751-enciclopedia

@@ -1,0 +1,64 @@
+id: 1649-carlos-i
+titulo: "Inglaterra decapita a su rey, Carlos I"
+rotulo: "Carlos I"
+fecha: { año: 1649, mes: 1, dia: 30, precision: dia }
+notaFecha: >-
+  Calendario juliano. En el gregoriano, 9 de febrero. La orden de
+  ejecución dice 1648 porque el año inglés empezaba en marzo.
+lugar: { nombre: "Whitehall, Londres", lat: 51.5045, lon: -0.126 }
+region: Europa
+quePaso: >-
+  Ante la Banqueting House de Whitehall, el verdugo corta la cabeza a
+  Carlos I. Lo ha condenado un tribunal creado por lo que queda de la
+  Cámara de los Comunes después de que el ejército expulsara a los
+  diputados contrarios. El rey se había negado a reconocerlo y a
+  responder. En primavera se suprimen la monarquía y la Cámara de los
+  Lores.
+porQueEsFecha: >-
+  A muchos reyes los habían matado antes, pero a escondidas, en batalla
+  o por orden de otro monarca. A este se le juzga en público y en nombre
+  del pueblo. Sean Kelsey sostiene que el final no estaba escrito:
+  muchos comisarios querían negociar, rebajaron los cargos y le dieron
+  una oportunidad tras otra de responder. Clive Holmes replica que esa
+  lectura está mal fundada y se fía demasiado de los periódicos de la
+  época. La discusión sigue abierta. En 1660 volvió la monarquía; el
+  precedente ya no se pudo borrar.
+lecturas:
+  - tipo: fuente
+    autor: "Alto Tribunal de Justicia"
+    obra: "Orden de ejecución de Carlos I"
+    ref: "29 de enero de 1649"
+    tesis: >-
+      El rey, convicto de alta traición, ha de morir al día siguiente,
+      en plena calle, entre las diez y las cinco.
+    url: https://en.wikisource.org/wiki/Death_warrant_of_King_Charles_I
+    acceso: directo
+  - tipo: historiografía
+    autor: "Sean Kelsey"
+    obra: "Politics and Procedure in the Trial of Charles I"
+    tesis: >-
+      El tribunal estaba dividido, y su procedimiento servía más para
+      limitar el regicidio que para asegurarlo.
+    url: https://historycooperative.org/?p=47417
+    acceso: directo
+  - tipo: historiografía
+    autor: "Clive Holmes"
+    obra: "The Trial and Execution of Charles I"
+    ref: "The Historical Journal, 53, 2010"
+    tesis: >-
+      Rechaza la tesis del juicio como negociación: descansa en un uso
+      poco crítico de la prensa.
+    url: https://doi.org/10.1017/S0018246X10000026
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 1648-westfalia
+    nota: "Tres meses antes, Europa firmaba la paz."
+  - tipo: contrapunto
+    id: 1610-enrique-iv
+    nota: "Un rey asesinado; otro, juzgado."
+  - tipo: consecuencia
+    id: 1688-gloriosa
+    nota: "La segunda vez bastó con echarlo."
+  - tipo: contrapunto
+    id: 1793-luis-xvi
