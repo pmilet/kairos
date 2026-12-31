@@ -16,14 +16,14 @@ quePaso: >-
   el primer navegador y la primera página.
 porQueEsFecha: >-
   La web no tiene día de nacimiento, y el propio CERN celebra varios. En
-  1989 hay una propuesta interna; en 1990, un programa en un ordenador de
-  un despacho; en agosto de 1991 sale del laboratorio. Pero lo que hizo
-  que fuera la web y no un sistema más fue una firma: el 30 de abril de
-  1993 dos directores del CERN renuncian a cobrar por ella y la entregan
-  al dominio público. Elegir fecha es elegir qué se considera decisivo,
-  la idea, el código, la publicación o la renuncia. Aquí se toma el día
-  en que la web salió a la red, pero la fecha fuerte bien podría ser la
-  de 1993.
+  1989 hay una propuesta interna; en 1990, un programa en un ordenador
+  de un despacho; en agosto de 1991 sale del laboratorio. Pero lo que
+  hizo que fuera la web y no un sistema más fue una firma: el 30 de
+  abril de 1993 dos directores del CERN renuncian a los derechos sobre
+  el código y lo entregan al dominio público. Elegir fecha es elegir qué
+  se considera decisivo, la idea, el código, la publicación o la
+  renuncia. Aquí se toma el día en que la web salió a la red, pero la
+  fecha fuerte bien podría ser la de 1993.
 lecturas:
   - tipo: fuente
     autor: Tim Berners-Lee
@@ -40,8 +40,8 @@ lecturas:
     obra: Declaración del CERN que pone la web en el dominio público
     ref: "30 de abril de 1993"
     tesis: >-
-      La tecnología de la web podrá usarla cualquiera, sin pagar nada al
-      CERN.
+      El CERN renuncia a todos sus derechos sobre el código: cualquiera
+      puede usarlo, copiarlo, modificarlo y redistribuirlo.
     url: https://home.cern/30-years-free-and-open-web/
     acceso: indirecto
   - tipo: historiografía
@@ -49,8 +49,9 @@ lecturas:
     obra: A short history of the Web
     tesis: >-
       La web se concibió para que científicos de todo el mundo
-      compartieran información de forma automática. Fue la liberación
-      del software lo que le permitió crecer.
+      compartieran información de forma automática. Creció porque el
+      código era libre y porque aparecieron navegadores fáciles de usar,
+      como Mosaic en 1993.
     url: https://home.cern/science/computing/the-birth-of-the-web/short-history-web/
     acceso: directo
 relaciones:

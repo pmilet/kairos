@@ -45,13 +45,13 @@ lecturas:
   - tipo: historiografía
     autor: Laurence M. Ball
     obra: "The Fed and Lehman Brothers: Setting the Record Straight on a Financial Disaster"
-    ref: "Cambridge University Press, 2018"
+    ref: "Cambridge University Press, 2018; el autor lo resume en un documento de trabajo del NBER, 2016"
     tesis: >-
       La Reserva Federal pudo rescatar a Lehman: tenía garantías
       suficientes para prestarle. No lo hizo por presiones políticas y
       porque no calculó lo que la quiebra iba a costar.
-    url: https://resolve.cambridge.org/core/books/fed-and-lehman-brothers/14BE6C2AD579DC4782EC27F2A6AF2FA6
-    acceso: indirecto
+    url: https://www.nber.org/papers/w22410.pdf
+    acceso: directo
   - tipo: historiografía
     autor: Adam Tooze
     obra: "Crashed: How a Decade of Financial Crises Changed the World"

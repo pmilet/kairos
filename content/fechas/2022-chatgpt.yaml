@@ -39,9 +39,10 @@ lecturas:
     obra: "ChatGPT Is a Blurry JPEG of the Web"
     ref: "The New Yorker, 9 de febrero de 2023"
     tesis: >-
-      Un modelo de lenguaje funciona como una compresión con pérdida de
-      todo el texto de la web: conserva mucho, pero devuelve paráfrasis
-      y no citas, y por eso a veces inventa.
+      Un modelo de lenguaje es como una copia comprimida y borrosa de
+      todo el texto de la web: conserva mucho, pero devuelve
+      aproximaciones y no el original. Como salen bien redactadas,
+      solemos darlas por buenas.
     url: https://kottke.org/23/02/ted-chiang-chatgpt-is-a-blurry-jpeg-of-the-web
     acceso: indirecto
   - tipo: historiografía
