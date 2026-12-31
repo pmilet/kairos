@@ -97,6 +97,7 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
   );
   const enMapa = useMemo(() => new Set(asignados.map((a) => a.entidad)), [asignados]);
   const deLaElegida = asignados.filter((a) => a.entidad === entidadElegida);
+  const dependientes = deLaElegida.filter((a) => !a.propio).length;
 
   useEffect(() => {
     if (foto === undefined) return;
@@ -322,7 +323,7 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
               <span className="nota">
                 {' · '}en la fuente: {[...new Set(deLaElegida.filter((a) => a.propio).map((a) => a.territorio.nombre))].join(', ') || '—'}
                 {deLaElegida.some((a) => !a.propio) &&
-                  ` · más ${deLaElegida.filter((a) => !a.propio).length} territorios dependientes`}
+                  ` · más ${dependientes} ${dependientes === 1 ? 'territorio dependiente' : 'territorios dependientes'}`}
                 {deLaElegida.some((a) => a.propio && a.territorio.precision === 1) && ' · frontera aproximada'}
               </span>
             </p>
@@ -349,6 +350,8 @@ export function VistaMapa({ año, eventos, entidades }: Props) {
                 </span>
                 <span className="vigencia">
                   {etiquetaAño(e.desde)}–{e.hasta === undefined ? 'hoy' : etiquetaAño(e.hasta)}
+                  {/* Si la vigencia cruza el cambio de era, se dice a qué lado cae el final. */}
+                  {e.desde <= 0 && e.hasta !== undefined && e.hasta > 0 && ' d. C.'}
                 </span>
               </button>
             </li>
