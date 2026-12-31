@@ -35,12 +35,12 @@ lecturas:
     acceso: directo
   - tipo: historiografía
     autor: Anuar Israel Ortega Galindo
-    obra: La versión oficial sobre el movimiento estudiantil de 1968 y Luis Gutiérrez Oropeza
-    ref: Universidad Nacional de Colombia, sede Medellín, vol. 4, n.º 8 (2018)
+    obra: La versión oficial sobre el movimiento estudiantil de 1968 desde la óptica militar
+    ref: "Tesis, Universidad Nacional Autónoma de México; resumida en un artículo de 2018"
     tesis: >-
       Estudia cómo se construyó la versión oficial: la violencia se
       justificó como respuesta a una conspiración internacional.
-    url: https://cienciashumanasyeconomicas.medellin.unal.edu.co/Boletin-2018-01/8Articulo_La_version_oficial_sobre_el_movimiento_estudiantil_de_1968_1.pdf
+    url: https://ru.dgb.unam.mx/jspui/bitstream/20.500.14330/TES01000826865/3/0826865.pdf
     acceso: directo
 relaciones:
   - tipo: contexto
