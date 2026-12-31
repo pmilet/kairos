@@ -1,0 +1,54 @@
+id: 1994-mandela
+titulo: Nelson Mandela, presidente de Sudáfrica
+rotulo: Mandela
+fecha: { año: 1994, mes: 5, dia: 10, precision: dia }
+notaFecha: >-
+  Las elecciones fueron el 27 de abril, que Sudáfrica celebra como Día
+  de la Libertad.
+lugar: { nombre: "Union Buildings, Pretoria", lat: -25.74, lon: 28.21 }
+region: África
+quePaso: >-
+  Nelson Mandela jura como presidente en los Union Buildings de
+  Pretoria, ante decenas de dirigentes extranjeros. Dos semanas antes,
+  en las primeras elecciones con sufragio universal, el Congreso
+  Nacional Africano había obtenido el 62,7 % de los votos. Mandela había
+  pasado veintisiete años en la cárcel.
+porQueEsFecha: >-
+  Sudáfrica no celebra este día sino el 27 de abril, el de las urnas: la
+  fecha nacional es el voto, no el hombre. Fuera ocurre al revés, y el
+  final del apartheid lleva el rostro de Mandela. La otra disputa es qué
+  clase de final fue. Se habló de milagro, porque no hubo la guerra
+  civil racial que casi todos preveían. Saunders trata la palabra con
+  cautela: fue un compromiso negociado, sin causa única, en el que
+  pesaron sobre todo las revueltas de los años ochenta. La izquierda lo
+  leyó como una claudicación, el paso del poder de una élite a otra. La
+  política económica apenas cambió, y Sudáfrica siguió entre las
+  sociedades más desiguales del mundo.
+lecturas:
+  - tipo: fuente
+    autor: Nelson Mandela
+    obra: Discurso de investidura
+    ref: "Pretoria, 10 de mayo de 1994"
+    tesis: >-
+      De un desastre humano que duró demasiado debe nacer una sociedad
+      de la que toda la humanidad se sienta orgullosa. Ha llegado el
+      momento de curar las heridas.
+    url: https://www.history.com/this-day-in-history/may-10/nelson-mandela-inaugurated
+  - tipo: historiografía
+    autor: Christopher Saunders
+    obra: "Negotiation, Transition and Freedom, capítulo 1"
+    ref: "Libro encargado por el Departamento de Educación de Sudáfrica; en South African History Online"
+    tesis: >-
+      Ninguna causa explica por sí sola la transición. Fue pacífica en
+      términos relativos y, a la vez, un compromiso: el nuevo gobierno
+      mantuvo en lo esencial la política económica.
+    url: https://www.sahistory.org.za/archive/book-6-negotiation-transition-and-freedom-chapter-1-transition-context-christopher-saunders
+relaciones:
+  - tipo: causa
+    id: 1990-mandela-libre
+  - tipo: causa
+    id: 1948-apartheid
+    nota: Cuarenta y seis años de apartheid.
+  - tipo: contexto
+    id: 1994-ruanda
+    nota: Las mismas semanas, el genocidio de Ruanda.

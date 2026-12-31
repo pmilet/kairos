@@ -1,0 +1,62 @@
+id: 1991-web
+titulo: Berners-Lee anuncia la World Wide Web en Internet
+rotulo: La web
+fecha: { año: 1991, mes: 8, dia: 6, precision: dia }
+notaFecha: >-
+  Es una de cuatro fechas posibles: la propuesta es de marzo de 1989, el
+  primer servidor de la Navidad de 1990 y la cesión al dominio público
+  del 30 de abril de 1993.
+lugar: { nombre: "CERN, Meyrin", lat: 46.23, lon: 6.05 }
+region: Europa
+quePaso: >-
+  Tim Berners-Lee, que trabaja en el CERN, anuncia en un grupo de
+  noticias de Internet el software de la World Wide Web. Lo había
+  propuesto en marzo de 1989 para que los físicos compartieran
+  información, y a finales de 1990 tenía funcionando el primer servidor,
+  el primer navegador y la primera página.
+porQueEsFecha: >-
+  La web no tiene día de nacimiento, y el propio CERN celebra varios. En
+  1989 hay una propuesta interna; en 1990, un programa en un ordenador de
+  un despacho; en agosto de 1991 sale del laboratorio. Pero lo que hizo
+  que fuera la web y no un sistema más fue una firma: el 30 de abril de
+  1993 dos directores del CERN renuncian a cobrar por ella y la entregan
+  al dominio público. Elegir fecha es elegir qué se considera decisivo,
+  la idea, el código, la publicación o la renuncia. Aquí se toma el día
+  en que la web salió a la red, pero la fecha fuerte bien podría ser la
+  de 1993.
+lecturas:
+  - tipo: fuente
+    autor: Tim Berners-Lee
+    obra: "Information Management: A Proposal"
+    ref: "CERN, marzo de 1989; reenviada en mayo de 1990"
+    tesis: >-
+      Propone un sistema de información distribuido, basado en
+      hipertexto, para enlazar y consultar documentos entre ordenadores
+      distintos.
+    url: https://www.w3.org/History.html
+  - tipo: fuente
+    autor: Walter Hoogland y Helmut Weber
+    obra: Declaración del CERN que pone la web en el dominio público
+    ref: "30 de abril de 1993"
+    tesis: >-
+      La tecnología de la web podrá usarla cualquiera, sin pagar nada al
+      CERN.
+    url: https://home.cern/30-years-free-and-open-web/
+  - tipo: historiografía
+    autor: CERN
+    obra: A short history of the Web
+    tesis: >-
+      La web se concibió para que científicos de todo el mundo
+      compartieran información de forma automática. Fue la liberación
+      del software lo que le permitió crecer.
+    url: https://home.cern/science/computing/the-birth-of-the-web/short-history-web/
+relaciones:
+  - tipo: contexto
+    id: 1968-engelbart
+    nota: El hipertexto ya se había mostrado en público en 1968.
+  - tipo: consecuencia
+    id: 2022-chatgpt
+    nota: Tres décadas de texto en la web son su materia prima.
+  - tipo: contexto
+    id: 1989-muro
+    nota: La propuesta es del mismo año.

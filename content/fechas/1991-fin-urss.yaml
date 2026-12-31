@@ -1,0 +1,64 @@
+id: 1991-fin-urss
+titulo: Se disuelve la Unión Soviética
+rotulo: Fin de la URSS
+fecha: { año: 1991, mes: 12, dia: 25, precision: dia }
+notaFecha: >-
+  El 25 dimite Gorbachov y se arría la bandera. La declaración formal de
+  disolución es del día 26.
+lugar: { nombre: "Kremlin, Moscú", lat: 55.75, lon: 37.62 }
+region: Europa oriental
+quePaso: >-
+  Mijaíl Gorbachov anuncia por televisión su dimisión como presidente de
+  la Unión Soviética, y la bandera roja se arría en el Kremlin. Al día
+  siguiente, lo que queda del Parlamento soviético declara disuelta la
+  Unión. El 8 de diciembre Rusia, Ucrania y Bielorrusia habían firmado
+  en Belovezha que la Unión dejaba de existir.
+porQueEsFecha: >-
+  Tiene al menos cuatro días candidatos, y cada uno cuenta una historia.
+  El 1 de diciembre Ucrania vota su independencia; el 8 tres repúblicas
+  firman el acta de defunción; el 25 dimite Gorbachov; el 26 lo certifica
+  el Parlamento. Esa misma noche Bush la presentó como victoria de
+  Estados Unidos en la Guerra Fría. Plokhy lo niega: Washington intentó
+  hasta el final sostener a Gorbachov y la Unión, por miedo al arsenal
+  nuclear, y lo que la deshizo fue la decisión ucraniana. Siegelbaum
+  subraya la ironía del golpe de agosto, pensado para salvar el Estado
+  centralizado y que aceleró su final. Para unos fue una liberación;
+  Putin la llamó la mayor catástrofe geopolítica del siglo.
+lecturas:
+  - tipo: fuente
+    autor: Borís Yeltsin, Leonid Kravchuk y Stanislav Shushkévich
+    obra: Acuerdos de Belovezha
+    ref: "8 de diciembre de 1991"
+    tesis: >-
+      Rusia, Ucrania y Bielorrusia reconocen cada una la independencia
+      de las otras y crean la Comunidad de Estados Independientes en
+      lugar de la Unión Soviética.
+    url: https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union
+  - tipo: historiografía
+    autor: Serhii Plokhy
+    obra: "The Last Empire: The Final Days of the Soviet Union"
+    ref: "Basic Books, 2014"
+    tesis: >-
+      El colapso no fue obra de Estados Unidos. Bush apoyó a Gorbachov
+      mientras este resistía a los movimientos independentistas. Lo
+      decisivo ocurrió en las repúblicas, y sobre todo en Ucrania.
+    url: https://wcfia.harvard.edu/publications/last-empire-final-days-soviet-union
+  - tipo: historiografía
+    autor: Lewis Siegelbaum
+    obra: The End of the Soviet Union
+    ref: "Seventeen Moments in Soviet History, Michigan State University"
+    tesis: >-
+      El golpe de agosto quería frenar el debilitamiento del centro y
+      precipitó la disolución. Diciembre fue el mes de los golpes
+      mortales, empezando por el referéndum ucraniano.
+    url: https://soviethistory.msu.edu/1991/end-of-the-soviet-union/
+relaciones:
+  - tipo: causa
+    id: 1985-gorbachov
+  - tipo: causa
+    id: 1989-muro
+  - tipo: contexto
+    id: 1922-urss
+    nota: Sesenta y nueve años después de su fundación.
+  - tipo: consecuencia
+    id: 2014-crimea
