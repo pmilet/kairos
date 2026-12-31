@@ -1,0 +1,57 @@
+id: 2008-lehman
+titulo: Quiebra de Lehman Brothers
+rotulo: Lehman Brothers
+fecha: { año: 2008, mes: 9, dia: 15, precision: dia }
+lugar: { nombre: Nueva York, lat: 40.76, lon: -73.98 }
+region: América del Norte
+quePaso: >-
+  A la 1:45 de la madrugada del lunes, el banco de inversión Lehman
+  Brothers presenta su quiebra en un tribunal de Nueva York. No puede
+  renovar su financiación a corto plazo y la Reserva Federal, que había
+  intervenido con Bear Stearns y lo hará con AIG, no lo rescata. La
+  crisis financiera, que ya estaba en marcha, se acelera en todo el
+  mundo.
+porQueEsFecha: >-
+  Es la fecha de una decisión, y se discute si lo fue. Bernanke sostuvo
+  que la Reserva Federal no tenía autoridad legal para salvar a Lehman.
+  Ball, tras cuatro años con los documentos, concluye que sí pudo y que
+  eligió no hacerlo, por presión política y porque subestimó el daño.
+  Tooze discute otra cosa: de quién fue la crisis. No fue estadounidense
+  sino del sistema bancario transatlántico, dependiente del dólar, y lo
+  que la contuvo fueron las líneas de divisas que la Reserva Federal
+  abrió a otros bancos centrales. El día que debía marcar el declive
+  americano acabó confirmando el papel del dólar.
+lecturas:
+  - tipo: fuente
+    autor: Ben Bernanke
+    obra: Declaraciones sobre la quiebra de Lehman
+    ref: "2010; citadas por Laurence Ball"
+    tesis: >-
+      La única forma de salvar a Lehman habría sido infringir la ley, y
+      la Reserva Federal no debía hacerlo.
+    url: https://cepr.org/voxeu/columns/fed-and-lehman-brothers-new-narrative
+  - tipo: historiografía
+    autor: Laurence M. Ball
+    obra: "The Fed and Lehman Brothers: Setting the Record Straight on a Financial Disaster"
+    ref: "Cambridge University Press, 2018"
+    tesis: >-
+      La Reserva Federal pudo rescatar a Lehman: tenía garantías
+      suficientes para prestarle. No lo hizo por presiones políticas y
+      porque no calculó lo que la quiebra iba a costar.
+    url: https://resolve.cambridge.org/core/books/fed-and-lehman-brothers/14BE6C2AD579DC4782EC27F2A6AF2FA6
+  - tipo: historiografía
+    autor: Adam Tooze
+    obra: "Crashed: How a Decade of Financial Crises Changed the World"
+    ref: "Allen Lane, 2018; reseña de Simon Wren-Lewis, London Review of Books"
+    tesis: >-
+      La causa de fondo fue un sistema bancario transatlántico, unos
+      veinticinco bancos globales, sin colchones para resistir. Nunca un
+      sistema tan grande había estado tan cerca de implosionar.
+    url: https://www.lrb.co.uk/v40/n20/simon-wren-lewis/bait-and-switch
+relaciones:
+  - tipo: contexto
+    id: 1929-crac
+    nota: La comparación obligada.
+  - tipo: contexto
+    id: 2008-obama
+    nota: Siete semanas después, Estados Unidos elige presidente.

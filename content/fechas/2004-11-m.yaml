@@ -1,0 +1,52 @@
+id: 2004-11-m
+titulo: Atentados del 11 de marzo en Madrid
+rotulo: 11-M
+fecha: { año: 2004, mes: 3, dia: 11, precision: dia }
+lugar: { nombre: "Estación de Atocha, Madrid", lat: 40.407, lon: -3.69 }
+region: Iberia
+quePaso: >-
+  Entre las 7:37 y las 7:40 estallan diez bombas en cuatro trenes de
+  cercanías de Madrid. Mueren 191 personas, 193 con las que fallecieron
+  después, y hay más de 1800 heridos. Faltan tres días para las
+  elecciones generales. El Gobierno atribuye el atentado a ETA; el 14 de
+  marzo gana el PSOE. En octubre de 2007 la Audiencia Nacional condena a
+  la célula yihadista y descarta toda conexión con ETA.
+porQueEsFecha: >-
+  La fecha son en realidad cuatro días, del 11 al 14 de marzo, y se
+  discuten dos cosas. La autoría quedó fijada por la sentencia, pero
+  durante más de tres años siguió en disputa política: el Gobierno
+  mantuvo la hipótesis de ETA cuando las pruebas apuntaban a otro lado, y
+  después circularon versiones alternativas que el juicio desmontó. La
+  otra cuestión es si el atentado cambió las elecciones. Iturriaga lo
+  considera muy importante pero no la única causa: pesaron también la
+  guerra de Irak y las políticas del Gobierno, y votaron dos millones y
+  medio de personas más que en 2000.
+lecturas:
+  - tipo: fuente
+    autor: Audiencia Nacional
+    obra: Sentencia del juicio del 11-M
+    ref: "Octubre de 2007; el Tribunal Supremo revisó algunas penas en 2008"
+    tesis: >-
+      Los autores fueron una célula yihadista. No hubo conexión alguna
+      entre ella y ETA.
+    url: https://maldita.es/malditobulo/20240310/atentado-11-M-20-anos-historia-espana-datos-claves/
+  - tipo: historiografía
+    autor: Diego Iturriaga Barco
+    obra: "Más que cuatro días: los 11-14 M"
+    ref: "En España en democracia. Actas del IV Congreso Internacional de Historia de Nuestro Tiempo, Universidad de La Rioja, 2014, pp. 83–95"
+    tesis: >-
+      El Gobierno culpó a ETA demasiado pronto y por interés electoral. La
+      movilización del 13 de marzo, convocada por SMS, sorprendió al PP y
+      a buena parte del PSOE. El atentado fue decisivo en el resultado,
+      aunque no su única causa.
+    url: https://dialnet.unirioja.es/descarga/articulo/4847534.pdf
+relaciones:
+  - tipo: contexto
+    id: 2001-11-s
+    nota: Dos años y medio después, y con un nombre calcado.
+  - tipo: causa
+    id: 2003-invasion-irak
+    nota: España había apoyado la invasión.
+  - tipo: contexto
+    id: 1968-eta
+    nota: La primera hipótesis oficial fue ETA.

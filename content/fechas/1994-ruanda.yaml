@@ -1,0 +1,62 @@
+id: 1994-ruanda
+titulo: Empieza el genocidio contra los tutsis en Ruanda
+rotulo: Ruanda
+fecha: { año: 1994, mes: 4, dia: 7, precision: dia }
+notaFecha: El avión presidencial fue derribado la noche del 6 de abril.
+lugar: { nombre: Kigali, lat: -1.95, lon: 30.06 }
+region: África
+quePaso: >-
+  La noche del 6 de abril es derribado sobre Kigali el avión en el que
+  vuelven los presidentes de Ruanda, Juvénal Habyarimana, y de Burundi.
+  En pocas horas, militares matan a los dirigentes opuestos al Poder
+  Hutu, entre ellos la primera ministra, y a diez cascos azules belgas.
+  En unos cien días son asesinados al menos medio millón de tutsis,
+  además de hutus moderados.
+porQueEsFecha: >-
+  Hay dos fechas y una pregunta entre ellas. El 6 de abril cae el avión,
+  y sigue sin aclararse quién lo derribó: unos acusan a la guerrilla
+  tutsi y otros a los propios extremistas hutus. El 7 empiezan las
+  matanzas. Lo que se discute es si el atentado disparó un plan o lo
+  creó. Des Forges documentó una campaña organizada desde arriba, y Human
+  Rights Watch tituló su relato de ese día «el plan funciona». Straus, tras entrevistar a
+  más de doscientos condenados, niega que el genocidio estuviera
+  decidido antes del 6 de abril y pone el peso en la guerra, en la
+  inseguridad que siguió al atentado y en el poder del Estado sobre
+  gente corriente. También la cifra de muertos sigue en disputa.
+lecturas:
+  - tipo: historiografía
+    autor: Alison Des Forges
+    obra: "Leave None to Tell the Story: Genocide in Rwanda"
+    ref: "Human Rights Watch, 1999"
+    tesis: >-
+      Fueron asesinados al menos medio millón de tutsis, unas tres
+      cuartas partes de los que vivían en Ruanda. A las pocas horas del
+      atentado, el ejército eliminó a los dirigentes que se oponían al
+      Poder Hutu.
+    url: https://www.hrw.org/legacy/reports/1999/rwanda/
+  - tipo: historiografía
+    autor: Scott Straus
+    obra: "The Order of Genocide: Race, Power, and War in Rwanda"
+    ref: "Cornell University Press, 2006; reseña de Martin Shaw"
+    tesis: >-
+      Sin guerra no habría habido genocidio. La guerra dio la razón de
+      seguridad para matar, y el asesinato del presidente disparó la
+      inseguridad. Los ejecutores fueron en su mayoría campesinos
+      corrientes.
+    url: https://martinshaw.org/2009/12/12/review-of-straus-the-order-of-genocide-in-world-politics-2007/
+  - tipo: fuente
+    autor: Naciones Unidas
+    obra: Informe de la investigación independiente sobre la actuación de la ONU en Ruanda
+    ref: "1999"
+    tesis: >-
+      La ONU y sus Estados miembros fallaron a Ruanda: ignoraron los
+      indicios de que se preparaba un genocidio y no actuaron cuando
+      empezó.
+    url: https://theweek.com/history/rwandas-killing-fields-genocide
+relaciones:
+  - tipo: contexto
+    id: 1994-mandela
+    nota: Las mismas semanas, Sudáfrica deja atrás el apartheid.
+  - tipo: contexto
+    id: 1995-srebrenica
+    nota: Un año después, otra matanza ante cascos azules.

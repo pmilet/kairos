@@ -46,4 +46,3 @@
 - { id: 1949-china-popular, fecha: { año: 1949, mes: 10, dia: 1, precision: dia }, titulo: "Mao proclama la República Popular China", region: China, lat: 39.9, lon: 116.4, fuente: "https://en.wikipedia.org/wiki/Proclamation_of_the_People's_Republic_of_China" }
 - { id: 1957-sputnik, fecha: { año: 1957, mes: 10, dia: 4, precision: dia }, titulo: "La URSS lanza el Sputnik 1, primer satélite artificial", region: Asia central, lat: 45.92, lon: 63.34, fuente: "https://en.wikipedia.org/wiki/Sputnik_1" }
 - { id: 1994-mandela, fecha: { año: 1994, mes: 5, dia: 10, precision: dia }, titulo: "Nelson Mandela, presidente de Sudáfrica", region: África, lat: -25.74, lon: 28.21, fuente: "https://en.wikipedia.org/wiki/Presidency_of_Nelson_Mandela" }
-- { id: 2001-11-s, fecha: { año: 2001, mes: 9, dia: 11, precision: dia }, titulo: "Atentados del 11 de septiembre", region: América del Norte, lat: 40.7115, lon: -74.0134, fuente: "https://en.wikipedia.org/wiki/September_11_attacks" }
