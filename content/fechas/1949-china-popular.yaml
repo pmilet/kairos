@@ -57,12 +57,12 @@ lecturas:
   - tipo: historiografía
     autor: Odd Arne Westad
     obra: "Decisive Encounters: The Chinese Civil War, 1946–1950"
-    ref: "Stanford University Press, 2003"
+    ref: "Stanford University Press, 2003; reseña en Project MUSE"
     tesis: >-
-      La victoria comunista se decidió en la guerra civil, en lo
-      militar, lo político y lo diplomático. No estaba escrita de
-      antemano.
-    url: https://muse.jhu.edu/article/171166
+      Nada estaba decidido en 1945. La victoria comunista se jugó en la
+      guerra civil: en las batallas de Manchuria, en la ayuda soviética
+      y en el espionaje dentro del mando nacionalista.
+    url: https://muse.jhu.edu/article/183815/pdf
     acceso: indirecto
 relaciones:
   - tipo: causa
