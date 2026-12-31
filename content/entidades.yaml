@@ -21,14 +21,14 @@
 - { nombre: Silla unificada, desde: 668, hasta: 935, mapa: ["Silla"] }
 - { nombre: Rashtrakutas, desde: 753, hasta: 982, mapa: ["Rashtrakuta state", "Rashtrakuta"] }
 # En torno a 1492. Las fechas de inicio y fin son convencionales.
-- { nombre: Corona de Castilla, desde: 1230, hasta: 1715, mapa: ["Castile", "Castille", "Spain"] }
+- { nombre: Corona de Castilla, desde: 1230, hasta: 1715, mapa: ["Castile", "Castille", "Spain", "Castilla"] }
 - { nombre: "España borbónica", desde: 1715, hasta: 1868, mapa: ["Spain"] }
 - { nombre: Corona de Aragón, desde: 1162, hasta: 1716, mapa: ["Aragón"] }
 - { nombre: Emirato nazarí de Granada, desde: 1238, hasta: 1492, mapa: ["Granada"] }
 - { nombre: Reino de Navarra independiente, desde: 824, hasta: 1512, mapa: ["Navarre"] }
 - { nombre: Reino de Portugal, desde: 1139, hasta: 1910, mapa: ["Portugal"] }
 - { nombre: Reino de Francia, desde: 987, hasta: 1792, mapa: ["Kingdom of France", "France"] }
-- { nombre: Reino de Inglaterra, desde: 927, hasta: 1707, mapa: ["England", "England and Ireland", "English territory"] }
+- { nombre: Reino de Inglaterra, desde: 927, hasta: 1707, mapa: ["England", "England and Ireland", "English territory", "Angevin Empire"] }
 - { nombre: Sacro Imperio Romano Germánico, desde: 962, hasta: 1806, mapa: ["Holy Roman Empire"] }
 - { nombre: Estados Pontificios, desde: 756, hasta: 1870, mapa: ["Papal States"] }
 - { nombre: República de Venecia, desde: 697, hasta: 1797, mapa: ["Venice"] }
@@ -91,3 +91,88 @@
 - { nombre: Califato de Sokoto, desde: 1804, hasta: 1903, mapa: ["Sokoto Caliphate", "Fulani Empire"] }
 - { nombre: Reino zulú, desde: 1816, hasta: 1897, mapa: ["Zulu", "Zululand"] }
 - { nombre: Egipto de Mehmet Alí y sus sucesores, desde: 1805, hasta: 1882, mapa: ["Egypt"] }
+
+# Antigüedad y Edad Media. Vigencias convencionales, de conocimiento general;
+# en la Antigüedad son aproximadas y, para Mesopotamia, en cronología media.
+- { nombre: "Civilización del valle del Indo", desde: -3299, hasta: -1299, mapa: ["Indus valley civilization"] }
+- { nombre: "Creta minoica", desde: -1999, hasta: -1449, mapa: ["Minoan"] }
+- { nombre: "Reino Medio de Egipto", desde: -2054, hasta: -1649, mapa: ["Egypt"] }
+- { nombre: "Imperio hitita", desde: -1649, hasta: -1177, mapa: ["Hittites"] }
+- { nombre: "China Shang", desde: -1599, hasta: -1045, mapa: ["Zhoa"] } # la fuente rotula «Zhoa» el Estado del río Amarillo ya en la foto de 1500 a. C.
+- { nombre: "Reino Nuevo de Egipto", desde: -1549, hasta: -1068, mapa: ["Egypt"] }
+- { nombre: "Olmecas", desde: -1399, hasta: -399, mapa: ["Olmec"] }
+- { nombre: "China Zhou", desde: -1045, hasta: -255, mapa: ["Zhoa", "Zhou states"] }
+- { nombre: "Imperio neoasirio", desde: -910, hasta: -608, mapa: ["Assyria"] }
+- { nombre: "Cultura chavín", desde: -899, hasta: -249, mapa: ["Chavin"] }
+- { nombre: "Urartu", desde: -859, hasta: -589, mapa: ["Urartu"] }
+- { nombre: "Cartago", desde: -813, hasta: -145, mapa: ["Carthaginian Empire", "Carthage"] }
+- { nombre: "Ciudades griegas", desde: -799, hasta: -337, mapa: ["Greek city-states", "Greek colonies"] }
+- { nombre: "Reino de Kush", desde: -779, hasta: 350, mapa: ["Kush", "Meroe"] }
+- { nombre: "Egipto saíta", desde: -663, hasta: -524, mapa: ["Egypt"] }
+- { nombre: "Imperio neobabilónico", desde: -625, hasta: -538, mapa: ["Babylonia"] }
+- { nombre: "Imperio aqueménida", desde: -549, hasta: -329, mapa: ["Achaemenid Empire"] }
+- { nombre: "República romana", desde: -508, hasta: -26, mapa: ["Roman Republic", "Rome"] }
+- { nombre: "Imperio de Alejandro Magno", desde: -335, hasta: -322, mapa: ["Empire of Alexander"] }
+- { nombre: "Imperio maurya", desde: -319, hasta: -184, mapa: ["Mauryan Empire"] }
+- { nombre: "Imperio seléucida", desde: -311, hasta: -62, mapa: ["Seleucid Kingdom"] }
+- { nombre: "Egipto ptolemaico", desde: -304, hasta: -29, mapa: ["Ptolemaic Kingdom"] }
+- { nombre: "Imperio parto", desde: -246, hasta: 224, mapa: ["Parthian Empire"] }
+- { nombre: "China Qin", desde: -220, hasta: -205, mapa: ["Qin"] }
+- { nombre: "Xiongnu", desde: -208, hasta: 93, mapa: ["Xiongnu"] }
+- { nombre: "China Han", desde: -201, hasta: 220, mapa: ["Han Empire", "Han"] }
+- { nombre: "Teotihuacan", desde: -99, hasta: 550, mapa: ["Teotihuacan"] }
+- { nombre: "Nazca", desde: -99, hasta: 800, mapa: ["Nazca"] }
+- { nombre: "Reino de Silla", desde: -56, hasta: 668, mapa: ["Silla"] }
+- { nombre: "Goguryeo", desde: -36, hasta: 668, mapa: ["Koguryo"] }
+- { nombre: "Imperio romano", desde: -26, hasta: 395, mapa: ["Roman Empire", "Rome (Diocletianus)", "Rome (Maximian)", "Rome (Galerius)", "Rome (Constantinus)"] } # la foto de 300 lo divide entre los cuatro tetrarcas
+- { nombre: "Baekje", desde: -17, hasta: 660, mapa: ["Paekche"] }
+- { nombre: "Imperio kushán", desde: 30, hasta: 375, mapa: ["Kushan Empire"] }
+- { nombre: "Reino de Aksum", desde: 100, hasta: 940, mapa: ["Axum"] }
+- { nombre: "Moche", desde: 100, hasta: 700, mapa: ["Moche"] }
+- { nombre: "Champa", desde: 192, hasta: 1471, mapa: ["Champa", "Champa City States"] }
+- { nombre: "Imperio sasánida", desde: 224, hasta: 651, mapa: ["Sasanian Empire", "Persia"] }
+- { nombre: "Yamato", desde: 250, hasta: 710, mapa: ["Yamato"] }
+- { nombre: "Ciudades-estado mayas", desde: 250, hasta: 900, mapa: ["Maya chiefdoms and states", "Maya states", "Maya city-states"] }
+- { nombre: "Imperio gupta", desde: 320, hasta: 550, mapa: ["Gupta Empire"] }
+- { nombre: "Imperio romano de Occidente", desde: 395, hasta: 476, mapa: ["Western Roman Empire"] }
+- { nombre: "Reino visigodo", desde: 418, hasta: 711, mapa: ["Visigoths", "Visigothic Kingdom"] }
+- { nombre: "Reino ostrogodo", desde: 493, hasta: 553, mapa: ["Ostrogoths"] }
+- { nombre: "Tiahuanaco", desde: 500, hasta: 1000, mapa: ["Tiahuanaco Empire"] }
+- { nombre: "China Sui", desde: 581, hasta: 618, mapa: ["Sui Empire"] }
+- { nombre: "Imperio wari", desde: 600, hasta: 1000, mapa: ["Huari Empire"] }
+- { nombre: "Califato ortodoxo", desde: 632, hasta: 661, mapa: ["Hejaz"] }
+- { nombre: "Srivijaya", desde: 650, hasta: 1377, mapa: ["Srivijaya Empire"] }
+- { nombre: "Primer Imperio búlgaro", desde: 681, hasta: 1018, mapa: ["Bulgars", "Bulgar Khanate"] }
+- { nombre: "Imperio de Ghana", desde: 700, hasta: 1240, mapa: ["Empire of Ghana", "Ghana"] }
+- { nombre: "Kanem", desde: 700, hasta: 1380, mapa: ["Kanem", "Kanem-Bornu"] }
+- { nombre: "Imperio pala", desde: 750, hasta: 1161, mapa: ["Palas"] }
+- { nombre: "Japón, periodo Heian", desde: 794, hasta: 1185, mapa: ["Japan", "Yamato", "Imperial Japan (Fujiwara)"] }
+- { nombre: "Imperio jemer", desde: 802, hasta: 1431, mapa: ["Khmer Empire"] }
+- { nombre: "Imperio chola", desde: 848, hasta: 1279, mapa: ["Chola Empire", "Cholas"] }
+- { nombre: "Reino de Pagan", desde: 849, hasta: 1297, mapa: ["Pagan", "Kingdom of Pagan"] }
+- { nombre: "Rus de Kiev", desde: 882, hasta: 1240, mapa: ["Kyivan Rus", "Kievan Rus", "Principality of Kyiv"] }
+- { nombre: "Imperio tolteca", desde: 900, hasta: 1168, mapa: ["Toltec Empire"] }
+- { nombre: "Califato fatimí", desde: 909, hasta: 1171, mapa: ["Fatimid Caliphate"] }
+- { nombre: "Reino de León", desde: 910, hasta: 1230, mapa: ["León"] }
+- { nombre: "Imperio Liao", desde: 916, hasta: 1125, mapa: ["Liao"] }
+- { nombre: "Goryeo", desde: 918, hasta: 1392, mapa: ["Korea", "Goryeo"] }
+- { nombre: "Califato de Córdoba", desde: 929, hasta: 1031, mapa: ["Caliphate of Córdoba"] }
+- { nombre: "China Song", desde: 960, hasta: 1279, mapa: ["Song Empire"] }
+- { nombre: "Imperio gaznaví", desde: 977, hasta: 1186, mapa: ["Ghaznavid Emirate"] }
+- { nombre: "Reino de Hungría", desde: 1000, hasta: 1526, mapa: ["Hungary", "Kingdom of Hungary", "Magyars"] }
+- { nombre: "Reino de Polonia", desde: 1025, hasta: 1385, mapa: ["Poland"] }
+- { nombre: "Imperio selyúcida", desde: 1037, hasta: 1194, mapa: ["Seljuk Empire"] }
+- { nombre: "Xia occidental", desde: 1038, hasta: 1227, mapa: ["Xixia"] }
+- { nombre: "Imperio almorávide", desde: 1040, hasta: 1147, mapa: ["Almoravid dynasty"] }
+- { nombre: "Reino de Castilla", desde: 1065, hasta: 1230, mapa: ["Castilla"] }
+- { nombre: "Gran Zimbabue", desde: 1100, hasta: 1450, mapa: ["Great Zimbabwe"] }
+- { nombre: "Califato almohade", desde: 1130, hasta: 1269, mapa: ["Almohad Caliphate"] }
+- { nombre: "Shogunato Kamakura", desde: 1185, hasta: 1333, mapa: ["Shogun Japan (Kamakura)", "Imperial Japan (Fujiwara)"] }
+- { nombre: "Imperio mongol", desde: 1206, hasta: 1294, mapa: ["Mongol Empire"] }
+- { nombre: "Imperio de Malí", desde: 1235, hasta: 1600, mapa: ["Mali"] }
+- { nombre: "Horda de Oro", desde: 1242, hasta: 1502, mapa: ["Khanate of the Golden Horde", "Blue Horde", "Golden Horde"] }
+- { nombre: "Ilkanato", desde: 1256, hasta: 1335, mapa: ["Ilkhanate"] }
+- { nombre: "Etiopía salomónica", desde: 1270, hasta: 1974, mapa: ["Ethiopia"] }
+- { nombre: "China Yuan", desde: 1271, hasta: 1368, mapa: ["Great Khanate"] }
+- { nombre: "Imperio de Vijayanagara", desde: 1336, hasta: 1646, mapa: ["Vijayanagara"] }
+- { nombre: "Imperio timúrida", desde: 1370, hasta: 1507, mapa: ["Timurid Empire"] }

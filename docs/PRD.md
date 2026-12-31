@@ -191,6 +191,12 @@ La fuente nombra los territorios en inglés y de forma distinta según la foto (
 - Las vigencias salen de nuestro contenido, no de la fuente, que solo dice quién aparece en cada foto.
 - El build comprueba que cada nombre de `mapa` existe en alguna foto.
 
+Desajustes conocidos de la fuente, que el contenido no corrige:
+
+- Rotula «Sui Empire» la China de la foto de 700 y «Zhoa» el Estado del río Amarillo ya en la de 1500 a. C. En ambos casos el territorio se atribuye a la entidad que lo ocupaba (Tang, Shang).
+- La foto de 1400 sigue dibujando China y Corea dentro del «Great Khanate» mongol, caído en 1368. La China Ming y la Corea Joseon de esos años quedan sin territorio hasta la foto de 1492.
+- La foto de 1200 rotula Egipto como fatimí cuando ya era ayubí, y la de 2000 a. C. pone «Ur» donde en 1753 a. C. estaba la Babilonia de Hammurabi.
+
 ## 6. Invariantes que el build hace cumplir
 
 Si falla una sola, no se genera el JSON y el pull request queda en rojo.
