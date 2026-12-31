@@ -3,7 +3,6 @@
 - { id: 525-anno-domini, fecha: { año: 525, precision: año }, titulo: "Dionisio el Exiguo propone contar los años desde el nacimiento de Cristo", region: Europa, lat: 41.9, lon: 12.5, fuente: "https://en.wikipedia.org/wiki/Anno_Domini" }
 - { id: 531-cosroes, fecha: { año: 531, precision: año }, titulo: "Cosroes I sube al trono sasánida", region: Oriente Próximo, lat: 33.09, lon: 44.58, fuente: "https://en.wikipedia.org/wiki/Khosrow_I" }
 - { id: 537-santa-sofia, fecha: { año: 537, precision: año }, titulo: "Justiniano inaugura Santa Sofía en Constantinopla", region: Bizancio, lat: 41.008, lon: 28.98, fuente: "https://en.wikipedia.org/wiki/Hagia_Sophia" }
-- { id: 541-peste-justiniano, fecha: { año: 541, precision: año }, titulo: "Empieza la peste de Justiniano", region: Bizancio, lat: 41.008, lon: 28.98, fuente: "https://en.wikipedia.org/wiki/Plague_of_Justinian" }
 - { id: 552-budismo-japon, fecha: { año: 552, precision: circa }, titulo: "El budismo llega a la corte de Yamato, según la fecha tradicional", region: Japón, lat: 34.47, lon: 135.82, fuente: "https://en.wikipedia.org/wiki/Buddhism_in_Japan" }
 - { id: 552-jaganato-turquico, fecha: { año: 552, precision: circa }, titulo: "Bumin funda el primer jaganato túrquico", region: Asia central, lat: 47.5, lon: 102.5, fuente: "https://en.wikipedia.org/wiki/First_Turkic_Khaganate" }
 - { id: 568-lombardos, fecha: { año: 568, precision: año }, titulo: "Los lombardos invaden Italia", region: Europa, lat: 45.19, lon: 9.15, fuente: "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards" }

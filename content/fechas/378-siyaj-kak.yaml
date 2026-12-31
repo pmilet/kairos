@@ -1,0 +1,67 @@
+id: 378-siyaj-kak
+titulo: "Los extranjeros llegan a Tikal"
+rotulo: "Llegada a Tikal"
+fecha: { año: 378, mes: 1, dia: 16, precision: dia }
+lugar: { nombre: "Tikal", lat: 17.222, lon: -89.623 }
+region: Mesoamérica
+quePaso: >-
+  Las inscripciones mayas anotan que Siyaj Kʼakʼ, «nacido del fuego»,
+  llega a Tikal desde el oeste. Ese mismo día muere el rey de la ciudad,
+  Chak Tok Ichʼaak. Al año siguiente hay un rey nuevo, con ropa y armas
+  al estilo de Teotihuacan.
+porQueEsFecha: >-
+  Es una fecha con día exacto escrita por los propios mayas, sobre una
+  ciudad, Teotihuacan, cuya escritura apenas se entiende. Stuart propuso
+  en 2000 leerla como una conquista. No todos lo ven igual: hay quien
+  piensa que fueron las élites mayas las que tomaron imágenes
+  extranjeras para su propio prestigio. Las excavaciones han añadido
+  otra capa, la de un barrio vinculado a Teotihuacan en Tikal y
+  contactos que venían de siglos atrás. La llegada fue un golpe en mitad
+  de una relación larga.
+lecturas:
+  - tipo: fuente
+    autor: "Escribas de Tikal"
+    obra: "Estela 31"
+    ref: "Siglo V; descrita por la Universidad de Texas"
+    tesis: >-
+      Registra la llegada y, con la misma fecha, la muerte del rey.
+    url: https://art.utexas.edu/news/did-teotihuacan-conquer-tikal-david-stuart-weighs-onscience-article-puzzles-out-current-debate
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "David Stuart"
+    obra: "The Arrival of Strangers"
+    ref: "En Mesoamerica’s Classic Heritage, 2000; explicado por la Universidad de Texas"
+    tesis: >-
+      Fue una intervención militar: Teotihuacan derribó a la dinastía de
+      Tikal y puso otra.
+    url: https://art.utexas.edu/news/did-teotihuacan-conquer-tikal-david-stuart-weighs-onscience-article-puzzles-out-current-debate
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Edwin Román Ramírez"
+    obra: "Intraregional Relations in Pre-Columbian Mesoamerica"
+    ref: "Portal, LLILAS Benson, 2026"
+    tesis: >-
+      Los contactos empezaron siglos antes de 378 y hubo un asentamiento
+      ligado a Teotihuacan dentro de Tikal.
+    url: https://sites.utexas.edu/llilas-benson-magazine/2026/08/14/intraregional-relations-in-pre-columbian-mesoamerica-the-case-of-tikal-and-teotihuacan/
+    acceso: directo
+  - tipo: historiografía
+    autor: "The Posthole"
+    obra: "Teotihuacan y las élites mayas"
+    ref: "Artículo de la revista The Posthole"
+    tesis: >-
+      Recoge la hipótesis contraria: las élites mayas adoptaron la
+      imaginería extranjera en su propio beneficio.
+    url: https://theposthole.org/node/487
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 200-piramide-sol
+    nota: "Teotihuacan en su apogeo."
+  - tipo: causa
+    id: 292-tikal
+  - tipo: consecuencia
+    id: 738-quirigua
+  - tipo: contexto
+    id: 378-adrianopolis
+    nota: "El mismo año, al otro lado del mundo."

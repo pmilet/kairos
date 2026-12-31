@@ -1,0 +1,63 @@
+id: 480ac-salamina
+titulo: "Batalla de Salamina"
+rotulo: "Salamina"
+fecha: { año: -479, precision: año }
+lugar: { nombre: "Estrecho de Salamina", lat: 37.95, lon: 23.57 }
+region: Europa
+quePaso: >-
+  Jerjes ha pasado las Termópilas y ha quemado Atenas, que estaba
+  evacuada. En el estrecho de Salamina la flota griega derrota a la
+  persa, más numerosa. El rey se retira y deja un ejército, que cae al
+  año siguiente en Platea.
+porQueEsFecha: >-
+  Salamina suele contarse como el día en que se salvó Occidente, y
+  Strauss la cuenta así. De Bakker recuerda que solo habla un lado: no
+  hay relato persa. Y el lado griego fue cambiando el suyo. Esquilo, que
+  lo estrenó ocho años después, muestra a los griegos unidos; Heródoto,
+  a unos aliados que se pelean hasta la víspera; Diodoro, una causa
+  panhelénica. Vista desde Persia, fue un revés en una frontera lejana
+  de un imperio que duró siglo y medio más. La ficha guarda las dos
+  escalas.
+lecturas:
+  - tipo: fuente
+    autor: "Esquilo"
+    obra: "Los persas"
+    ref: "472 a. C."
+    tesis: >-
+      Un mensajero cuenta la derrota en la corte persa. Es una tragedia,
+      y el relato más antiguo que se conserva de la batalla.
+    url: https://en.wikisource.org/wiki/Four_Plays_of_Aeschylus_(Cookson)/The_Persians
+    acceso: directo
+  - tipo: historiografía
+    autor: "Barry Strauss"
+    obra: "The Battle of Salamis"
+    ref: "Simon & Schuster, 2004; reseña en BMCR"
+    tesis: >-
+      El encuentro naval que salvó a Grecia y, con ella, a la
+      civilización occidental.
+    url: https://bmcr.brynmawr.edu/2004/2004.07.68
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Mathieu de Bakker"
+    obra: "Rewriting History: the Battle of Salamis (480 BCE)"
+    ref: "En 480 BCE, Brill, 2025"
+    tesis: >-
+      Cada autor antiguo rehízo la batalla para su momento. Hasta qué
+      punto 480 fue decisivo es una pregunta cada vez más abierta.
+    url: https://pure.uva.nl/ws/files/286553879/Overdrukje_480_piece.pdf
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 490ac-maraton
+    nota: "La primera expedición persa."
+  - tipo: consecuencia
+    id: 479ac-platea
+  - tipo: consecuencia
+    id: 447ac-partenon
+    nota: "Atenas reconstruye lo que Jerjes quemó."
+  - tipo: contexto
+    id: 480ac-himera
+    nota: "El mismo año, en Sicilia."
+  - tipo: contrapunto
+    id: 331ac-alejandria
+    nota: "Siglo y medio después, el invasor va en sentido contrario."

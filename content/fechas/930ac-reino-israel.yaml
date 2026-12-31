@@ -1,0 +1,74 @@
+id: 930ac-reino-israel
+titulo: "Dos reinos hebreos: Israel y Judá"
+rotulo: "Israel y Judá"
+fecha: { año: -929, precision: circa }
+notaFecha: >-
+  Es un cálculo a partir de los reinados bíblicos. Otras cronologías dan
+  unos años de diferencia.
+lugar: { nombre: "Siquem", lat: 32.213, lon: 35.282 }
+region: Oriente Próximo
+quePaso: >-
+  Según la Biblia, a la muerte de Salomón las tribus del norte rechazan
+  a su hijo Roboam en Siquem y eligen rey a Jeroboam. Desde entonces hay
+  dos reinos: Israel al norte y Judá, con Jerusalén, al sur.
+porQueEsFecha: >-
+  La división da por hecho que antes hubo un solo reino, el de David y
+  Salomón, y ahí empieza la discusión. La fecha se calcula hacia atrás
+  desde los reinados que da la Biblia. Finkelstein sostiene que los
+  grandes edificios atribuidos a Salomón son posteriores y que la
+  monarquía unida es, en lo esencial, un relato; Mazar y otros defienden
+  un reino real, aunque modesto. La estela de Tel Dan, hallada en 1993,
+  menciona la «casa de David» y prueba que en el siglo IX a. C. la
+  dinastía ya se conocía por ese nombre. No prueba el tamaño de su
+  reino. El debate pesa más de lo que pesaría otro del siglo X a. C.,
+  porque toca un relato fundador de varias tradiciones.
+lecturas:
+  - tipo: fuente
+    autor: "Anónimo"
+    obra: "Primer libro de los Reyes, capítulo 12"
+    ref: "Biblia hebrea"
+    tesis: >-
+      El norte se separa porque Roboam promete un yugo más duro que el
+      de su padre.
+    url: https://en.wikisource.org/wiki/Bible_(World_English)/1_Kings
+    acceso: directo
+  - tipo: fuente
+    autor: "Rey arameo, quizá Hazael"
+    obra: "Estela de Tel Dan"
+    ref: "Siglo IX a. C.; descrita por Eric Cline"
+    tesis: >-
+      Un enemigo presume de sus victorias y nombra a un rey de Israel y
+      a la «casa de David». Es la mención más antigua de la dinastía
+      fuera de la Biblia que se acepta de forma general.
+    url: https://bibleinterp.arizona.edu/articles/cline35709
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Avraham Faust, Yosef Garfinkel y Madeleine Mumcuoglu"
+    obra: "The Study of the 10th Century BCE in the Early 21st Century CE"
+    ref: "Jerusalem Journal of Archaeology 1, 2021"
+    tesis: >-
+      La monarquía unida sigue en disputa y el debate está atascado. La
+      cronología baja de Finkelstein fue el desafío más serio, y él
+      mismo ha subido después sus fechas.
+    url: https://jjar.huji.ac.il/publications/study-10th-century-bce-early-21st-century-ce-overview
+    acceso: directo
+  - tipo: historiografía
+    autor: "Zachary Thomas"
+    obra: "Debating the United Monarchy"
+    ref: "Biblical Theology Bulletin 46, 2016"
+    tesis: >-
+      Ordena la discusión en torno a dos posturas, la de Israel
+      Finkelstein y la de Amihai Mazar, y revisa en qué se apoya cada
+      una.
+    url: https://doi.org/10.1177/0146107916639208
+    acceso: indirecto
+relaciones:
+  - tipo: contexto
+    id: 957ac-templo-salomon
+  - tipo: contexto
+    id: 943ac-sheshonq
+  - tipo: contexto
+    id: 853ac-qarqar
+  - tipo: contrapunto
+    id: 587ac-jerusalen
+    nota: "El final del reino que quedó en el sur."

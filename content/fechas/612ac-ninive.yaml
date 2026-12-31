@@ -1,0 +1,61 @@
+id: 612ac-ninive
+titulo: "Caída de Nínive"
+rotulo: "Caída de Nínive"
+fecha: { año: -611, precision: año }
+lugar: { nombre: "Nínive", lat: 36.36, lon: 43.153 }
+region: Oriente Próximo
+quePaso: >-
+  Tras tres meses de asedio, babilonios y medos toman la capital de
+  Asiria y la dejan en ruinas. El rey Sin-shar-ishkun muere. Un resto de
+  la corte resiste en Harrán hasta 609 a. C.
+porQueEsFecha: >-
+  Unas décadas antes, Asiria era el mayor imperio que había existido y
+  Nínive guardaba la biblioteca de Asurbanipal. La rapidez de la caída
+  pide una explicación, y no hay acuerdo. Las fuentes babilonias cuentan
+  una guerra. Desde 2014 varios trabajos han añadido el clima: una larga
+  sequía habría minado la economía del imperio. Sołtysiak responde que
+  había graneros y que los precios no muestran una crisis. En 2019 otro
+  equipo volvió sobre la sequía con un registro de cueva mejor fechado.
+  Es un buen ejemplo de una pregunta actual, la del clima y el colapso,
+  hecha a un texto antiguo que no habla de él.
+lecturas:
+  - tipo: fuente
+    autor: "Escriba babilonio"
+    obra: "Crónica de la caída de Nínive (ABC 3)"
+    ref: "Texto cuneiforme"
+    tesis: >-
+      Cuenta la guerra año por año: la toma de Asur por los medos en
+      614, la alianza, los tres meses de asedio y el final en Harrán.
+    url: https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle
+    acceso: directo
+  - tipo: historiografía
+    autor: "Ashish Sinha y otros"
+    obra: "Role of climate in the rise and fall of the Neo-Assyrian Empire"
+    ref: "Science Advances 5, 2019"
+    tesis: >-
+      El imperio creció en un periodo húmedo y una gran sequía en el
+      siglo VII a. C. contribuyó a su caída.
+    url: https://doi.org/10.1126/sciadv.aax6656
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Arkadiusz Sołtysiak"
+    obra: "Drought and the fall of Assyria: quite another story"
+    ref: "Climatic Change 136, 2016"
+    tesis: >-
+      No hay pruebas de superpoblación ni de hambre general, y los
+      precios se mantuvieron. El papel del clima está sin demostrar.
+      Responde a un trabajo de 2014, anterior al de Sinha.
+    url: https://link.springer.com/article/10.1007/s10584-016-1676-3
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 911ac-imperio-neoasirio
+    nota: "El imperio que termina aquí."
+  - tipo: contexto
+    id: 650ac-biblioteca-asurbanipal
+    nota: "Las tablillas quedaron enterradas en las ruinas."
+  - tipo: consecuencia
+    id: 605ac-carquemis
+  - tipo: contexto
+    id: 1872-diluvio
+    nota: "De esas ruinas salió el Diluvio babilonio."

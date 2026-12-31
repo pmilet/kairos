@@ -1,0 +1,74 @@
+id: 146ac-cartago
+titulo: "Roma destruye Cartago"
+rotulo: "Cartago destruida"
+fecha: { año: -145, precision: año }
+lugar: { nombre: "Cartago", lat: 36.853, lon: 10.323 }
+region: África
+quePaso: >-
+  Tras tres años de asedio, Escipión Emiliano toma Cartago casa por
+  casa. La ciudad arde, los supervivientes son vendidos como esclavos y
+  su territorio pasa a ser provincia romana. Ese mismo año Roma arrasa
+  Corinto.
+porQueEsFecha: >-
+  Es famosa por algo que no consta. Ningún autor antiguo dice que los
+  romanos sembraran de sal el suelo: Ridley lo mostró en 1986 y Rees ha
+  seguido el rastro hasta una enciclopedia de 1858. Un siglo después de
+  la destrucción, Roma refundó la ciudad en el mismo sitio. Lo que sí
+  consta es bastante. Kiernan lo llama «el primer genocidio» y advierte
+  a la vez de que no hubo exterminio racial y de que la palabra es
+  moderna. El caso tiene discusión, pero obliga a mirar lo que Catón
+  pidió tantas veces en el Senado.
+lecturas:
+  - tipo: fuente
+    autor: "Polibio"
+    obra: "Historias, libro XXXVIII"
+    ref: "Siglo II a. C.; fragmentos"
+    tesis: >-
+      Estaba allí. Cuenta que Escipión miró arder la ciudad y pensó que
+      a Roma le llegaría un día la misma suerte.
+    url: https://en.wikisource.org/wiki/The_Histories_(Paton_translation)/Book_XXXVIII
+    acceso: directo
+  - tipo: historiografía
+    autor: "Ben Kiernan"
+    obra: "The First Genocide: Carthage, 146 BC"
+    ref: "Diogenes 203, 2004"
+    tesis: >-
+      La destrucción encaja en la definición de la ONU: al menos 150.000
+      muertos, unos 55.000 esclavizados y una ideología que la pedía.
+      Reconoce el riesgo de anacronismo.
+    url: https://macmillan.yale.edu/sites/default/files/first_genocide.pdf
+    acceso: directo
+  - tipo: historiografía
+    autor: "Ronald T. Ridley"
+    obra: "To Be Taken with a Pinch of Salt: The Destruction of Carthage"
+    ref: "Classical Philology 81, 1986"
+    tesis: >-
+      La sal no aparece en ninguna fuente antigua: es un añadido
+      moderno.
+    url: https://doi.org/10.1086/366973
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Owen Rees"
+    obra: "Did the Romans Salt the Earth at Carthage?"
+    ref: "Bad Ancient, 2021"
+    tesis: >-
+      Encuentra la historia por primera vez en una enciclopedia
+      estadounidense de 1858. Pudo mezclarse con el relato bíblico de
+      Siquem.
+    url: https://www.badancient.com/claims/carthage-salted/
+    acceso: directo
+relaciones:
+  - tipo: causa
+    id: 202ac-zama
+    nota: "La derrota anterior."
+  - tipo: causa
+    id: 264ac-guerra-punica
+  - tipo: contexto
+    id: 146ac-corinto
+    nota: "El mismo año."
+  - tipo: contrapunto
+    id: 814ac-cartago
+    nota: "La fundación."
+  - tipo: consecuencia
+    id: 439-vandalos-cartago
+    nota: "La Cartago romana, que caerá siglos después."

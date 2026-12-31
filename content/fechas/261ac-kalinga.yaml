@@ -1,0 +1,64 @@
+id: 261ac-kalinga
+titulo: "Ashoka y la guerra de Kalinga"
+rotulo: "Guerra de Kalinga"
+fecha: { año: -260, precision: circa }
+notaFecha: >-
+  El edicto sitúa la guerra ocho años después de la coronación. La fecha
+  de esta es aproximada.
+lugar: { nombre: "Dhauli, Odisha", lat: 20.19, lon: 85.84 }
+region: Asia del Sur
+quePaso: >-
+  Ashoka, tercer emperador maurya, conquista Kalinga, en la costa
+  oriental de la India. Su propio edicto habla de 150.000 deportados,
+  100.000 muertos y muchos más víctimas de lo que vino después.
+porQueEsFecha: >-
+  Un vencedor manda grabar en piedra que se arrepiente. En el edicto
+  XIII Ashoka dice que le pesa lo ocurrido y que en adelante la mejor
+  conquista es la del dhamma, la rectitud. Olivelle no encuentra otro
+  gobernante que pidiera perdón así. Sanyal pide desconfiar: todo lo que
+  sabemos lo dice el propio rey, y el mismo texto advierte a los pueblos
+  del bosque de que conserva su poder. Las dos cosas están en la
+  inscripción. La India independiente puso la rueda de Ashoka en su
+  bandera.
+lecturas:
+  - tipo: fuente
+    autor: "Ashoka"
+    obra: "Edicto XIII sobre roca"
+    ref: "Hacia 256 a. C.; traducción de Romila Thapar"
+    tesis: >-
+      Da las cifras de la guerra, expresa remordimiento y propone la
+      conquista por el dhamma. También avisa a los pueblos del bosque de
+      que puede castigarlos.
+    url: https://cse.iitk.ac.in/users/amit/books/thapar-1973-asoka-decline-of.html
+    acceso: directo
+  - tipo: historiografía
+    autor: "Patrick Olivelle"
+    obra: "Ashoka: Portrait of a Philosopher King"
+    ref: "Yale University Press, 2024"
+    tesis: >-
+      Fue un gobernante singular, con una filosofía moral propia que
+      quiso enseñar a sus súbditos.
+    url: https://yalebooks.yale.edu/?p=107768
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Sanjeev Sanyal"
+    obra: "The Ocean of Churn"
+    ref: "Penguin, 2016; debate recogido por ThePrint"
+    tesis: >-
+      Duda de que Kalinga lo volviera pacifista: el remordimiento es
+      también propaganda. El autor es economista, no especialista en la
+      época.
+    url: https://theprint.in/feature/around-town/making-ashoka-great-again-new-book-picks-up-where-romila-thapar-left/1794408
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 320ac-maurya
+    nota: "El imperio que hereda."
+  - tipo: contexto
+    id: 450ac-buda
+  - tipo: consecuencia
+    id: 187ac-shunga
+    nota: "Fin de los maurya."
+  - tipo: contrapunto
+    id: 221ac-qin
+    nota: "Otro imperio que se graba en piedra, sin arrepentirse."

@@ -1,0 +1,72 @@
+id: 587ac-jerusalen
+titulo: "Destrucción de Jerusalén y exilio en Babilonia"
+rotulo: "Exilio babilonio"
+fecha: { año: -586, precision: año }
+notaFecha: >-
+  Los especialistas se reparten entre 587 y 586 a. C.
+lugar: { nombre: "Jerusalén", lat: 31.778, lon: 35.236 }
+region: Oriente Próximo
+quePaso: >-
+  El ejército de Nabucodonosor II toma Jerusalén, quema el Templo y el
+  palacio y deporta a parte de la población. Se acaba el reino de Judá.
+  Diez años antes ya se había llevado al rey Joaquín y a las élites.
+porQueEsFecha: >-
+  Un pueblo pierde rey, templo y tierra, y no desaparece. Buena parte de
+  la Biblia se compuso o se ordenó a partir de esa pérdida. Lo que se
+  discute es cuánta gente se fue. El segundo libro de las Crónicas habla
+  de una tierra vacía; Barstad lo llama mito y sostiene que en Judá la
+  vida siguió para la mayoría. Otros responden que sin templo, sin
+  palacio y con la capital arrasada nada pudo seguir igual, y algunos
+  defienden una deportación masiva. La crónica babilonia que conservamos
+  cuenta la primera toma, la de 597 a. C. El fragmento que debía narrar
+  esta se ha perdido.
+lecturas:
+  - tipo: fuente
+    autor: "Anónimo"
+    obra: "Segundo libro de los Reyes, capítulo 25"
+    ref: "Biblia hebrea"
+    tesis: >-
+      Narra el hambre del asedio, el incendio del Templo y la
+      deportación, y dice que quedaron los más pobres para trabajar la
+      tierra.
+    url: https://en.wikisource.org/wiki/Bible_(World_English)/2_Kings
+    acceso: directo
+  - tipo: fuente
+    autor: "Escriba babilonio"
+    obra: "Crónica de Jerusalén (ABC 5)"
+    ref: "Texto cuneiforme"
+    tesis: >-
+      Registra la toma de 597 a. C. y el cambio de rey. Se interrumpe
+      antes de 587.
+    url: https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle
+    acceso: directo
+  - tipo: historiografía
+    autor: "Hans Barstad"
+    obra: "The Myth of the Empty Land"
+    ref: "Scandinavian University Press, 1996"
+    tesis: >-
+      La tierra vacía es una construcción posterior: la mayoría se quedó
+      y la sociedad de Judá continuó en gran medida como antes.
+    url: https://law-journals-books.vlex.com/vid/the-myth-of-empty-land-52755908
+    acceso: indirecto
+  - tipo: historiografía
+    autor: "Lisbeth Fried"
+    obra: "Judah and the Judeans in the Neo-Babylonian Period"
+    ref: "Eisenbrauns, 2003; reseña de Mark Chavalas"
+    tesis: >-
+      El cambio fue drástico: sin templo ni palacio desaparecieron las
+      instituciones que sostenían el reino.
+    url: https://jhsonline.org/index.php/jhs/article/download/5817/4870?inline=1
+    acceso: indirecto
+relaciones:
+  - tipo: causa
+    id: 605ac-carquemis
+    nota: "Babilonia hereda la región."
+  - tipo: causa
+    id: 612ac-ninive
+  - tipo: consecuencia
+    id: 539ac-ciro-babilonia
+    nota: "Ciro toma Babilonia y empieza el regreso."
+  - tipo: contrapunto
+    id: 70-templo-jerusalen
+    nota: "La segunda destrucción."
